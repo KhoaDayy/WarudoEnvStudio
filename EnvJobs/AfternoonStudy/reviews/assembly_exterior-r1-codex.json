@@ -1,0 +1,130 @@
+{
+  "pass": false,
+  "score": 7.67,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 6.9,
+      "note": "Up from 6.7 because the near linden sits lower in warudo_wide and exposes more of the pale facade. At native 1280 x 720, the nook casement still shows blue sky above only two narrow masonry and window fragments, interrupted by the sash, curtain and lamp shade. The sky, facade and leaf layers read in warudo_right and est_nook. The unchanged wide pose, aim and 50-degree FOV still fail the facade-column read."
+    },
+    {
+      "name": "lighting",
+      "score": 8,
+      "note": "In sheet_gray and est_desk the raking floor stripe stays away from the avatar's head, following board tile 05. The warudo_front proxy still separates from the sage plaster. Both matched manifest pairs record identical capture conditions. Across all ten individual r01 views, maximum blackFrac is 0.043, clippedFrac is 0.035 and magentaFrac is 0. Exterior preview levels and the shaded parquet cast are deferred to lighting and carry no deduction."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.2,
+      "note": "Muted ochre, cream and pale grey plaster remain distinct under the blue sky in exterior_overview. The olive linden beneath the pale facade in warudo_right still sits naturally beside the sage wall and ivory casement, consistent with board tiles 02 and 10. The lavender shaded parquet is excluded from this score."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8,
+      "note": "The proxy's head remains readable against quiet sage plaster in warudo_front, warudo_left, warudo_right and warudo_wide. The casement and lamp stay outside that zone and the sideboard sits below it. The audit finds zero pixels changing by two or more RGB code values in warudo_front, warudo_left and est_desk; meaningful changes in the other room views are confined to the glazing. The interior bake fingerprints match."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.4,
+      "note": "In exterior_overview and exterior_window_1, matte plaster, dark joinery, roof tiles and cobblestone setts retain the accepted finish. The stills show no new missing or stretched textures, pink or black shader failure, or clear z-fighting. The roof-junction defect is geometric and is accounted for under artistic coherence. The audit records 70,639 exterior tris including the dome, eight exterior materials, 1024 px maximum exterior textures with 512 px roof and joinery maps, 64 static exterior renderers with UV2 and zero saved exterior realtime lights. Whole-scene audit budgets pass with zero errors and zero exterior shader errors."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.8,
+      "note": "In exterior_window_1 and exterior_window_2, the near linden, opposite window planes, pitched roofs and cloudy blue sky still give the Altbau street convincing depth. The glazing in est_nook keeps the street subordinate to the reading nook. The audit identifies the mod-local procedural sky and reports empty outside-mod dependency and photo/HDR panorama lists."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 7.4,
+      "note": "Up from 6.7 because exterior_overview and both window close-ups show a single ochre balcony, a left-bay cream entrance, stepped cornices and differentiated bay and dormer spacing. These shifts read in grayscale and keep the period vocabulary of tall windows, ironwork, chimneys and setts. The far-right roof gap and exposed chimney underside are a new localized break in that silhouette. The four-storey scale still reads plausibly, with a compact upper-storey cadence."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "Upper-storey proportion",
+      "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "evidence": "The four-storey silhouette remains plausible. Above the ground storey, the upper windows still stack at a compact cadence in both close-ups. The cornice step changes individual roof heights, with no supplied r01 dimensions verifying the prior approximately 2.81 m upper-floor cadence reached the nominal 3.4 m.",
+      "root_cause": "Geometry/placement. The prior round measured compressed upper bay geometry, and the close-up window spacing remains compact across the assembled upper bays.",
+      "owner_stage": "assembly_exterior",
+      "blocking": false,
+      "fix": "If adjusting these bays, increase spacing between upper window rows only where it preserves sky clearance through the fixed casements."
+    },
+    {
+      "severity": "major",
+      "area": "Fixed wide casement sightline",
+      "view": "warudo_wide",
+      "evidence": "At 1280 x 720 in the unchanged warudo_wide pose, r01 lowers the near linden below more of the facade and retains a legible blue sky strip. Above the lamp, the thin right-hand strip still shows cropped dark openings with no laterally complete stack, and the left strip remains largely reveal and foliage. In warudo_right and est_nook the wider glass exposes facade rows clearly. The wide-view requirement remains partially resolved.",
+      "root_cause": "Geometry/placement. Matched manifests and the unchanged interior pixels confirm the same oblique casement and reveal. The lowered canopy uncovers more masonry, but the surviving rays still cut across the facade bay edges. The same geometry reads as window rows in warudo_right where the aperture is wider.",
+      "owner_stage": "assembly_exterior",
+      "blocking": true,
+      "fix": "Shift or locally tighten one existing opposite window stack so at least two aligned openings fit inside the exposed strip above the lamp. Keep the sky and low linden visible and verify in the unchanged warudo_wide rig at 1280 x 720."
+    },
+    {
+      "severity": "major",
+      "area": "Open far-right roof junction and exposed chimney base",
+      "view": "exterior_window_2 / exterior_overview",
+      "evidence": "In r01 exterior_window_2, a sky wedge opens at the far-right end of the cream roof below a projecting blue-grey roof plane, exposing the flat underside of the brick chimney. The same plane edge projects across the chimney in exterior_overview and its grayscale sheet. Matched r00 shows the roof behind and below the chimney as a continuous silhouette without the exposed underside or sky wedge.",
+      "root_cause": "Geometry/placement. The matched views show the cream roof silhouette lowered relative to the far-right chimney and the higher adjoining roof plane. The new sky wedge and exposed underside track that roof-height transition in two views, including grayscale.",
+      "owner_stage": "assembly_exterior",
+      "blocking": true,
+      "fix": "Close the local height step with a roof end cap that meets the lower roof, and seat the chimney base into the roof section it serves. Verify the joint in exterior_window_2 and exterior_overview.",
+      "reason": "The roof section in matched r00 covered the chimney base and carried continuously through this area. The changed r01 roof silhouette exposes both the underside and a sky wedge in the designated exterior inspection views."
+    },
+    {
+      "severity": "minor",
+      "area": "Exterior preview values",
+      "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "evidence": "Bright cream and ochre faces still compress recess and trim contrast through the glass. Both matched manifests use identical exterior-only capture lights and procedural ambient probe. The audit reports zero saved exterior realtime lights.",
+      "root_cause": "Light/sky/GI. Temporary sun and fill together with the preserved bake provide the preview value structure, pending the saved exterior rebake.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "At the lighting re-gate, rebake and balance sun and sky fill for visible trim and recess separation through the glass."
+    },
+    {
+      "severity": "major",
+      "area": "Shaded parquet color cast",
+      "view": "top / est_nook / warudo_wide",
+      "evidence": "The broad shaded parquet remains lavender-pink beside the warmer sun strip in matched r00 and r01, against the honey-oak target in board tiles 08 and 10.",
+      "root_cause": "Light/sky/GI. The cast follows the illumination boundary on continuous parquet. The matched views and unchanged bake fingerprints show that the effect predates the exterior rearrangement.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "At the lighting re-gate, neutralize shaded floor bounce toward honey oak while preserving the warmer direct stripe."
+    }
+  ],
+  "issue_checks": [
+    {
+      "id": "L009",
+      "area": "Fixed wide casement sightline",
+      "status": "partially_resolved",
+      "evidence": "At 1280 x 720 in the unchanged warudo_wide pose, r01 lowers the near linden below more of the facade and retains a legible blue sky strip. Above the lamp, the thin right-hand strip still shows cropped dark openings with no laterally complete stack, and the left strip remains largely reveal and foliage. In warudo_right and est_nook the wider glass exposes facade rows clearly. The wide-view requirement remains partially resolved."
+    },
+    {
+      "id": "L010",
+      "area": "Opposite townhouse repetition",
+      "status": "resolved",
+      "evidence": "The r01 overview and grayscale sheet show a single middle ochre balcony in place of three identical rails. The cream entry moves from the center to the left bay, its bay widths and spacing differ from the grey row, its cornice steps down from the ochre parcel, and the cream roof has two separated dormers in place of three. Both window close-ups corroborate the break in the repeated rhythm while the period palette and trim remain cohesive."
+    },
+    {
+      "area": "Upper-storey proportion",
+      "status": "unresolved",
+      "evidence": "The four-storey silhouette remains plausible. Above the ground storey, the upper windows still stack at a compact cadence in both close-ups. The cornice step changes individual roof heights, with no supplied r01 dimensions verifying the prior approximately 2.81 m upper-floor cadence reached the nominal 3.4 m."
+    },
+    {
+      "area": "Exterior preview values",
+      "status": "unresolved",
+      "evidence": "Bright cream and ochre faces still compress recess and trim contrast through the glass. Both matched manifests use identical exterior-only capture lights and procedural ambient probe. The audit reports zero saved exterior realtime lights."
+    },
+    {
+      "id": "L011",
+      "area": "Shaded parquet color cast",
+      "status": "unresolved",
+      "evidence": "The broad shaded parquet remains lavender-pink beside the warmer sun strip in matched r00 and r01, against the honey-oak target in board tiles 08 and 10."
+    }
+  ],
+  "deferred_summary": {
+    "lighting": [
+      "Rebake and verify exterior sun and sky balance, recessed-window separation and the lavender-pink shaded parquet. Both carryovers are outside the assembly_exterior score."
+    ]
+  }
+}

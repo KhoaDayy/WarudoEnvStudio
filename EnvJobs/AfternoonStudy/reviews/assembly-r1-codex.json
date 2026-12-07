@@ -1,0 +1,114 @@
+{
+  "pass": false,
+  "score": 7.8,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.5,
+      "note": "warudo_front is a better talk shot. Headroom drops from about 26% in r0 to about 12% (85 of 720 px), and the full proxy reads against plain sage plaster. The r0 front framing issue is partially resolved: the ottoman now fits, both shelf edges remain cropped, and the relocated books introduce a lower-right edge crop. The r0 window issue is unresolved: the nook casement still reads as a slit in warudo_wide. In top, the rug is the only dressing within the 1 m avatar zone."
+    },
+    {
+      "name": "lighting",
+      "score": 7.6,
+      "note": "sheet_gray separates the bright parquet and casements from the sage backdrop, with no bright band behind the proxy head. The r0 preview-lighting issue is unresolved: warudo_front still shows a dim proxy face plane and warudo_wide shows a hard shadow across the rug medallion. Values suffice for neutral-lit assembly. The audit lists zero scene lights and lightmaps."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8,
+      "note": "In compare and warudo_wide, the olive-sage plaster, walnut furniture, honey-oak parquet, muted rug and aged brass follow board tile 10. The r0 ceiling color issue is unresolved: the field in est_nook and warudo_wide still reads brown against the warm-ivory cornice."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.2,
+      "note": "The proxy reads first in warudo_front and both obliques. Its head clears the candlesticks, clock, shelves and window lines. In warudo_wide, the banker lamp and notebook identify the desk on the left and the chair and tea set identify the nook on the right. The r0 plant tangent is resolved in warudo_left: the relocated plant is on the desk, clear of the proxy outline."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.6,
+      "note": "In warudo_right and top, parquet, aged ottoman leather and the faded rug are distinguishable at assembly quality. The r0 surface issue is unresolved: the single chest still picks up a pale band across its lid in warudo_left, and the est_desk picture rail shows fine edge speckle. Stills give no conclusive evidence of z-fighting. Across all seven views, maxima are blackFrac 0.001, clippedFrac 0 and magentaFrac 0. The audit has zero errors and records 206,070/900,000 triangles, 59/120 materials, 414.3/500 MB of textures, and 0/3 realtime or mixed lights. The audit lists a 2,048 px texture cap without per-texture dimensions."
+    },
+    {
+      "name": "atmosphere",
+      "score": 8,
+      "note": "In warudo_right, the cup, teapot, face-down open book and closed floor stack establish the reading break. In top and warudo_wide, the open notebook and lamp establish a writing session. The r0 reading-dressing issue is partially resolved: both cushions, the throw and book placements are present, with the throw fit still defective. The r0 exterior issue is unresolved: both est_nook casements still show the plain preview horizon instead of the leafy exterior in board tile 02. The room reads as lived-in at assembly lighting."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 6.7,
+      "note": "The casements, radiators and antiques in est_nook align with board tiles 02, 03 and 06. The r0 twin-chest issue is resolved in warudo_left and warudo_right: one low cabinet anchors the backdrop as in tile 04. The r0 repeated prints and planters issue is resolved: warudo_wide shows two distinct prints and a tall desk-corner tree distinct from the broad-leaf pier plant. The major planned assets and five loose book groupings are represented. The r0 small-dressing issue is partially resolved: the added candlestick, sill plant, pendant and shelf ceramic are accounted for. Two planned personal objects are still unverified. Furniture feet and tabletop items read as grounded. The new chair throw visually intersects its cushion in warudo_right."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "scale",
+      "view": "warudo_right / est_nook",
+      "evidence": "The new rust throw covers most of the armchair seat and back, and its diagonal edge appears to cut into the lower edge of the sage cushion in warudo_right. The continuous sheet hides the cognac leather and carved chair profile that read clearly in r0 and breaks the planned one-arm drape.",
+      "fix": "Fold the throw over one chair arm and fit it to the arm so the cushion sits clear of the cloth and the chair back and seat read."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_front",
+      "evidence": "The top of the relocated floor book stack is cut by the lower-right edge beside the ottoman. This edge tangent is new in r1. The proxy now fits from top to base, with usable headroom and clean space behind its head.",
+      "fix": "Tuck the floor stack out of the front shot's right edge while keeping it beside the ottoman and readable in warudo_right."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_wide / est_nook",
+      "evidence": "The near drape still leaves the window 1 glass as a narrow sliver in warudo_wide. est_nook shows both window assemblies, and warudo_right shows that the nearer casement is intact.",
+      "fix": "Draw window 1's camera-side panel closer to its jamb until a full vertical pane reads in warudo_wide."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_front / warudo_wide / sheet_gray",
+      "evidence": "The neutral preview leaves the proxy face plane dim and the cast shadow hard across the rug medallion. The neutral-light issue from r0 persists.",
+      "fix": "In lighting, bake the planned 18-degree window key and lift the avatar face plane with soft bounce."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_right / est_nook",
+      "evidence": "The r0 blue-to-gray horizon persists behind the casements. The audit still lists Default-Skybox, and Warudo ignores the scene skybox.",
+      "fix": "In lighting, place the planned Warudo-compatible HDRI sky dome with a leafy or townhouse exterior."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_wide / est_nook",
+      "evidence": "The ceiling field still reads tan-brown alongside the warm-ivory cornice. The art bible assigns both the ivory role.",
+      "fix": "In materials, bring the ceiling field toward #E4D9C3 and compare it with the cornice after the bake."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_left / est_desk",
+      "evidence": "The retained chest lid still catches a broad pale highlight. Fine speckling remains along its upper edge and the picture rail, with no conclusive overlap pattern across the stills.",
+      "fix": "In materials, tune the chest lid to satin walnut and compare the speckled edges across adjacent captures."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_front / warudo_left / warudo_right",
+      "evidence": "Several bookcase shelves repeat the same dark spine and gold-band pattern with a similar leaning tan volume. The repetition is local to the shelf bands at the frame edges. The hierarchy lists ten variations of books_rows.",
+      "fix": "Swap one prominent repeated row on each case for the plan's second book-row asset and use the existing shelf gaps."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_left / warudo_wide / est_desk",
+      "evidence": "The pair of candlesticks, desk plant, sill plant and off-center pendant resolve most of the r0 dressing shortfall. The hierarchy accounts for the clock and shelf ceramic among the four planned personal objects. A brass vase and reading glasses are unverified, and the shelf plant reads as an upright pot.",
+      "fix": "Place a small brass vase and reading glasses in the shelf gaps, and swap the shelf pot for the planned trailing plant."
+    },
+    {
+      "severity": "minor",
+      "area": "warudo",
+      "view": "audit",
+      "evidence": "The r0 EnvironmentSettings warning remains the audit's sole warning. This check is audit-based. The audit reports zero cameras and only Standard and EnvHarness/FoliageTwoSided shaders.",
+      "fix": "Before export, add EnvironmentSettings and copy the finalized environment settings into it."
+    }
+  ]
+}

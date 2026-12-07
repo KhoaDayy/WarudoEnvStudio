@@ -1,0 +1,123 @@
+{
+  "pass": false,
+  "score": 7.54,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 6.7,
+      "note": "In warudo_right the nook casement reads as sky above a roofline, opposite window rows and low linden leaves. In est_nook the nearer casement shows the clearest rows while the far casement supplies foliage. In warudo_wide the sash, fall of the curtain and oblique reveal leave two narrow strips that show pieces of the opposite windows. The grid does not read at native frame size. The 2-second judgment is a visual read of the saved frames."
+    },
+    {
+      "name": "lighting",
+      "score": 8,
+      "note": "The lighting score covers preservation of the baseline value structure. In sheet_gray and est_desk the window stripe remains on the floor and off the avatar's head, as in reference 05. In warudo_front the proxy and sage wall retain their separation. Exterior brightness and the interior cast await the lighting re-gate and carry no score deduction. Across the nine main shots and exterior_overview the maxima are blackFrac 0.040, clippedFrac 0.035 and magentaFrac 0, all within the rubric limits."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.2,
+      "note": "The exterior_overview puts muted ochre, cream and pale grey plaster beside slate and soft blue sky. The olive linden leaves low in exterior_window_1 sit naturally against the sage study and ivory trim in warudo_right, consistent with board tiles 02 and 10. The lavender cast on shaded oak in top and est_nook is deferred to lighting and excluded from this score."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8,
+      "note": "The head in warudo_front, warudo_left, warudo_right and warudo_wide stays against plain sage plaster. The casement, floor lamp and leaf silhouettes in warudo_right are well to the side, and the sideboard and rug sit below the head zone. Against all seven matched optimization views, changes of at least two RGB code values are confined to the glazing regions. The front frame is pixel-identical and the left frame has only nine one-code-value differences."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.4,
+      "note": "The matte plaster, dark joinery, clay and slate roofing and cobblestone setts read as their intended surfaces in exterior_overview and exterior_window_1. Fine cornice and glass-edge steps are visible at this resolution. The stills show no clear z-fighting, floating exterior props, gross intersections or stretched maps. The staging manifest records Poly Haven CC0-1.0 sources for plaster, brick, roof tiles, wood, bark and setts, and original procedural foliage and meshes. The audit records 71,066 tris including the dome, 8 materials, 1024 px maximum exterior textures, 64 static exterior renderers with UV2 meshes and zero saved exterior realtime lights."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.8,
+      "note": "The close linden canopy, opposite façade plane, then dormers and thin clouds give exterior_window_1 a clear near-to-far read. In exterior_window_2 the canopy screens the lower right while pale masonry and lower-contrast roof and sky recede above it. The softer distance values keep the street subordinate to the nook in est_nook. The procedural shader and dome are mod-local in the audit, and the dependency check lists no photo/HDR panoramas or scene or shipped assets outside the mod."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 6.7,
+      "note": "In exterior_overview the cornices, tall windows, ironwork, pitched roofs, lindens and setts share a restrained Altbau vocabulary. Street-to-sill rise is about 7.4 m and the opposite bay pivots are about 19.1–19.5 m from the window wall, within the 15–20 m brief. The upper storeys are compressed and the repeated three-bay parcels, centered doorways and level dormer band make the row look copied. The audit reports zero errors and zero exterior shader errors. Its EnvironmentSettings warning belongs to export."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Fixed wide casement sightline",
+      "view": "warudo_wide",
+      "evidence": "At 1280×720, the nook casement shows a blue top and green low in the panes. Its upper and middle portions show clipped fragments of individual opposite windows. A recognizable façade window stack takes a crop or a closer view. The other casement is largely off-frame.",
+      "root_cause": "Exterior geometry placement within a fixed, oblique aperture. The baseline shows the same curtain and reveal limits. The surviving glazing rays in this round intersect portions of bay openings and intervening masonry, so the exterior layout does not present a complete stack in the available strip. warudo_right and est_nook reveal the same kind of geometry clearly when the aperture is wider.",
+      "owner_stage": "assembly_exterior",
+      "blocking": true,
+      "fix": "Re-center one existing stack of opposite windows within the widest exposed strip of the nook casement. Check that the near crown remains low in the frame and that the stack and sky read in the unchanged warudo_wide capture at native size."
+    },
+    {
+      "severity": "minor",
+      "area": "Upper-storey proportion",
+      "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "evidence": "The upper three floors visibly stack closer than the nominal 3.4 m cadence. The saved upper bay meshes span 9.28 m before their 0.91 height scale, giving 8.44 m total or about 2.81 m per upper level. The entrance level is about 3.32 m and the four-storey row still reads at a plausible residential scale.",
+      "root_cause": "Geometry proportion. The 0.91 vertical scale is applied across the installed upper bay modules in the audited scene. Their more compact cadence exists in the physical mesh placement.",
+      "owner_stage": "assembly_exterior",
+      "blocking": false,
+      "fix": "Bring the upper window spacing closer to 3.4 m where the available roofline clearance allows it. Check sky visibility in all three acceptance framings."
+    },
+    {
+      "severity": "major",
+      "area": "Opposite townhouse repetition",
+      "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "evidence": "The middle ochre parcel repeats the same arched window and rail in three adjacent bays. The gray and cream parcels change the trim but repeat their own bays on the same pitch, with centered entrances, shared cornice height and regularly spaced dormers. This rhythm persists in grayscale and is visible through both close-ups.",
+      "root_cause": "Geometry and placement. The saved row repeats each bay model three times per 10.8 m parcel on a 3.6 m grid. The roofs use two prefabs on a common elevation. Tint and façade setbacks make the parcels distinct in color but leave a conspicuously uniform silhouette and window rhythm.",
+      "owner_stage": "assembly_exterior",
+      "blocking": true,
+      "fix": "Vary the central ochre parcel and one adjacent parcel using the existing material slots. Keep a single ochre balcony pair or centered balcony and change the neighboring dormer count or spacing to break the repeated silhouette."
+    },
+    {
+      "severity": "major",
+      "area": "Avatar key-to-fill carryover",
+      "view": "warudo_front / warudo_left / warudo_right / warudo_wide",
+      "evidence": "The proxy face still has the soft baseline gradient. Its pixels match the optimization capture, and the r00 manifest retains the accepted interior bake. Ledger L002's latest paired right-view measurement was 1.679:1 against about 2:1.",
+      "root_cause": "Light/GI. The accepted avatar bounce is still the source of the soft, relatively low face key seen in the fixed rig. The preview lights are restricted to exterior meshes.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "At the lighting re-gate, tune the existing avatar bounce and remeasure the same face patch and its fill-only pair against the 2:1 target."
+    },
+    {
+      "severity": "minor",
+      "area": "Exterior preview values",
+      "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "evidence": "Cream and ochre wall planes and their mouldings flatten toward similar bright values through the glass. The manifest identifies two temporary exterior-only directionals in the captures and the saved audit records zero exterior realtime lights.",
+      "root_cause": "Light/sky/GI. These frames combine temporary exterior sun and fill with the accepted interior bake. They do not represent final exterior baked sky and sun separation.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "During the scheduled rebake, balance exterior sun and sky fill so recessed windows and cornices keep readable separation through the glass."
+    },
+    {
+      "severity": "major",
+      "area": "Shaded parquet color cast",
+      "view": "top / est_nook / warudo_wide",
+      "evidence": "The broad shaded floor still reads lavender-pink against the honey-oak target in board tiles 08 and 10. The warm strips on the same floor retain their prior color, and the colored floor areas match optimization r00 within one code value.",
+      "root_cause": "Light/sky/GI carryover. The cool cast follows the shade and sun division on one continuous floor and is retained by the unchanged interior bake.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Use the scheduled lighting rebake to neutralize the shaded floor bounce toward honey oak while retaining the warmer direct pools."
+    },
+    {
+      "severity": "major",
+      "area": "Warudo environment settings carryover",
+      "view": "audit / warudo_wide",
+      "evidence": "The audit repeats the missing EnvironmentSettings warning from ledger L008. The wide capture uses the Unity preview rig.",
+      "root_cause": "Export/Warudo packaging. The saved scene has no EnvironmentSettings component for the mod environment settings handoff.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "Add EnvironmentSettings and copy the current scene environment settings before the Warudo export."
+    }
+  ],
+  "deferred_summary": {
+    "lighting": [
+      "Carry L002 into the lighting re-gate and repeat the paired face measurement.",
+      "Rebake and verify exterior sun/sky balance, recessed-window separation and the lavender-pink shaded parquet."
+    ],
+    "export": [
+      "Carry L008 into export and verify EnvironmentSettings on the saved mod scene."
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "envName": "AfternoonStudy",
+ "stage": "materials",
+ "round": 1,
+ "profile": "standard",
+ "passScore": 7.5,
+ "snapshot": "materials-r01",
+ "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/materials-r01.unity",
+ "captures": {
+  "views": [
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/warudo_front.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/warudo_wide.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/warudo_left.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/warudo_right.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/est_nook.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/est_desk.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/top.png"
+  ],
+  "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/sheet.png",
+  "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/sheet_gray.png",
+  "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/compare.png",
+  "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r01/manifest.json"
+ },
+ "previousStageFinal": {
+  "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02",
+  "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly-r2-codex.json"
+ },
+ "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/materials-r01.json",
+ "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+ "referenceBoardGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board_gray.png",
+ "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+ "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+ "measurements": {
+  "before": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/materials-surface-r00.txt",
+  "after": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/materials-surface-r01.txt",
+  "note": "surface-sampled, area-weighted; lid values are computed on the lid triangles only (see changes)"
+ },
+ "captureRig": "unchanged from r00: neutralLight + neutralFill; warudo_front override kept.",
+ "changes": [
+  "MAJOR sideboard lid highlight: lid measured albedo #4B2A1D L0.19, metallic 0, smoothness 0.46 before the fix (so the band was specular from the default-sky reflection at grazing camera angles, not albedo). Lid-only UV mask (14 upward top triangles rasterised into the MS map, 11% of the map) now has grain-driven smoothness 0.12-0.40, mean 0.26 (darker grain = rougher), metallic 0; rest of the commode unchanged at ~0.44. Map: Models/sideboard_low/Textures/GothicCommode_01_MS_fix.png.",
+  "Candlestick brass (brass_candleholders_01, both candles): metallic map binarised, brass areas 1.0 and wax 0.0 (64% of surface area is brass); brass smoothness ~0.59.",
+  "Desk walnut (writing_desk_wood): surface smoothness 0.30 -> 0.40.",
+  "Knit throw (throw_knit): tiling 4 -> 1.6 (larger stitch scale, ~0.75 m per tile) and normal 1.3 -> 2.0 so the weave reads faintly on the fold (see extraEvidence close-up under the neutral key)."
+ ],
+ "snapshotLimitation": "env_harness snapshots store the scene only; material asset edits are not in snapshots. Rollback data: original MS maps untouched, original values in runs/materials-inventory-pre.txt.",
+ "carriedToLaterStages": [
+  "lighting: proxy face plane dim and shadow on rug; sky dome / window exterior; ceiling vs cornice under bake; reflection probe (box-projected) will replace the default-sky reflections",
+  "shaders: mantel clock glass (opaque black); window glass",
+  "export: EnvironmentSettings",
+  "assembly/optimization residual minors: book-row repetition, picture-rail edge aliasing, composition minors (window-1 sliver, floor stack at warudo_front edge)"
+ ],
+ "stageSpec": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/stages.md#6-materials",
+ "rubric": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/review-rubric.md",
+ "previousRound": {
+  "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00",
+  "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/materials-r0-codex.json"
+ },
+ "extraEvidence": [
+  "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials_adhoc/r01_throw_closeup_neutral.png"
+ ]
+}

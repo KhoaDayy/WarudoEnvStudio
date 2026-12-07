@@ -1,0 +1,390 @@
+{
+  "envName": "AfternoonStudy",
+  "stage": "assembly_exterior",
+  "round": 2,
+  "profile": "standard",
+  "passScore": 7.5,
+  "fixRoundLimit": 2,
+  "producer": {
+    "projectId": "warudoenvstudio",
+    "sessionId": "warudoenvstudio-25",
+    "agent": "codex",
+    "effort": "high",
+    "accountIdentity": "Resolve current producer account in Orchestrator at review dispatch",
+    "priorProducerSessionId": "warudoenvstudio-21"
+  },
+  "snapshot": "assembly_exterior-r02",
+  "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly_exterior-r02.unity",
+  "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly_exterior-r02_assets/manifest.json",
+  "beforeStageSnapshot": "assembly_exterior-pre",
+  "beforeStageSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly_exterior-pre.unity",
+  "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly_exterior-pre_assets/manifest.json",
+  "rollbackBeforeChange": {
+    "scene": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/exterior-change-pre.unity",
+    "assets": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/exterior-change-pre_assets/manifest.json"
+  },
+  "captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/top.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/exterior_window_1.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/exterior_window_2.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r02/manifest.json",
+    "exteriorOverview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r02/exterior_overview.png",
+    "exteriorOverviewManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r02/manifest.json",
+    "exteriorOverviewGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r02/sheet_gray.png"
+  },
+  "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/assembly_exterior-r02.json",
+  "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+  "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+  "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+  "issueLedger": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/issue_ledger.json",
+  "stagingManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/staging/exterior/manifest.json",
+  "priorInteriorBaseline": {
+    "reviewRequest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-r0-request.json",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-r0-codex.json",
+    "snapshot": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-r00.unity",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization/r00/manifest.json"
+  },
+  "blockoutCheckpoint": {
+    "snapshot": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/exterior-blockout.unity",
+    "captureManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/exterior_blockout/r00/manifest.json"
+  },
+  "reviewOutput": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly_exterior-r2-codex.json",
+  "focus": [
+    "L009: inspect the two existing aligned openings in the fixed warudo_wide right casement strip above the lamp. Check sky at the top and linden low in the pane.",
+    "Roof-junction regression reported in r01: inspect exterior_window_2 and exterior_overview and verify the capped step and seated chimney on the far-right slate roof behind the cream parcel.",
+    "Verify no new regressions. L010 was resolved in r01; the central oak/cream parcel rhythm stays as reviewed. Lighting issues remain deferred."
+  ],
+  "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": false,
+    "neutralFill": false,
+    "avatarProxy": true,
+    "exposureEV": 0,
+    "toneMapping": "none",
+    "renderMode": "Unity 2021.3.45f2 Built-in RP linear color space, fixed sRGB ARGB32 capture, 4x MSAA",
+    "lightingMode": "Accepted interior bake, procedural sky and two temporary directional lights restricted to the exterior mesh layer during capture. No lights or layer changes are saved.",
+    "exteriorPreviewLights": [
+      {
+        "name": "Sun",
+        "rotationEuler": [
+          18,
+          96,
+          0
+        ],
+        "intensity": 1.4,
+        "colorRGB": [
+          1,
+          0.82,
+          0.64
+        ],
+        "shadows": "Soft"
+      },
+      {
+        "name": "Sky fill",
+        "rotationEuler": [
+          38,
+          -74,
+          0
+        ],
+        "intensity": 0.96,
+        "colorRGB": [
+          1,
+          0.96,
+          0.91
+        ],
+        "shadows": "None"
+      }
+    ],
+    "avatar": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "headingY": 0,
+      "proxy": "1.60 m neutral Standard-material capsule"
+    },
+    "viewRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+    "viewOrder": [
+      "warudo_front",
+      "warudo_wide",
+      "warudo_left",
+      "warudo_right",
+      "est_nook",
+      "est_desk",
+      "top",
+      "exterior_window_1",
+      "exterior_window_2"
+    ],
+    "overviewView": "exterior_overview",
+    "overviewHeightAboveStreet_m": 7.5,
+    "vfx": {
+      "prerollSeconds": 7,
+      "renderTimeAfterPrerollSeconds": 0,
+      "systems": [
+        {
+          "name": "Window Shafts • Floating Dust",
+          "randomSeed": 12841,
+          "useAutoRandomSeed": false
+        },
+        {
+          "name": "Teacup • Steam",
+          "randomSeed": 54197,
+          "useAutoRandomSeed": false
+        }
+      ]
+    },
+    "poses": {
+      "warudo_front": {
+        "position": [
+          0,
+          1.35,
+          2.6
+        ],
+        "lookAt": [
+          0,
+          0.85,
+          0
+        ],
+        "fov": 42
+      },
+      "warudo_wide": {
+        "position": [
+          0,
+          1.7,
+          5.5
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 50
+      },
+      "warudo_left": {
+        "position": [
+          -1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "warudo_right": {
+        "position": [
+          1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "est_nook": {
+        "position": [
+          2.45,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          -1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "est_desk": {
+        "position": [
+          -2.55,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "top": {
+        "position": [
+          0,
+          3.32,
+          2
+        ],
+        "lookAt": [
+          0,
+          0,
+          2
+        ],
+        "fov": 102,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "exterior_window_1": {
+        "position": [
+          -2.48,
+          1.91,
+          -0.68
+        ],
+        "lookAt": [
+          -20.9,
+          1.13,
+          -4.3
+        ],
+        "fov": 54
+      },
+      "exterior_window_2": {
+        "position": [
+          -2.44,
+          1.92,
+          2.5
+        ],
+        "lookAt": [
+          -20.9,
+          1.14,
+          0.7
+        ],
+        "fov": 54
+      },
+      "exterior_overview": {
+        "position": [
+          -7.0,
+          0.55,
+          -1.4
+        ],
+        "lookAt": [
+          -22.45,
+          0.75,
+          -4.4
+        ],
+        "fov": 61
+      }
+    },
+    "temporaryAmbientProbe": {
+      "description": "Same fixed probe for both rounds. Unity recomputes a brighter cached procedural sky probe on scene reload; the historical r00 cache is unavailable. Capture only, restored afterward.",
+      "proceduralProbeMultiplier": 0.08,
+      "coefficients": [
+        0.268159837,
+        0.155212671,
+        -0.0258963574,
+        0.0841951,
+        0.0767497942,
+        0.0314859226,
+        -0.03180072,
+        -0.00705105765,
+        -0.0204817466,
+        0.3047352,
+        0.2429936,
+        -0.0129677244,
+        0.08392632,
+        0.0595438741,
+        0.0348712355,
+        -0.0473403633,
+        -0.00618025,
+        -0.03447191,
+        0.423288375,
+        0.441176951,
+        -0.00245171553,
+        0.08549885,
+        0.02991555,
+        0.046988558,
+        -0.08375351,
+        -0.00451906258,
+        -0.0717956
+      ]
+    }
+  },
+  "beforeRoundSnapshot": "assembly_exterior-r02-pre",
+  "beforeRoundSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly_exterior-r02-pre.unity",
+  "assetBackupBeforeRound": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly_exterior-r02-pre_assets/manifest.json",
+  "priorRequest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly_exterior-r1-request.json",
+  "priorVerdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly_exterior-r1-codex.json",
+  "originalR00Captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/top.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/exterior_window_1.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/exterior_window_2.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r00/manifest.json",
+    "exteriorOverview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r00/exterior_overview.png",
+    "exteriorOverviewManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r00/manifest.json"
+  },
+  "matchedR00Captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/top.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/exterior_window_1.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/exterior_window_2.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_matched/r00/manifest.json",
+    "exteriorOverview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview_matched/r00/exterior_overview.png",
+    "exteriorOverviewManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview_matched/r00/manifest.json",
+    "exteriorOverviewGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview_matched/r00/sheet_gray.png"
+  },
+  "edits": {
+    "wideStack": "Tightened the nearby-facing silhouette of the distant ochre window stack by narrowing the two target openings, raising their sills and making the recess shallower. Kept the existing casing and glazing kit, unchanged rig and r01 linden height.",
+    "roofJoint": "Capped the inward-faced west end of the higher slate roof with a profile-fitting gable reaching below the cream roof. Extended the adjacent chimney shaft into the slate roof body. Kept the reviewed cornice step and dormer spacing."
+  },
+  "captureComparisonNote": "Compare r02 to r01, which have the same reload sequence and the same temporary ambient probe, lights, cameras, 4x MSAA and seeded seven-second preroll. The original and matched r00 packages remain available. Judge the wide sightline at native 1280x720. The diagnostic crop only locates the glazing strip.",
+  "priorR01Captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/top.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/exterior_window_1.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/exterior_window_2.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior/r01/manifest.json",
+    "exteriorOverview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r01/exterior_overview.png",
+    "exteriorOverviewManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r01/manifest.json",
+    "exteriorOverviewGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_exterior_overview/r01/sheet_gray.png"
+  },
+  "diagnosticCrop": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/exterior-wide-detail-r02-final.png"
+}

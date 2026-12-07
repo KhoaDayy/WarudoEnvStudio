@@ -1,0 +1,38 @@
+{
+  "stage": "art_direction",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 0,
+    "staticRenderers": 0,
+    "triangles": 0,
+    "vertices": 0,
+    "materials": 0,
+    "textures": 0,
+    "textureMB": 0.0,
+    "shaders": {},
+    "lights": 0,
+    "realtimeOrMixedLights": 0,
+    "lightmaps": 0,
+    "directionalMode": "n/a",
+    "lightmapper": "n/a",
+    "reflectionProbes": 0,
+    "lightProbeGroups": 0,
+    "prefabInstancesWithOverrides": 0,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "Default-Skybox",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxRealtimeLights": 3,
+    "maxTexMB": 500,
+    "maxTexSize": 2048
+  }
+}

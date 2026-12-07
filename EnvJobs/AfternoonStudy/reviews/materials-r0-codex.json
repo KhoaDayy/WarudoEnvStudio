@@ -1,0 +1,128 @@
+{
+  "pass": false,
+  "score": 7.6,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.4,
+      "note": "In warudo_front the proxy is fully framed with plain sage plaster behind its head. The top view shows no freestanding prop in the central avatar zone, and warudo_wide places the writing desk and reading nook on opposite sides of that zone. The loose books clip the lower-right edge in warudo_front, and the drapes reduce window 1 to a sliver in warudo_wide."
+    },
+    {
+      "name": "lighting",
+      "score": 7.5,
+      "note": "Appropriate for materials inspection. In sheet_gray the oak, painted trim and walnut separate by value, and the proxy remains readable against the back wall. Its front plane is dim in warudo_front and its shadow cuts across the rug in warudo_wide. Against assembly r02, the upward neutralFill makes the ceiling mottling readable in est_nook while the taupe cast and the pale sideboard lid remain plainly visible. No obvious flattering washout or masking is visible. The comparison also includes material changes, so it cannot isolate the fill. Retain the fill only in the optional neutral diagnostic preset and turn it off for lighting and subsequent final-look captures."
+    },
+    {
+      "name": "color_harmony",
+      "score": 7.5,
+      "note": "In compare and warudo_wide the sage wall, honey-oak floor, dark walnut, and faded madder and indigo rug occupy the roles in board tile 10. The foreground parquet in est_nook is more orange than tile 08, consistent in direction with the planned warm tint. The carry-over ceiling issue is improved but remains visible as taupe beside the ivory cornice in est_nook and est_desk. Ceiling_Ivory measures #DFD5BE at L0.84 in both tables, and r00 trim measures #E0D5BF at L0.84. Both satisfy the 0.72–0.86 ivory albedo range."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8,
+      "note": "In warudo_left and warudo_right the proxy's head clears the picture rail, bookcase uprights, lamps, foliage and window mullions. In warudo_wide the desk lamp and globe identify the writing area and the cognac chair and tea table identify the nook. The pale sideboard lid creates a secondary horizontal accent in warudo_left below the head."
+    },
+    {
+      "name": "material_quality",
+      "score": 6.5,
+      "note": "The herringbone staves in top, wall mottling in warudo_front and curtain folds in warudo_right have compatible apparent detail scales and no obvious UV stretch. Captures and the supplied audits cannot confirm the numeric texel density. In sheet_gray the brass rods and lamp bases have tighter highlights than the matte drapes and rug. Measured smoothness for wall plaster (0.08), oak (0.36), chair leather (0.40), and curtain brass (0.57, metallic 1.00) falls in the art-bible ranges. The sideboard lid fails the visible satin-walnut check in warudo_left and warudo_right, even though GothicCommode_01 averages 0.44 smoothness and 0 metallic. The seven manifest shots each report blackFrac 0.0, clippedFrac 0.0 and magentaFrac 0.0. The audit reports zero errors, 202,674/900,000 triangles, 59/120 materials, 411.6/500 MB of textures, and 0/3 realtime or mixed lights. It lists a 2,048 px texture cap without per-texture sizes."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.5,
+      "note": "The rust throw, tea service and open book in warudo_right establish a reading break, while the notebook under the banker's lamp in top identifies the writing desk. The neutral rig is appropriate for this pass. The flat blue-gray horizon through both est_nook casements still lacks the leafy exterior shown in board tile 02."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 7.7,
+      "note": "The tall casements, radiators and tied oat drapes in est_nook match the townhouse vocabulary of board tiles 02 and 06. The carved chair and visibly differentiated leather and walnut in warudo_right follow tile 11. The smoother throw surface and repeated gold-banded spines on the left bookcase weaken the scan-level consistency. In warudo_right and top the chair, ottoman, book pile and tea service appear supported, with no obvious unintended floating or interpenetration. The broken picture-rail edge in est_desk does not establish z-fighting from a still. The audit shows zero scene cameras or lights and only Standard and EnvHarness/FoliageTwoSided shaders. The overall score is the equal-weight mean of the seven criteria rounded to one decimal."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_front / warudo_right",
+      "evidence": "The nook's floor book stack clips the lower-right edge in warudo_front and is fully visible in warudo_right.",
+      "fix": "Nudge the stack inward until it clears the front crop while keeping space around the tea table feet."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_wide / warudo_right",
+      "evidence": "Window 1 is a narrow strip between the drapes in warudo_wide. The broader pane reads in warudo_right.",
+      "fix": "Gather the camera-side drape toward its jamb until one full pane reads in warudo_wide."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_front / warudo_wide / sheet_gray",
+      "evidence": "The proxy's front plane is dim in warudo_front and its hard preview shadow crosses the rug medallion in warudo_wide.",
+      "fix": "At lighting, lift the avatar zone with the planned soft window bounce."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "est_nook / est_desk / warudo_wide",
+      "evidence": "Ceiling carry-over remains unresolved in the viewport. Compared with assembly r02, the field is lighter and less brown but still reads taupe beside the warm-ivory cornice. Measured ceiling and trim albedo are both L0.84.",
+      "fix": "At lighting, lift the ceiling bounce until the field reads as shaded ivory beside the cornice."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_right / est_nook",
+      "evidence": "The panes show a flat blue-gray horizon. The audit lists Default-Skybox, which Warudo ignores.",
+      "fix": "At lighting, use the planned late-afternoon HDRI sky dome with leafy or townhouse detail visible through the casements."
+    },
+    {
+      "severity": "major",
+      "area": "materials",
+      "view": "warudo_left / warudo_right / sheet_gray",
+      "evidence": "Sideboard carry-over remains unresolved. A broad, nearly uniform pale band covers most of the lid in warudo_left and stays visible in warudo_right. The grain disappears in the band while it remains legible on the drawer fronts. The same value break in sheet_gray reads as a different finish and fails the plausible PBR requirement for satin walnut.",
+      "fix": "Adjust the lid's effective roughness locally toward the low-smoothness end of satin walnut until its grain stays legible in both neutral-lit obliques."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_left / sheet_gray",
+      "evidence": "The candlestick bases show metallic glints beside the clock, but brass_candleholders_01 measures 0.63 metallic against a brass target of 1.00. The material measurement cannot show which pixels are brass.",
+      "fix": "Set the candlesticks' brass pixels to metallic 1.00 and keep the candle wax dielectric."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_wide / est_nook",
+      "evidence": "The writing desk's visible walnut pedestal reads flat beside the bookcase. writing_desk_wood measures 0.30 smoothness against the 0.40–0.55 satin-walnut target.",
+      "fix": "Bring the desk's walnut smoothness up to 0.40 and check the pedestal in the wide view."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_right / top",
+      "evidence": "Throw carry-over remains unresolved at capture scale. The rust throw's outer fold still reads smooth in the oblique and overhead views. The new throw_knit entry measures 0.10 smoothness and 0 metallic, which fits the wool target.",
+      "fix": "Adjust the knit normal strength so the weave is faintly visible on the outer fold in warudo_right."
+    },
+    {
+      "severity": "minor",
+      "area": "tech",
+      "view": "est_desk / est_nook",
+      "evidence": "Picture-rail carry-over remains unresolved. The thin bright edge still breaks into small steps along the sage walls. The steps follow the diagonal edge in both stills, so the evidence is compatible with subpixel aliasing.",
+      "fix": "Compare the rail in a slightly shifted capture at higher antialiasing before touching the geometry."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_left / warudo_right",
+      "evidence": "Multiple levels of the end bookcases repeat the same gold-banded dark spines and leaning tan book. These repeats remain outside the proxy's head area.",
+      "fix": "Replace one prominent repeated shelf row on each bookcase with the second planned book-row asset."
+    },
+    {
+      "severity": "minor",
+      "area": "warudo",
+      "view": "audit",
+      "evidence": "The sole warning is the missing EnvironmentSettings component. The audit also records zero lightmaps, so Directional mode and runtime parity await the later stages.",
+      "fix": "Before export, add EnvironmentSettings and copy the finalized environment settings into it."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "pass": true,
+  "score": 8.17,
+  "verdict": "PASS",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.4,
+      "note": "In warudo_front, the rug and sideboard center Surimukeki, the bookcases frame the edges, and quiet sage plaster separates the head and halo from the room dressing. The front painting is above the crop, with an estimated 90 px from its projected lower edge to the silhouette top. It is visible above the avatar in warudo_wide and the obliques. The sideboard tapers' inherited height-band encroachment is tracked as L014."
+    },
+    {
+      "name": "lighting",
+      "score": 8.2,
+      "note": "In sheet_gray and est_nook/est_desk, the ivory ceiling and shaded furniture stay readable while the raking parquet and desk-side skirting carry the highlights. Frame means are 0.333–0.401. The atlas and lighting data hashes match the accepted rebake. Inspection found no new seams, leaks or bake blotches. The saved desk and floor lamps are baked, and the sole realtime light is the shadowless avatar bounce."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.3,
+      "note": "The sage plaster, honey-oak floor and restrained madder/olive rug agree with the board in warudo_wide and top. Warm highlights stay concentrated around the floor and casements, with cool blue retained outside. A shaded top parquet sample reads about #7F4E2A, a warm hue of about 25 degrees."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.1,
+      "note": "The avatar's head and halo stay distinct against the central panel in front, wide and both obliques. The brass desk lamp at screen left and the pleated shade at right direct attention to their clusters, while the tall window only leads the composition in the nook establishing view. Peak per-shot blackFrac is 0.007, clippedFrac 0.003 and magentaFrac 0.000, all within the rubric thresholds."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.8,
+      "note": "The walnut sideboard grain in warudo_front, curtain folds and glazing in warudo_right, and herringbone and rug motifs in top retain their matched detail. Glass, foliage and other materials remain present. The inspected frames show no evident z-fighting, floating or interpenetration, stretching or new tiling artifacts. Fine floor and rug detail reads at full frame."
+    },
+    {
+      "name": "atmosphere",
+      "score": 8.2,
+      "note": "Fine window-shaft motes and soft, low-opacity teacup steam remain present, including the wisps against the sage wall and nook chair in est_desk. They retain the scale, opacity and restrained appearance of vfx/r01. The seven-second seeded r00 sample records 16 dust and 8 steam particles across two systems, and warudo_front stays clear. The matched lighting stills have no preroll; the localized particle differences are consistent with that sampling change. Motion is outside the still evidence."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 8.2,
+      "note": "The banker lamp and writing desk at left, tea nook at right and masonry/foliage through the casements in est_nook read as one lived-in Altbau. All seven matched pairs preserve the environment; the saved scene, bake and parquet material match the rebake. The audit has zero errors and reports 273,181/900,000 triangles, 70/120 materials, 377.1/500 MB and 1/3 realtime or mixed lights. The standard budget records a 2048 px cap and reports compliance. Exterior retains 70,480 triangles including the dome, seven renderer materials, 1024 px maximum textures, 64 baked renderers and zero realtime lights, matching the accepted exterior evidence (eight materials including sky GI in the exterior audit). All 347 dependencies are inside the mod; both outside-mod lists are empty and the EditorOnly avatar is absent from the saved scene and dependency set. The EnvironmentSettings warning is for export."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Warudo frontal taper height",
+      "view": "warudo_front",
+      "evidence": "In the 1280x720 warudo_front image the two taper tips sit at x≈503/532 and y≈141, left of the head outline. Projecting the tips back to the saved candle depths (z≈-1.85 m) gives y≈1.26 m, within the required 1.07–1.37 m band. The tapers, clock, and wall match the same-rig baseline, and the clock crown is near y≈1.06 m.",
+      "root_cause": "geometry/placement. Candle_Sideboard and Candle_Sideboard_2 sit on the sideboard at y≈0.903 m. Their tall profiles enter the real avatar's height band in the matched baseline as well as r00.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Replace the two tall taper-and-holder sets with low votives whose complete silhouettes end below 1.07 m above the floor."
+    },
+    {
+      "severity": "major",
+      "area": "L002 avatar key-to-fill carryover",
+      "view": "warudo_front / warudo_wide / warudo_left / warudo_right",
+      "evidence": "Matched display-luma face medians in front/wide/left/right are 0.482/0.485/0.454/0.442 in both rounds; ellipses (cx,cy,rx,ry) = (638,162,15,14), (639,317,5,5), (634,279,10,9), (640,280,10,8). All four meet the 0.40–0.60 target. The supplied stills are live-lit, so the prior fill-only ratio concern cannot be re-measured.",
+      "root_cause": "light/sky/GI. The previous imbalance was linked to the shadowless avatar bounce at face height. The current live-lit medians and face appearance are unchanged from the matched rebake, so the remaining ratio cannot be attributed to a new optimization change.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Measure the same real-avatar face regions with the bounce disabled. If the right view still misses the intended ratio, adjust only the shadowless avatar bounce."
+    }
+  ],
+  "deferred_summary": {
+    "assembly": [
+      "L014: Both sideboard taper tips reach about 1.26 m in the head-height band in the matched front view. Use lower votives."
+    ],
+    "lighting": [
+      "L002: Real-avatar face luminance is within target in all four views. Key-to-fill remains partially verified pending a matched fill-only sample."
+    ]
+  }
+}

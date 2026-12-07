@@ -1,0 +1,41 @@
+{
+  "build": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/export-afternoonstudy-clean-build.json",
+  "prefabFilterEvidence": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/export-afternoonstudy-prefab-filter.json",
+  "package": {
+    "path": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/export/AfternoonStudy.warudo",
+    "sizeBytes": 341544652,
+    "sha256": "7043FFE8EB24410BC600DCA0B3BF3591B333A036E6B27FDB4CA68CA11A76E2F7",
+    "installedHashMatched": true
+  },
+  "technicalAudit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/export-afternoonstudy-r00.json",
+  "unityPreflight": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/export-afternoonstudy-retry-preflight.json",
+  "unityAuthoringAfterBuild": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/export-afternoonstudy-post-build-authoring.json",
+  "authoring": {
+    "prefabInstanceRoots": 109,
+    "prefabAndMetaHashesMatch": true,
+    "sceneHashMatches": true,
+    "bakedLightingHashMatches": true,
+    "note": "UMod restored the saved scene. Its modified LightingData.asset was restored from the verified retry checkpoint and the scene reopened before launching Warudo."
+  },
+  "runtimeCounts": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/warudo-runtime-counts.json",
+  "matched": {
+    "objects": 173,
+    "renderers": 133,
+    "activeRenderers": 133,
+    "bakedRenderers": 85,
+    "directionalLightmaps": 1,
+    "objectAndRendererNameMultisetsMatch": true,
+    "missingMeshes": 0,
+    "missingMaterials": 0,
+    "errorShaders": 0
+  },
+  "environmentSettingsApplied": true,
+  "playgroundCleanup": {
+    "temporarySourceRemoved": true,
+    "topLevelListingMatches": true,
+    "unchangedReadableFiles": 440,
+    "inaccessibleDirectoriesWithUnchangedPaths": 2,
+    "compiledPluginAbsentFromWarudo": true
+  },
+  "originalWarudoStateRestored": true
+}

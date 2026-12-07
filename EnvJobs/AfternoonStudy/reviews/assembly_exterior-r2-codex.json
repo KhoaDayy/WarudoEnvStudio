@@ -1,0 +1,113 @@
+{
+  "pass": false,
+  "score": 7.76,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 7.2,
+      "note": "Up from 6.9. At native 1280 x 720 in warudo_wide, the two pale-facade openings above the lamp are more distinct and their sills separate from the room crossbar and lamp shade. The dark sash/reveal still truncates the left surrounds, so L009 is partially resolved. The unchanged 50-degree pose retains the blue sky and low linden. The larger apertures in warudo_right and est_nook keep the sky, facade and foliage legible at a glance."
+    },
+    {
+      "name": "lighting",
+      "score": 8,
+      "note": "The shaded ivory ceiling and raking parquet stripe retain their separation in sheet_gray, warudo_wide and est_desk, with the stripe clear of the avatar's head as in board tile 05. Both manifest pairs match in camera, exposure, preview lights and VFX sampling. Across the ten individual shots the maximum blackFrac is 0.043, clippedFrac is 0.035 and magentaFrac is 0, below the black and clip flags and with no magenta flag. Lighting carryovers are deferred and excluded."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.2,
+      "note": "exterior_overview preserves distinct muted ochre, cream and pale grey masonry against slate and blue sky. The low olive linden outside warudo_right still pairs with the sage wall and ivory frame from board tiles 02 and 10. The shaded parquet cast belongs to lighting and carries no deduction."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8,
+      "note": "The proxy's head sits against quiet sage plaster with clear negative space in all four Warudo views. The sideboard sits below the head zone, and the bright casement and floor lamp stay to the right in warudo_wide. The audit confines all 686 wide pixels changing by at least two RGB code values to the casement strip and records no changes of that size in the six other room views. All 14 accepted interior bake fingerprints are unchanged."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.4,
+      "note": "Matte plaster, dark joinery, roof tiles and setts retain their accepted surfaces in exterior_overview and exterior_window_1. The matched stills show no new floating, intersections, clear z-fighting, stretching, or pink/black shader failure. The audit records zero scene and exterior shader errors, 70,480 exterior triangles including the dome, 8 materials, 1024 px maximum textures with 512 px roof and joinery maps, 64 static exterior renderers with UV2 and zero saved exterior realtime lights. Whole-scene totals of 273,181 triangles, 70 materials, 370.5 MB of textures and one realtime or mixed light are within both the recorded audit and standard profile budgets."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.8,
+      "note": "In both exterior_window views, foreground linden leaves, the opposite recessed window planes and the pitched roofs under thin clouds preserve the near, middle and far street layers. In est_nook the blue sky and brighter facade remain subordinate to the quiet reading nook. The audit identifies a mod-local procedural sky dome shader, no photo/HDR panoramas and no outside-mod scene or shipped dependencies."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 7.7,
+      "note": "Up from 7.4 because the geometric roof return closes L012 and seats the chimney visually in exterior_window_2 and exterior_overview. L010 remains resolved. The overview, grayscale and paired casement views retain the differentiated ochre and cream parcels and period vocabulary of plaster, cornices, tall windows, ironwork, dormers and setts. The four-storey massing remains plausible at the previously accepted street depth, with the minor compact cadence still visible. No new geometry defect was identified in the matched views."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "Upper-storey proportion",
+      "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "evidence": "Unresolved, minor. exterior_overview and both window close-ups retain a plausible four-storey row with the same compact upper window spacing as r01. Round 0 measured about 2.81 m per upper level against the nominal 3.4 m cadence, and r02 shows no visible change to that overall cadence.",
+      "root_cause": "Geometry/placement. The compact spacing is visible between the facade's upper rows in both close-ups and persists across the matched overview and gray sheet.",
+      "owner_stage": "assembly_exterior",
+      "blocking": false,
+      "fix": "Increase upper row spacing only where the fixed casements retain their sky clearance."
+    },
+    {
+      "severity": "major",
+      "area": "Fixed wide casement sightline (L009)",
+      "view": "warudo_wide",
+      "evidence": "Partially resolved. At native 1280 x 720, the unchanged warudo_wide casement retains the blue sky strip and low linden crown. Two vertically aligned opposite openings are easier to distinguish above the lamp than in r01, and their sills are clearer. The upper opening's left surround and the lower opening's left jamb still run into the dark room-side sash/reveal edge. The aperture does not show two complete exterior surrounds. warudo_right and est_nook retain their clearer facade rows.",
+      "root_cause": "Geometry/placement. The manifest pair keeps the same lens, pose and aim. The audit localizes the r01-to-r02 change to the thin glazing strip. The revised surrounds still straddle its oblique room-side edge, while wider views show the same kind of rows without that aperture limit.",
+      "owner_stage": "assembly_exterior",
+      "blocking": true,
+      "fix": "Shift or narrow just the two affected opposite window surrounds until both have visible clearance from the sash/reveal in the fixed 1280 x 720 wide view. Retain the blue sky strip and low linden crown."
+    },
+    {
+      "severity": "major",
+      "area": "Avatar key-to-fill carryover (L002)",
+      "view": "warudo_front / warudo_left / warudo_right / warudo_wide",
+      "evidence": "Unresolved and deferred. The proxy's soft face gradient is preserved in all four Warudo views. The matched captures and 14 unchanged bake fingerprints support carryover, and there is no new fill-only pair to supersede the earlier 1.679:1 measurement.",
+      "root_cause": "Light/sky/GI. The avatar gradient tracks the accepted interior bounce with the bake held fixed. The preview directionals affect only exterior meshes.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Tune the existing avatar bounce at the lighting re-gate and remeasure the same face patch and fill-only pair against 2:1."
+    },
+    {
+      "severity": "minor",
+      "area": "Exterior preview values",
+      "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "evidence": "Unresolved and deferred. The cream and ochre facade planes in the two casement close-ups and exterior_overview retain the compressed trim and recess contrast seen in r01. The matched manifests use the same temporary exterior sun and fill, and the audit records zero saved exterior realtime lights.",
+      "root_cause": "Light/sky/GI. The same temporary sun and sky fill produce the exterior preview values through the casements in both rounds.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Balance baked exterior sun and sky fill for visible trim and recess separation through the glass."
+    },
+    {
+      "severity": "major",
+      "area": "Shaded parquet color cast (L011)",
+      "view": "top / est_nook / warudo_wide",
+      "evidence": "Unresolved and deferred. The same broad lavender-pink shade borders the warmer direct stripe on the continuous parquet in top, est_nook and warudo_wide. Board tiles 08 and 10 call for honey oak, and the matched captures preserve the r01 floor values.",
+      "root_cause": "Light/sky/GI. The cast follows the baked shade boundary on one continuous floor and persists in the unchanged interior lighting.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Neutralize the shaded floor bounce toward honey oak while preserving the warmer direct stripe."
+    },
+    {
+      "severity": "major",
+      "area": "Warudo environment settings carryover (L008)",
+      "view": "audit / warudo_wide",
+      "evidence": "Unresolved and deferred. The r02 audit still warns that EnvironmentSettings is absent. The sky visible in warudo_wide is from the Unity capture setup.",
+      "root_cause": "Export/Warudo. The saved-scene audit identifies the absent component required to carry the environment settings into the mod.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "Add EnvironmentSettings and copy the scene's current environment settings before export."
+    }
+  ],
+  "deferred_summary": {
+    "lighting": [
+      "L002 remains deferred to lighting for a matched key-to-fill measurement.",
+      "L011 and the exterior preview values remain deferred to the lighting rebake."
+    ],
+    "export": [
+      "L008 remains deferred to export for EnvironmentSettings setup and validation."
+    ]
+  }
+}

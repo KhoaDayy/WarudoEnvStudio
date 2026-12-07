@@ -1,0 +1,145 @@
+{
+  "note": "AfternoonStudy fixed view rig (blockout). warudo_* = harness auto Warudo framings (avatar at [0,0,0] facing +Z); est_* = establishing views inside the room; top = orthographic plan. Reused by all later stages. | assembly: top = interior plan camera under the ceiling (y 3.32, fov 102); the ortho top view only showed the closed room_shell ceiling slab. | assembly r01: warudo_front overridden from auto (pos [0,1.45,2.6] look [0,1.15,0] fov 40) to pos [0,1.35,2.6] look [0,0.85,0] fov 42 so the avatar base and rug stay in frame with less headroom (Codex r0 minor). | 3D exterior change: the last two fixed views are used for assembly_exterior. Lighting and optimization continue with the first seven original views. | exterior_overview is a separate assembly review image at 7.50 m above street grade. | Surimukeki reference revision: shifted position and look-at height for the four Warudo views by the measured real eye line minus the 1.40 m proxy reference; preserved X/Z, angles and FOV. Other views unchanged.",
+  "views": [
+    {
+      "name": "warudo_front",
+      "position": [
+        0,
+        1.083369,
+        2.6
+      ],
+      "lookAt": [
+        0,
+        0.583369,
+        0
+      ],
+      "fov": 42
+    },
+    {
+      "name": "warudo_wide",
+      "position": [
+        0,
+        1.433369,
+        5.5
+      ],
+      "lookAt": [
+        0,
+        0.833369,
+        0
+      ],
+      "fov": 50
+    },
+    {
+      "name": "warudo_left",
+      "position": [
+        -1.83544,
+        1.233369,
+        2.62129
+      ],
+      "lookAt": [
+        0,
+        0.833369,
+        0
+      ],
+      "fov": 45
+    },
+    {
+      "name": "warudo_right",
+      "position": [
+        1.83544,
+        1.233369,
+        2.62129
+      ],
+      "lookAt": [
+        0,
+        0.833369,
+        0
+      ],
+      "fov": 45
+    },
+    {
+      "name": "est_nook",
+      "position": [
+        2.45,
+        2.1,
+        5.5
+      ],
+      "lookAt": [
+        -1.7,
+        0.9,
+        -0.6
+      ],
+      "fov": 62
+    },
+    {
+      "name": "est_desk",
+      "position": [
+        -2.55,
+        2.1,
+        5.5
+      ],
+      "lookAt": [
+        1.7,
+        0.9,
+        -0.6
+      ],
+      "fov": 62
+    },
+    {
+      "name": "top",
+      "position": [
+        0,
+        3.32,
+        2.0
+      ],
+      "lookAt": [
+        0,
+        0,
+        2.0
+      ],
+      "fov": 102
+    },
+    {
+      "name": "exterior_window_1",
+      "position": [
+        -2.48,
+        1.91,
+        -0.68
+      ],
+      "lookAt": [
+        -20.9,
+        1.13,
+        -4.3
+      ],
+      "fov": 54
+    },
+    {
+      "name": "exterior_window_2",
+      "position": [
+        -2.44,
+        1.92,
+        2.5
+      ],
+      "lookAt": [
+        -20.9,
+        1.14,
+        0.7
+      ],
+      "fov": 54
+    },
+    {
+      "name": "exterior_overview",
+      "position": [
+        -7.0,
+        0.55,
+        -1.4
+      ],
+      "lookAt": [
+        -22.45,
+        0.75,
+        -4.4
+      ],
+      "fov": 61
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "version": 2,
+  "envName": "AfternoonStudy",
+  "items": [
+    {
+      "key": "room_shell",
+      "category": "architecture",
+      "description": "Room shell: floor, 4 walls, flat ceiling; ivory cornice (0.25 m cove), picture rail at 2.5 m, 0.18 m skirting board; lime-plaster walls in sage, ivory ceiling",
+      "qty": 1,
+      "targetSize_m": {
+        "longest": 8,
+        "h": 3.4
+      },
+      "priority": "hero",
+      "placementHint": "x -3.2..3.2, z -2.0..6.0, floor y 0, ceiling 3.4",
+      "sourcePref": "procedural",
+      "candidates": [],
+      "notes": "ProBuilder/primitive shell with colliders; window and door openings cut where listed in style.json openings"
+    },
+    {
+      "key": "tall_window",
+      "category": "architecture",
+      "description": "Tall timber double-casement window with transom, ivory painted frame (70 mm), 6 glass panes, 0.35 m deep plaster reveal, painted sill board",
+      "qty": 2,
+      "targetSize_m": {
+        "h": 2.6,
+        "longest": 1.3
+      },
+      "priority": "hero",
+      "placementHint": "-X wall, centres z -0.75 and z 2.4, sill 0.55 m (window 1 moved from -0.6 in r1)",
+      "sourcePref": "procedural",
+      "candidates": [],
+      "notes": "glass uses custom BiRP glass shader in the materials/shaders stage; exterior seen through it = sky dome"
+    },
+    {
+      "key": "radiator",
+      "category": "architecture",
+      "description": "Cast-iron column radiator painted ivory, under each window (story detail, no pipes on walls)",
+      "qty": 2,
+      "targetSize_m": {
+        "h": 0.6,
+        "longest": 1
+      },
+      "priority": "filler",
+      "placementHint": "centred under each window, 0.08 m from wall",
+      "sourcePref": "procedural",
+      "candidates": []
+    },
+    {
+      "key": "panel_door",
+      "category": "architecture",
+      "description": "Four-panel painted door with moulded architrave and brass knob, closed",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 2.4,
+        "longest": 0.95
+      },
+      "priority": "secondary",
+      "placementHint": "+X wall, centre z 4.4",
+      "sourcePref": "procedural",
+      "candidates": []
+    },
+    {
+      "key": "reading_armchair",
+      "category": "seating",
+      "description": "Reading armchair: worn cognac/tan leather club or wingback chair, dark walnut feet, softened edges (ref 11 is the material target)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 1.05
+      },
+      "priority": "hero",
+      "placementHint": "reading nook near window 1: about (-2.2, 0, -0.5), yaw toward room centre (~120 deg), not in avatar clear zone",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab:cb7ec199c6164acb9e53d7610195c47a 'Leather armchair' by gabszf (CC-BY, 16.5k faces) - worn tan club chair, PRIMARY",
+        "sketchfab:b7235310a7a74d10b591b85a1b16437b 'Leather Armchair (gamedev)' by gluma (CC-BY, 23.3k faces) - oxblood/cognac chesterfield, ALT (tint toward #8A4B2A if too red)",
+        "sketchfab:ae47fb3d061045569f1089aaabd840ca 'old_leather_armchair' by radiosoldat.g (CC-BY, 1.9k faces) - low-poly fallback, dark worn leather"
+      ],
+      "rejected": [
+        "polyhaven:ArmChair_01 - fabric; would only match cognac leather after heavy repainting (materialRules)",
+        "sketchfab:ea69870f27734162b54cd09931e9defa 'Vintage Club Armchair' - tagged ai-generated",
+        "sketchfab Rubens/Kubrick wingbacks by made-it - CC BY-NC (not distributable)"
+      ],
+      "boardRef": "refs/12_sf_hero_candidates_chair_lamp_rug.jpg (top row), refs/11 (material target)"
+    },
+    {
+      "key": "desk_chair",
+      "category": "seating",
+      "description": "Walnut open-arm desk chair with upholstered seat (sage or ochre fabric)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.95
+      },
+      "priority": "secondary",
+      "placementHint": "at the writing desk, about (2.2, 0, 0.6), pulled out, angled",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:GreenChair_01 (PRIMARY; walnut frame, sage upholstery)",
+        "polyhaven:Rockingchair_01 (alt, as reading-nook extra)"
+      ]
+    },
+    {
+      "key": "footstool",
+      "category": "seating",
+      "description": "Dark brown leather ottoman/footstool",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.45
+      },
+      "priority": "filler",
+      "placementHint": "in front of the reading armchair",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:Ottoman_01"
+      ],
+      "notes": "Ottoman_01 is near-black leather: apply _Color toward #8A4B2A (cognac) or dark brown #4B3022 so it pairs with the armchair; reject if it still reads black (<0.03 albedo)"
+    },
+    {
+      "key": "bookcase_tall",
+      "category": "storage",
+      "description": "Tall open walnut bookcase with plinth and small cornice, 5 shelves, filled ~80% with books, a few objects and gaps",
+      "qty": 2,
+      "targetSize_m": {
+        "h": 2.3,
+        "longest": 1.1
+      },
+      "priority": "hero",
+      "placementHint": "back wall z -2.0 at x +2.45 and x -2.45 (blockout: moved from +-1.75 for side-view head clearance; inner edges at |x| 1.845), backs flush to wall",
+      "sourcePref": "procedural",
+      "candidates": [
+        "polyhaven:wooden_bookshelf_worn (too rustic - reference only)",
+        "polyhaven:vintage_cabinet_01 (glazed, alt)"
+      ],
+      "notes": "frame procedural (bmesh/ProBuilder) with walnut PBR; contents from books_rows"
+    },
+    {
+      "key": "sideboard_low",
+      "category": "storage",
+      "description": "Low walnut chest of drawers / sideboard behind the avatar, kept calm on top (2-3 objects max)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.85,
+        "longest": 1.3
+      },
+      "priority": "secondary",
+      "placementHint": "back wall centre (0, 0, -1.75); top stays below 1.0 m",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:GothicCommode_01",
+        "polyhaven:vintage_wooden_drawer_01"
+      ]
+    },
+    {
+      "key": "books_rows",
+      "category": "storage",
+      "description": "Rows of hardback books (muted reds, browns, ochres, deep greens, cream), varied heights, some leaning",
+      "qty": 10,
+      "targetSize_m": {
+        "longest": 0.9
+      },
+      "priority": "filler",
+      "placementHint": "bookcase shelves; mix 2 row assets and vary yaw/scale to avoid repetition",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:book_encyclopedia_set_01",
+        "polyhaven:decorative_book_set_01 (decimate, 112k tris)"
+      ],
+      "notes": "decimate to <= 6k tris per row; tint saturated spines toward palette"
+    },
+    {
+      "key": "writing_desk",
+      "category": "desk",
+      "description": "Walnut pedestal writing desk with drawers and leather or wood top, turned legs or pedestals, slightly worn edges",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.76,
+        "longest": 1.4
+      },
+      "priority": "hero",
+      "placementHint": "+X wall, about (2.75, 0, 0.6), long side parallel to the wall, chair side facing -X",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab:fda98900c0744a888872b5056d2bafbb Elegant Vintage Oak Office Desk (CC-BY, 165k faces - decimate)",
+        "sketchfab:ca1f826c810c4f1f952df33b959dfcdc Vintage Desk with Chair and Accessories (CC-BY)",
+        "procedural fallback (pedestal desk from boxes + bevel)"
+      ]
+    },
+    {
+      "key": "desk_items",
+      "category": "desk",
+      "description": "Writing clutter: open notebook, papers, fountain pen, pencil cup, letters",
+      "qty": 1,
+      "targetSize_m": {
+        "longest": 0.35
+      },
+      "priority": "filler",
+      "placementHint": "on the writing desk, clustered on one side, lamp on the other",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:stationery_supplies",
+        "polyhaven:office_notepads"
+      ]
+    },
+    {
+      "key": "desk_globe",
+      "category": "desk",
+      "description": "Small antique desk globe on brass/wood stand",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.4
+      },
+      "priority": "filler",
+      "placementHint": "desk corner or sideboard edge (not behind head)",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab: antique globe CC-BY",
+        "procedural fallback (sphere + map texture CC0)"
+      ]
+    },
+    {
+      "key": "desk_lamp",
+      "category": "lighting",
+      "description": "Brass banker's desk lamp with muted sage/green glass shade, or brass gooseneck with amber glass (practical, 2700 K)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.45
+      },
+      "priority": "secondary",
+      "placementHint": "on the writing desk, back corner toward the wall",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab:c53c0856cea944b284ff97465823853e 'Vintage desk lamp' by dusan.lamos (CC-BY, 3.2k faces) - brass banker's lamp, muted sage-green shade, PRIMARY",
+        "sketchfab:02b7659dbe7940dc81c2740fe8aa0557 '1920s Brass Desk Lamps Type A' by Mad_Lobster_Workshop (CC-BY, 29k faces, use the amber-shade lamp only) - ALT",
+        "sketchfab:fb7b850b5aa04cb48999f4cd58d7eaca 'Lamp (Bankers Lamp)' by patrickmatthew (CC-BY, 16k faces) - ALT, desaturate the green glass toward #4E6B3C",
+        "procedural fallback (lathe brass stem + linen drum shade)"
+      ],
+      "rejected": [
+        "polyhaven:vintage_oil_lamp - floral porcelain base is off-palette",
+        "stylized/low-poly banker lamps (666753f9..., 8bb8370f...)"
+      ],
+      "boardRef": "refs/12 (bottom-left)"
+    },
+    {
+      "key": "floor_lamp",
+      "category": "lighting",
+      "description": "Floor lamp with brass or turned-walnut stem and pleated linen shade (ref 06) (practical, 2700 K)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 1.6
+      },
+      "priority": "secondary",
+      "placementHint": "behind/beside the reading armchair, toward the corner",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab: vintage floor lamp CC-BY (brass/wood stem, linen or pleated shade) - search in asset_research",
+        "procedural fallback (lathe stem + pleated cone shade, polyhaven:rough_linen texture)"
+      ]
+    },
+    {
+      "key": "ceiling_pendant",
+      "category": "lighting",
+      "description": "Small brass pendant with opal glass, switched off (decorative only)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.6
+      },
+      "priority": "filler",
+      "placementHint": "ceiling centre above (0, 3.4, 1.5), bottom at >= 2.6 m",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:Chandelier_03 (scale down; may be too ornate)",
+        "procedural fallback"
+      ]
+    },
+    {
+      "key": "floor_plant_large",
+      "category": "plants",
+      "description": "Big-leaf plant in a terracotta pot (monstera/philodendron/caladium style)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.85
+      },
+      "priority": "secondary",
+      "placementHint": "reading nook, on the pier between the windows about (-2.82, 0, 1.05) (blockout: the corner (-2.75, -1.7) is now taken by the -X bookcase at x -2.45)",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:potted_plant_02 (decimate 70k -> 30k)"
+      ]
+    },
+    {
+      "key": "floor_plant_tall",
+      "category": "plants",
+      "description": "Tall leafy plant or small indoor tree in terracotta/ceramic pot",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 1.35
+      },
+      "priority": "secondary",
+      "placementHint": "front-left corner by the desk or between windows, about (-2.8, 0, 1.0) or (2.8, 0, -1.5)",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:potted_plant_01 (decimate 96k -> 30k)"
+      ]
+    },
+    {
+      "key": "small_plants",
+      "category": "plants",
+      "description": "Small potted plants and one trailing plant (pothos) for sill, shelf and desk",
+      "qty": 3,
+      "targetSize_m": {
+        "h": 0.25
+      },
+      "priority": "filler",
+      "placementHint": "window sills, one on a bookcase shelf (trailing), one on the desk",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:potted_plant_04",
+        "polyhaven:shrub_sorrel_01",
+        "sketchfab: pothos/trailing plant CC-BY"
+      ]
+    },
+    {
+      "key": "side_table",
+      "category": "decor",
+      "description": "Small round walnut side table / wine table",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.55
+      },
+      "priority": "secondary",
+      "placementHint": "beside the reading armchair, holds tea set and a book",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:small_wooden_table_01",
+        "polyhaven:side_table_01 (too modern - tint or reject)",
+        "procedural fallback (lathe pedestal)"
+      ]
+    },
+    {
+      "key": "tea_set",
+      "category": "decor",
+      "description": "Porcelain teapot and one cup with saucer (use a subset of the set)",
+      "qty": 1,
+      "targetSize_m": {
+        "longest": 0.3
+      },
+      "priority": "filler",
+      "placementHint": "on the side table",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:tea_set_01"
+      ]
+    },
+    {
+      "key": "picture_frames",
+      "category": "decor",
+      "description": "Gilt-framed oil landscapes / small prints",
+      "qty": 3,
+      "targetSize_m": {
+        "longest": 0.7
+      },
+      "priority": "filler",
+      "placementHint": "one high above the sideboard (bottom >= 2.3 m, outside head zone), two over the desk",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:fancy_picture_frame_01",
+        "polyhaven:fancy_picture_frame_02"
+      ]
+    },
+    {
+      "key": "candle_holders",
+      "category": "decor",
+      "description": "Pair of brass candlesticks with ivory candles (unlit)",
+      "qty": 1,
+      "targetSize_m": {
+        "h": 0.3
+      },
+      "priority": "filler",
+      "placementHint": "sideboard or bookcase shelf",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:brass_candleholders"
+      ]
+    },
+    {
+      "key": "small_objects",
+      "category": "decor",
+      "description": "Brass vase, small ceramics, mantel clock, reading glasses - personal objects",
+      "qty": 4,
+      "targetSize_m": {
+        "longest": 0.25
+      },
+      "priority": "filler",
+      "placementHint": "bookcase shelves (gaps between book rows), sideboard top (max 3 items)",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:brass_vase_03",
+        "polyhaven:alarm_clock_01 (reject if too modern/teal)",
+        "sketchfab: mantel clock CC-BY"
+      ]
+    },
+    {
+      "key": "book_stacks",
+      "category": "decor",
+      "description": "Loose stacks of 3-6 books, one open book face down",
+      "qty": 5,
+      "targetSize_m": {
+        "longest": 0.3
+      },
+      "priority": "filler",
+      "placementHint": "desk, side table, floor beside armchair, one on sideboard",
+      "sourcePref": "polyhaven",
+      "candidates": [
+        "polyhaven:book_encyclopedia_set_01 (split)",
+        "sketchfab: book stack CC-BY"
+      ]
+    },
+    {
+      "key": "rug",
+      "category": "textiles",
+      "description": "Faded Persian/Oushak-style wool rug, low-contrast: faded indigo/sage field, tan-terracotta border, slightly worn, fringe",
+      "qty": 1,
+      "targetSize_m": {
+        "longest": 3
+      },
+      "priority": "hero",
+      "placementHint": "under the avatar zone and toward the reading nook, about 2.0 x 3.0 m centred (−0.3, 0, 0.2); flat, no z-fighting (y +0.004)",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab:fe13eecfc9b8405dab1fe76c5dd28a4c 'Persian Rug' by nrecord (CC-BY, 24 faces, photographed texture) - PRIMARY; check texture res >= 2K, tint madder accents toward #8C4A3C if needed",
+        "procedural fallback: bevelled 2.0 x 3.0 m thin box (8 mm) + fringe strip; albedo = painted faded Oushak medallion mask in palette colours (#8C4A3C field, #CDBFA6 ivory, #3E4A5C indigo, #B08D57 ochre) multiplied over polyhaven:hessian_230 or polyhaven:rough_linen (CC0) weave; normal/roughness from that CC0 set"
+      ],
+      "rejected": [
+        "sketchfab:0ce2fc1e54724cb79cbb08ab2182760a Tabriz pictorial - far too busy for the avatar zone",
+        "sketchfab:6ef5b9ed72b445e0b6bcbabef2a6e43a Fancy Persian Carpet - flat CG, saturated red",
+        "sketchfab:fa968bf5d57a4265bedb233293870dc2 Qashqai gabbeh - saturated primaries"
+      ],
+      "boardRef": "refs/12 (bottom-right), refs/11 (rug edge)"
+    },
+    {
+      "key": "curtains",
+      "category": "textiles",
+      "description": "Floor-length heavy linen drapes (oat #CDBFA6) on a brass rod, TIED BACK to both sides of each window with fabric tiebacks (ref 06). No sheers drawn across the glass: window 1 has no sheer at all; window 2 may have one sheer gathered to the side",
+      "qty": 2,
+      "targetSize_m": {
+        "h": 3
+      },
+      "priority": "secondary",
+      "placementHint": "each window: two drapes gathered at the sides with tiebacks at ~1.0 m, pooling 2 cm above floor; glass area left fully open so the sun patches stay crisp",
+      "sourcePref": "procedural",
+      "candidates": [],
+      "notes": "Blender headless bmesh pleated panels with a pinched tieback waist (or cloth-sim), two-sided material only if a gathered sheer is used on window 2"
+    },
+    {
+      "key": "throw_blanket",
+      "category": "textiles",
+      "description": "Knitted wool throw in ochre or rust, draped over the armchair arm",
+      "qty": 1,
+      "targetSize_m": {
+        "longest": 1.2
+      },
+      "priority": "filler",
+      "placementHint": "over the reading armchair",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab: throw blanket CC-BY",
+        "procedural fallback (Blender cloth-sim drape) with polyhaven:knitted_fleece or polyhaven:wool_boucle (CC0) tinted ochre/rust"
+      ]
+    },
+    {
+      "key": "cushions",
+      "category": "textiles",
+      "description": "Linen/velvet cushion(s) in oat and sage",
+      "qty": 2,
+      "targetSize_m": {
+        "longest": 0.45
+      },
+      "priority": "filler",
+      "placementHint": "one on the armchair, one on the floor/ottoman",
+      "sourcePref": "sketchfab",
+      "candidates": [
+        "sketchfab: cushion CC-BY",
+        "procedural fallback (pillow mesh) with polyhaven:rough_linen (oat) and polyhaven:velour_velvet (CC0) tinted sage"
+      ]
+    }
+  ],
+  "categories": [
+    "architecture",
+    "seating",
+    "storage",
+    "desk",
+    "lighting",
+    "plants",
+    "decor",
+    "textiles"
+  ],
+  "shell": {
+    "type": "interior room",
+    "description": "Altbau study 6.4 x 8.0 m, 3.4 m ceiling. Back wall (z -2.0) is the avatar backdrop: two tall walnut bookcases flank a calm sage plaster panel with a low sideboard. Two tall windows on the -X wall (street side) bring raking late-afternoon sun; writing desk on the +X wall; door on +X near the front. Front wall (z +6.0) only seen in the top view: plain with skirting.",
+    "dims": {
+      "width_x": 6.4,
+      "depth_z": 8,
+      "height": 3.4,
+      "xRange": [
+        -3.2,
+        3.2
+      ],
+      "zRange": [
+        -2,
+        6
+      ],
+      "floorY": 0,
+      "unit": "m",
+      "backWallZ": -2,
+      "windowWallX": -3.2,
+      "deskWallX": 3.2,
+      "frontWallZ": 6
+    },
+    "openings": [
+      {
+        "type": "tall double-casement window with transom",
+        "wall": "-X",
+        "centerZ": -0.75,
+        "width": 1.3,
+        "sill": 0.55,
+        "height": 2.6,
+        "reveal": 0.35,
+        "note": "moved from z -0.6 in r1 (sun shaft off the back-wall framing; see style.lighting.sunGeometry)"
+      },
+      {
+        "type": "tall double-casement window with transom",
+        "wall": "-X",
+        "centerZ": 2.4,
+        "width": 1.3,
+        "sill": 0.55,
+        "height": 2.6,
+        "reveal": 0.35
+      },
+      {
+        "type": "four-panel door with architrave (closed)",
+        "wall": "+X",
+        "centerZ": 4.4,
+        "width": 0.95,
+        "height": 2.4
+      }
+    ]
+  },
+  "surfaces": [
+    {
+      "key": "floor_parquet",
+      "target": "floor",
+      "want": "honey oak herringbone parquet, worn wax finish",
+      "candidates": [
+        "polyhaven:herringbone_parquet"
+      ],
+      "res": "2k",
+      "tiling_m": 3.4,
+      "colorTint": {
+        "_Color": "#FFF0E7",
+        "space": "sRGB value on a linear-colour-space project",
+        "sourceMeanAlbedo": "#917357",
+        "expectedMeanAlbedo": "#916C4E (value 0.45, inside 0.30-0.48)",
+        "rule": "warm shift, saturation about +15%; at most #FFE8D6 if it still reads grey after lighting",
+        "why": "Poly Haven herringbone_parquet is a grey-brown weathered light oak, cooler and less saturated than the honey-oak palette chip #8E5F38"
+      }
+    },
+    {
+      "key": "wall_plaster",
+      "target": "walls",
+      "want": "lime plaster / painted plaster, low-frequency mottling, tinted sage #5E6B52",
+      "candidates": [
+        "polyhaven:painted_plaster_wall",
+        "polyhaven:beige_wall_001"
+      ],
+      "res": "2k",
+      "tiling_m": 2
+    },
+    {
+      "key": "ceiling_plaster",
+      "target": "ceiling + cornice",
+      "want": "smooth ivory plaster",
+      "candidates": [
+        "polyhaven:white_stucco",
+        "polyhaven:beige_wall_001"
+      ],
+      "res": "1k",
+      "tiling_m": 3
+    },
+    {
+      "key": "trim_paint",
+      "target": "skirting, picture rail, window frames, door, radiators",
+      "want": "ivory satin paint on wood",
+      "candidates": [
+        "Standard material #E4D9C3 smoothness 0.45 + subtle wood normal (polyhaven: wood_floor normal at 0.2)"
+      ],
+      "res": "1k"
+    },
+    {
+      "key": "walnut_wood",
+      "target": "procedural bookcases, desk fallback",
+      "want": "dark walnut, satin",
+      "candidates": [
+        "polyhaven:dark_wood (search)",
+        "polyhaven:wood_table_001 (search)"
+      ],
+      "res": "2k"
+    },
+    {
+      "key": "window_glass",
+      "target": "window panes",
+      "want": "clear old glass, slight green tint, fresnel reflection",
+      "candidates": [
+        "custom BiRP glass shader in Assets/AfternoonStudy/Shaders"
+      ],
+      "res": "n/a"
+    }
+  ],
+  "hdri": {
+    "need": true,
+    "use": "sky dome visible through the windows + baked sky GI; must not dominate interior exposure",
+    "want": "clear late-afternoon sky, sun 15-25 deg, European street or townhouse facades, warm",
+    "candidates": [
+      "polyhaven:palermo_square",
+      "polyhaven:outdoor_umbrellas",
+      "polyhaven:rotes_rathaus",
+      "polyhaven:evening_road_01_puresky (sky-only fallback)"
+    ],
+    "res": "2k",
+    "fmt": "hdr",
+    "skyDome": "sky dome mesh with EnvHarness/SkyDomeEquirect (unlit emissive equirect); sun is Baked (style.lighting.sunMode)"
+  },
+  "clusters": [
+    {
+      "name": "reading_nook",
+      "where": "-X side by window 1 (screen-right in warudo_front)",
+      "members": [
+        "reading_armchair",
+        "footstool",
+        "side_table",
+        "tea_set",
+        "floor_lamp",
+        "throw_blanket",
+        "cushions",
+        "floor_plant_large",
+        "book_stacks"
+      ]
+    },
+    {
+      "name": "writing_desk",
+      "where": "+X wall (screen-left)",
+      "members": [
+        "writing_desk",
+        "desk_chair",
+        "desk_lamp",
+        "desk_items",
+        "desk_globe",
+        "book_stacks",
+        "small_plants",
+        "picture_frames"
+      ]
+    },
+    {
+      "name": "back_wall",
+      "where": "z -2.0 behind the avatar",
+      "members": [
+        "bookcase_tall",
+        "books_rows",
+        "small_objects",
+        "candle_holders",
+        "sideboard_low",
+        "picture_frames",
+        "small_plants"
+      ]
+    },
+    {
+      "name": "windows",
+      "where": "-X wall",
+      "members": [
+        "tall_window",
+        "curtains",
+        "radiator",
+        "small_plants"
+      ]
+    }
+  ],
+  "avatarClearZone": {
+    "spot": [
+      0,
+      0,
+      0
+    ],
+    "facing": "+Z",
+    "clearZone": {
+      "radius_m": 1,
+      "note": "no props inside 1.0 m of the spot; rug edge at least 0.3 m away from feet is fine"
+    },
+    "headClearBackWall": {
+      "x": [
+        -0.8,
+        0.8
+      ],
+      "y": [
+        1.1,
+        2.3
+      ],
+      "note": "plain plaster only behind the head in warudo_front"
+    }
+  },
+  "deferredChecks": [
+    "blockout: verify on warudo_front/wide that the back-wall sun streak stays at x >= 2.5 and no shaft crosses the head-clear rectangle (x -0.8..0.8, y 1.1..2.3)",
+    "blockout: re-check avatar clear zone (1.0 m) and head clearance against the real avatar proxy framing (r0 compare panels only showed the proxy on a default sky)"
+  ]
+}

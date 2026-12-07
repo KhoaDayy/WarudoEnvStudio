@@ -1,0 +1,917 @@
+{
+  "issues": [
+    {
+      "id": "L001",
+      "stage_found": "shaders",
+      "round_found": 0,
+      "owner_stage": "shaders",
+      "severity": "blocker",
+      "root_cause": "export/Warudo. The two-sided foliage materials reference a shader asset outside Assets/AfternoonStudy.",
+      "summary": "The two large plants use a foliage shader outside the allowed AfternoonStudy mod-folder contents, risking missing shader rendering in the .warudo export.",
+      "views": "audit / warudo_left / warudo_wide / warudo_right",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "shaders",
+          "round": 0,
+          "status": "open",
+          "evidence": "Both plants render in the editor stills. The audit lists three materials using EnvHarness/FoliageTwoSided, which resides in Assets/EnvHarness outside Assets/AfternoonStudy. The Warudo compatibility rule disallows the dependency. Editor captures and the audit do not establish its inclusion in the .warudo."
+        },
+        {
+          "stage": "shaders",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The recursive dependencyCheck reports zero references outside Assets/AfternoonStudy and an empty sceneObjectRefsBuiltinOrOutside list. Both leaf materials and curtains_linen bind the shader GUID in Assets/AfternoonStudy/Shaders/AfternoonStudy_FoliageTwoSided.shader.meta, and the audit lists three AfternoonStudy/FoliageTwoSided materials. The desk-side plant in warudo_left and the broadleaf plant in warudo_wide and warudo_right retain their cutout silhouettes alongside the unchanged glass in est_nook and warudo_right. Across all seven matched views, 21 RGB pixels differ by at most one channel level each."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The desk-side plant in warudo_left and broadleaf plant in warudo_wide and warudo_right retain intact leaf silhouettes. The lighting audit lists three AfternoonStudy/FoliageTwoSided material bindings and zero outside-mod scene and shipped dependencies."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The desk-side plant in warudo_left and broadleaf plant in warudo_right and warudo_wide keep intact leaf silhouettes. The audit still lists three AfternoonStudy/FoliageTwoSided material bindings and no outside-mod dependencies."
+        },
+        {
+          "stage": "lighting",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "The desk-side plant in warudo_left and the broadleaf plant in warudo_wide and warudo_right retain intact leaf silhouettes. The audit lists three AfternoonStudy/FoliageTwoSided bindings and zero scene or shipped dependencies outside the mod."
+        },
+        {
+          "stage": "vfx",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Desk-side foliage in warudo_left and broadleaf foliage in warudo_wide and warudo_right retain their cutout silhouettes. The audit lists three AfternoonStudy/FoliageTwoSided bindings and zero external mod-folder asset paths."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The desk plant in warudo_left and broadleaf plant in warudo_wide and warudo_right retain their cutout silhouettes. The r01 audit lists three AfternoonStudy/FoliageTwoSided bindings and zero scene or shipped dependencies outside the mod."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The desk and reading-nook plants retain their foliage silhouettes in warudo_left, warudo_wide and warudo_right. The audit lists three AfternoonStudy/FoliageTwoSided bindings and empty sceneOutsideMod and outsideMod arrays."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The desk, nook and sill plants render in warudo_left, warudo_wide and warudo_right. The audit shows AfternoonStudy/FoliageTwoSided and empty outside-mod dependency lists."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The interior desk and nook foliage remains intact in warudo_left, warudo_wide and warudo_right. The r01 audit lists AfternoonStudy/FoliageTwoSided and empty scene and shipped outside-mod dependency lists."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "The desk and nook plants retain intact green foliage in warudo_left, warudo_wide and warudo_right. The r02 audit retains AfternoonStudy/FoliageTwoSided bindings and empty outside-mod dependency lists."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Desk and nook plants render with intact foliage in warudo_left, warudo_right and warudo_wide. The rebake r00 audit lists four AfternoonStudy/FoliageTwoSided bindings and empty outside-mod dependency lists."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. The desk and nook plants show intact leaves in warudo_left, warudo_wide and warudo_right. The newest layout audit lists four AfternoonStudy/FoliageTwoSided bindings and empty outside-mod dependency lists."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The desk-side plant in warudo_left and nook plant in warudo_wide/right keep their leaf silhouettes. The r00 audit lists four AfternoonStudy/FoliageTwoSided bindings and empty sceneOutsideMod and shippedOutsideMod lists."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The live warudo_left desk-side plant and warudo_right/wide nook plants preserve their leaf silhouettes and material color. The runtime audit binds AfternoonStudy/FoliageTwoSided and finds zero error shaders. The export dependency closure contains only the declared SDK component outside the mod."
+        }
+      ]
+    },
+    {
+      "id": "L002",
+      "stage_found": "lighting",
+      "round_found": 0,
+      "owner_stage": "lighting",
+      "severity": "major",
+      "root_cause": "Light/sky/GI. The existing 4600 K shadowless window-bounce spot contributes too little at face height relative to fill. The fill-only readings are 0.257–0.261 and the live key raises the face by only 0.044–0.075 on the recorded luminance scale.",
+      "summary": "Avatar face luminance and key-to-fill fall below the lighting targets in all four Warudo views.",
+      "views": "warudo_front / warudo_wide / warudo_left / warudo_right",
+      "status": "partially_resolved",
+      "history": [
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "open",
+          "evidence": "Face medians are 0.3204, 0.3204, 0.3321 and 0.3008 against 0.40–0.60. The measured linear key-to-fill is 0.371–0.676:1 and the total-lit-to-fill reading is 1.371–1.676:1. The softly shaded face loses priority to the lit shelves or trim in the gray sheet."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "partially_resolved",
+          "evidence": "The same ellipse coordinates and sample counts measure face medians of 0.5898, 0.5934, 0.5906 and 0.5584 in front, wide, left and right, up from 0.3204, 0.3204, 0.3321 and 0.3008. Linear key-to-fill moves from 0.524, 0.556, 0.676 and 0.371:1 to 1.839, 1.878, 1.982 and 1.520:1. All medians meet 0.40-0.60. The right ratio is still about 24% below 2:1, but its cap reads as a soft gradient without direct sun. The remaining ratio imbalance does not materially impair face readability."
+        },
+        {
+          "stage": "lighting",
+          "round": 2,
+          "status": "partially_resolved",
+          "evidence": "The four matching face ellipses retain readable soft gradients. Front, wide, left and right medians move from 0.5898/0.5934/0.5906/0.5584 to 0.5792/0.5831/0.5822/0.5497, all within 0.40-0.60. Right-view linear key-to-fill moves from 1.520:1 to 1.679:1 against approximately 2:1, with the remaining imbalance non-blocking."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "partially_resolved",
+          "evidence": "The proxy face and its soft gradient remain readable in all four matched Warudo framings. The frontal head region is pixel-identical to lighting r02 and the lighting audit is identical. The prior lighting review measured the right key-to-fill ratio at 1.679:1 against roughly 2:1. The r01 packet supplies no new fill-only measurement."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "open",
+          "evidence": "Readable soft proxy-face gradients remain in all four Warudo views. Interior face patches are pixel-identical to lighting r02 in all four, including all 4,466 pixels of the sampled right cap patch. Lighting settings and lights match r02 and the baked color and direction maps predate its capture. No optimization rebake or new fill-only exposure is evidenced, so retain the latest paired same-ellipse right reading of 1.679:1 versus about 2:1. The older 1.520:1 was lighting r01. The residual imbalance remains non-blocking."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "deferred",
+          "evidence": "The four Warudo proxy faces preserve the prior matched interior pixels and soft gradient. The capture manifest keeps the accepted interior bake and limits the temporary lights to exterior meshes. No new fill-only pair supersedes the latest right-view measurement of 1.679:1. Paired verification belongs to the lighting re-gate."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "deferred",
+          "evidence": "Unresolved and deferred. The proxy's soft face gradient is preserved in all four Warudo views. The matched captures and 14 unchanged bake fingerprints support carryover, and there is no new fill-only pair to supersede the earlier 1.679:1 measurement."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "partially_resolved",
+          "evidence": "Independent matched PNG face ellipses measure display medians of 0.538/0.525/0.523/0.519 in front/wide/left/right and linear key:fill ratios of 2.07/2.01/1.95/1.71 using (lit minus fill)/fill on linear ROI means. The right sample at (640,288), radii (36,40), gives 1.83:1 by median pixel ratio. All face medians meet the target and warudo_right retains a smooth, readable head gradient. The remaining asymmetry is non-blocking."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "partially_resolved",
+          "evidence": "Lighting rebake r01. Matched proxy ellipses give r01 face medians 0.527/0.525/0.525/0.522 in front/wide/left/right. On the original warudo_right ellipse (640,288), radii (36,40), linear key:fill is 1.73:1 by ROI means versus 1.71:1 in r00, and 1.86:1 by median pixel ratio. The soft gradient remains readable. The right contrast difference is minor and non-blocking."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "partially_resolved",
+          "evidence": "Matched display-luma face medians in front/wide/left/right are 0.482/0.485/0.454/0.442 in both rounds; ellipses (cx,cy,rx,ry) = (638,162,15,14), (639,317,5,5), (634,279,10,9), (640,280,10,8). All four meet the 0.40–0.60 target. The supplied stills are live-lit, so the prior fill-only ratio concern cannot be re-measured."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "partially_resolved",
+          "evidence": "Surimukeki's face is readable in live warudo_front, warudo_wide, warudo_left and warudo_right. The eye and cheek retain a soft light gradient in the right view. The last paired rebake right-view reading in the ledger was 1.73:1 by linear ROI means against about 2:1. The final Unity and live captures provide combined-light stills only. The residual numeric concern is non-blocking for export."
+        }
+      ],
+      "blocking": false
+    },
+    {
+      "id": "L003",
+      "stage_found": "lighting",
+      "round_found": 0,
+      "owner_stage": "lighting",
+      "severity": "major",
+      "root_cause": "Light/sky/GI. At fixed EV 0 the shaded wall, desk and reading nook receive insufficient or uneven indirect lift. The localized skylight and parquet bounce areas leave a large gap between the direct patches and the room midtones.",
+      "summary": "All seven frame means miss the 0.30 minimum and shaded furniture falls below the intended mid-dark value range.",
+      "views": "sheet_gray / warudo_front / warudo_left / warudo_right / warudo_wide / est_nook / est_desk / top",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "open",
+          "evidence": "Every frame misses the 0.30 minimum mean luminance. The four Warudo means are 0.164 front, 0.166 left, 0.181 right and 0.237 wide. The gray sheet shows dark walls and near-black furniture beneath isolated bright patches. The armchair and sideboard pull the room toward dusk, even though peak clipping is only 0.002."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "All seven frame means are 0.334-0.472, up from 0.164-0.283 under matched capture settings. Front, left, right and wide rise from 0.164, 0.166, 0.181 and 0.237 to 0.334, 0.339, 0.353 and 0.425. The armchair upholstery and tea-table silhouette separate in warudo_right, and the sideboard drawers and desk chair read in warudo_left and the gray sheet. The ottoman retains dark leather with visible contours."
+        },
+        {
+          "stage": "lighting",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "The seven matched frame means remain within 0.30-0.50. Front, wide, left, right, nook, desk and top are 0.306/0.383/0.308/0.323/0.386/0.394/0.357. Sideboard drawers and chair remain distinct in warudo_left, and warudo_right preserves the armchair, ottoman and tea-table silhouettes."
+        },
+        {
+          "stage": "vfx",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Mean luminance is 0.306 to 0.394 across all seven matched views. Sideboard drawers and desk chair separate in warudo_left, and the armchair, ottoman and tea table stay distinct in warudo_right and the gray sheet."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The seven matched stills have means of 0.306–0.394. The sideboard drawers and desk chair remain distinct in warudo_left, and the armchair, ottoman and tea table remain distinct in warudo_right and sheet_gray."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "All seven matched frame means stay at 0.306–0.394. In sheet_gray and warudo_left the sideboard drawers and desk chair stay distinct. In warudo_right the armchair, ottoman and tea table remain separately readable."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The seven matched room views retain mean luminance from 0.306 to 0.394. The sideboard, desk chair, armchair and tea table remain separable in sheet_gray. Material changes of at least two RGB levels are confined to the glazing."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The seven r01 room-view means range from 0.303 to 0.392. The sideboard, desk chair, armchair and tea table remain separable in sheet_gray, with matching interior value structure in r00."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "The seven r02 room-view means range from 0.303 to 0.392. The sideboard in warudo_front, desk chair in warudo_left and nook armchair and tea table retain their separated gray-sheet values."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "All seven rebake room frame means meet 0.30–0.50, at 0.315–0.410. Sideboard drawers, desk chair and nook tea service remain separately readable in the grayscale sheet."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. The seven final-lit room frame means range from 0.323 to 0.401. In the matched sheet_gray, the sideboard drawer fronts, desk chair and nook tea service remain distinguishable."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "All seven final-lit r00 frame means are 0.333–0.401. In sheet_gray, the sideboard drawer fronts, shaded desk chair and tea service are distinguishable."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The sideboard drawers, desk chair and tea set remain distinguishable in live warudo_front/left/right and Unity sheet_gray. Unity frame means are 0.333-0.401. Live frame means are 0.293-0.325, including a minor left-angle exposure shortfall under the runtime render stack. The original all-view underlighting and unreadable shaded furniture are cleared."
+        }
+      ]
+    },
+    {
+      "id": "L004",
+      "stage_found": "lighting",
+      "round_found": 0,
+      "owner_stage": "lighting",
+      "severity": "major",
+      "root_cause": "Light/sky/GI. The localized low warm reach at the +X bookcase is consistent with the edge of the baked window-1 footprint predicted at that end of the room. The fixed r00 front override includes the illuminated bookcase edge.",
+      "summary": "A warm patch consistent with window 1 lights the lower desk-side shelves inside the fixed warudo_front framing.",
+      "views": "warudo_front / warudo_left / est_nook / top",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "open",
+          "evidence": "The lower rows of the +X desk-side bookcase light up in the far-left strip of warudo_front. In warudo_left the same patch hits the adjacent pot and skirting. The middle of the back wall, the proxy face and the sideboard lid stay clear. The bright lower shelves compete with the face in the default gray framing."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The orange block on the lower +X bookcase rows in warudo_front and the light wedge by the planter in warudo_left disappear in color and gray. Matched display-luma samples in the lower and upper front rows go from 0.283/0.125 to 0.242/0.249. In left they go from 0.281/0.130 to 0.241/0.262, and the skirting beside the pot drops from 0.800 to 0.394. The brighter room has no concentrated lower-row lift. The window-2 parquet stripe remains visible in top and est_desk and clears the sideboard lid in warudo_left."
+        },
+        {
+          "stage": "lighting",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "The lower desk-side shelves in warudo_front and the pot and skirting in warudo_left stay free of the concentrated orange window-1 patch. The sideboard lid stays clear in warudo_left. Window 2's stripe is distinct across the parquet in est_desk and top and stops short of the face zone."
+        },
+        {
+          "stage": "vfx",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The lower desk-side bookcase rows in warudo_front and the planter and skirting in warudo_left stay free of the concentrated orange patch. The raking parquet stripe remains visible in est_desk and top."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The lower desk-side bookcase in warudo_front and the planter and skirting in warudo_left remain clear of the concentrated orange patch. The parquet stripe is still readable in est_desk and top."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The lower desk-side bookcase in warudo_front and the planter and skirting in warudo_left remain clear of the concentrated amber wall patch. The floor stripe is intact in est_desk and top."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "warudo_front and warudo_left show no return of the concentrated lower-shelf or skirting patch. est_desk and top retain the same warm stripe on the floor as optimization r00."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "In warudo_front and warudo_left there is no return of the concentrated lower-shelf or skirting patch. The warm stripe remains on the floor in est_desk and top."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "warudo_front and warudo_left show no return of the concentrated warm patch on the lower desk-side shelves or skirting. est_desk and top retain the warm floor stripe."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "warudo_front shows no concentrated light patch on the lower desk-side shelves, skirting or head zone. The angled strip remains present across the floor in top and the establishing views."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. The lower desk-side bookcase and skirting stay clear of the concentrated strike in warudo_front, and the proxy face shows soft bounce. The raking stripe remains visible in top and both establishing views."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The lower desk-side bookcase and skirting in warudo_front remain free of the concentrated warm streak. The intended strike is visible on the floor and desk-side skirting in top and the establishing views."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The lower desk-side shelves and head backdrop in live warudo_front are free of the concentrated warm streak. In live warudo_wide and Unity top, the warm floor strike and desk-side skirting remain outside the avatar silhouette."
+        }
+      ]
+    },
+    {
+      "id": "L005",
+      "stage_found": "lighting",
+      "round_found": 1,
+      "owner_stage": "lighting",
+      "severity": "major",
+      "root_cause": "Light/sky/GI. The broad ceiling band reappears on the same geometry at the matched exposure and fixed camera poses. It survives grayscale. The rebake audit records a dedicated Ceiling Diffuse Sky Bounce rectangle, the first control to test.",
+      "summary": "Broad ceiling bounce reads as a competing highlight in the wide and establishing views and breaks the shaded-ivory hierarchy.",
+      "views": "sheet_gray / warudo_wide / est_nook / est_desk",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "open",
+          "evidence": "The center of the ivory ceiling reads as a wide luminous patch over the desk and nook, competing with the bright casements and outweighing the raking parquet stripe. In the matched est_nook and est_desk ceiling patches, sampled display-luma means rise from 0.505/0.514 to 0.920/0.927. The sampled parquet bands' 99th percentiles reach 0.669/0.705 in r01. The windows and stripe remain legible, but the ceiling loses the shaded-ivory role defined in the brief and shown in the gray reference board. At fixed exposure the r00 ceiling had the same broad shading pattern at much lower values. The ceiling-to-parquet gap in est_desk widens from 0.064 to 0.222 by these sampled measures, creating a broad competing highlight after the rebake."
+        },
+        {
+          "stage": "lighting",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "The wide shot and both establishing views show shaded ivory with a soft falloff. The gray sheet restores separation between the ceiling, bright casements and direct floor accents. On fixed ceiling boxes in est_nook and est_desk, display-luma means are r00 0.505/0.514, r01 0.920/0.927 and r02 0.717/0.708. Est_nook casement crops average 0.758 and 0.807. The parquet stripe core reaches p99 0.725/0.755 in r02. The broader est_nook stripe crop reaches p99 0.710, close to the ceiling mean, so the bright core and the stripe's stronger edge contrast carry the floor accent. The previous verdict supplies rounded means but no pixel bounds. The ceiling boxes reproduce those means across both previous rounds and were applied unchanged across all three. Coordinates are x0,y0,x1,y1 in 1280x720 source pixels from the top left, with exclusive upper bounds. Ceiling boxes are (470,30,670,100) and (450,70,630,120). Stripe core boxes are (345,575,428,606) and (475,463,531,483). The broader est_nook stripe box is (245,580,395,640). Light/sky/GI. The r02 audit records Parquet Front Sun Patch Bounce intensity 3.47 to 2.55 and rotation (305.60,180,0) to (338.28,180,0). Sun, indirect scale 2.18, albedo boost 1.25 and capture EV are matched, with zero post volumes. Reduced ceiling bounce and stronger local floor contrast follow the rebake."
+        },
+        {
+          "stage": "vfx",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The ceiling in warudo_wide and both establishing views keeps the r02 falloff and separation from the casements and raking floor accent in the matched gray sheets. The lighting audit is identical to r02."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The ceiling keeps its soft falloff and separation from the casements and the parquet stripe in warudo_wide, est_nook and est_desk. The r01 and lighting r02 audits record identical lighting settings and lights."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "In warudo_wide, est_nook and est_desk the ceiling retains its falloff and separation from the bright casements and raking floor highlight. The two r02 ceiling boxes and both sampled parquet stripe cores are pixel-identical to lighting r02. Ceiling display-luma means are 0.717 in est_nook and 0.708 in est_desk."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The wide and both establishing images preserve the ceiling falloff and the floor stripe from optimization r00. In sheet_gray the ceiling remains distinct from the brighter casement and direct floor highlight."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The ceiling falloff in warudo_wide, est_nook and est_desk matches the baseline. In sheet_gray it remains visually separate from the brighter glazing and direct floor stripe."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "warudo_wide and both establishing shots preserve the softly shaded ivory ceiling. The gray sheet still separates it from the bright casements and the direct parquet stripe."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "open",
+          "evidence": "Reopened as blocking for the lighting rerun. In matched warudo_wide, the broad central ceiling crop (470,0,775,42) increases from mean display luma 0.720 to 0.843, above the narrow sky strip mean of 0.783 and stripe p99 of 0.640. Bright bands in est_nook and est_desk average 0.805 and 0.756, while the stripe core p99 is 0.598 and 0.589. Small skirting hits remain brightest locally. The large ceiling band competes across all three frames and no longer reads as shaded ivory."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. Under matching poses, EV and render mode, the original warudo_wide central ceiling box (470,0)-(775,42) falls from 0.843 to 0.590 mean display luma, below the matched sky strip at 0.784 and floor stripe p99 at 0.646. Matched ceiling bands in est_nook (260,67)-(490,111) and est_desk (720,96)-(955,142) fall from 0.797/0.745 to 0.580/0.563, below r01 stripe p99 of 0.636/0.660. The casement, raking floor patches and desk-side skirting draw attention ahead of the shaded ceiling in sheet_gray. The fixed capture exposure and local ceiling delta support a baked light/sky/GI correction."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The matched ceiling sample means remain 0.577, 0.580 and 0.563 in warudo_wide, est_nook and est_desk respectively. Sheet_gray keeps the casement and skirting highlights distinct from the shaded ivory ceiling."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The ceiling in live warudo_wide and Unity est_nook, est_desk and sheet_gray remains a subdued ivory surface. The window and the sunlit skirting retain the top of the room's environmental value hierarchy."
+        }
+      ],
+      "blocking": true
+    },
+    {
+      "id": "L006",
+      "stage_found": "vfx",
+      "round_found": 0,
+      "owner_stage": "vfx",
+      "severity": "major",
+      "root_cause": "Post/VFX. The saved dust emitter uses one tilted box aligned to Window 2. Its color curve fades by particle age, and the bound legacy shader has no position-based shaft-edge fade. The scene contains no second dust spawn region.",
+      "summary": "Dust only occupies Window 2's shaft. Window 1 has no dust and the current dust has no spatial shaft-edge fade.",
+      "views": "est_nook / est_desk / top / warudo_left / warudo_front motion at 6, 7 and 8.25 s",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "vfx",
+          "round": 0,
+          "status": "open",
+          "evidence": "Only Window 2 has dust. The sole dust system at x -1.62, y 1.26, z 2.22 has sampled z bounds 1.640 to 2.632 m at 7 s, well clear of the Window 1 shaft over the same x range. Matched pixels in est_nook show fine mote changes at the nearer window and steam near the nook chair. The brighter soft dots projected onto the writing chair and high plaster in warudo_left come from the Window 2 system. Counts stay at 16, 16 and 17, and the front head and shoulder region remains clear in all three motion samples."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Matched views show a few new warm pixels near the upper Window 1 casement in est_nook, est_desk and warudo_wide, matching the projected Window 1 bounds and separated from the lower teacup plume. The 6/7/8.25 s samples record 5/3/2 active Window 1 motes, including 3/3/2 partially faded, and 6/9/11 active Window 2 motes. The shader feathers both projected volumes to zero at their boundaries. Window 1 positions remain over 2 m laterally from avatar center and project above and right of warudo_front. All three front samples have zero changed pixels in the head-and-shoulder region, including its plaster backdrop."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The matched dust and steam signatures remain visible in the window and tea-service regions. Across the seven views, all 2,218 pixels at least eight RGB code values away from pre-VFX lighting r02 in the accepted VFX r01 capture are within two code values of VFX r01 in optimization r00. The manifest records the same seeded seven-second preroll, and the front head zone remains clear."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The dust and tea-service wisps visible in the room captures are consistent with optimization r00. The matched images preserve the VFX regions outside the glazing and the manifest records the same seeded seven-second pre-roll. Motion is outside this still review."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The fine dust and tea-service wisps still read in the room views, with the same seeded seven-second preroll and no meaningful matched pixel changes outside glazing. The still set provides continuity evidence for the previously resolved issue."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "Matched r02 room stills retain the fine dust and tea-service wisp signatures from r01. The seven-second seeded preroll matches and no meaningful changed pixels reach these interior regions. This verifies still continuity of the previously resolved VFX."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The r00 stills preserve visible fine dust and the small soft steam wisps over the tea service in est_desk. The VFX audit records 16 dust and 8 steam particles at the seven-second seed sample. Matched-image differences isolate soft puffs and localized motes; stills corroborate the accepted appearance but cannot recheck motion or shaft-boundary fade."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "A few soft motes are visible in live warudo_left below and near the sideboard, and they leave the head clear. Runtime counts retain the dust and steam renderers and the Unity audit records both systems at the sampled time. The accepted appearance carries through the stills. Shaft-edge fade and particle distribution over time require motion evidence."
+        }
+      ]
+    },
+    {
+      "id": "L007",
+      "stage_found": "vfx",
+      "round_found": 0,
+      "owner_stage": "vfx",
+      "severity": "major",
+      "root_cause": "Shader dependency. The VFX materials directly reference Unity's built-in shader identifier. The audit's path lists do not capture that binding.",
+      "summary": "Both particle materials bind a built-in shader instead of an asset under Assets/AfternoonStudy.",
+      "views": "audit / DustMote.mat / TeaSteam.mat",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "vfx",
+          "round": 0,
+          "status": "open",
+          "evidence": "Both particle materials and texture GUIDs resolve under Assets/AfternoonStudy/VFX. Both materials bind built-in shader fileID 203 (GUID 0000000000000000f000000000000000), identified in the audit as Legacy Shaders/Particles/Alpha Blended. The audit lists zero outside-mod paths and an empty builtIns list, but neither bound particle shader is an asset under the mod folder. Captures show both effects rendering in Built-in RP."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "DustMote.mat and TeaSteam.mat use shader fileID 4800000 and GUID 03c9e206a1c95014e84484ea243824f4, matching AtmosphereParticles.shader.meta under Assets/AfternoonStudy/Shaders. Both texture GUIDs also resolve under Assets/AfternoonStudy/VFX. The shader preserves vertex color and depth-tested alpha blending, and the materials retain separate dust and steam queues. The recursive audit lists two AfternoonStudy/AtmosphereParticles bindings and empty sceneOutsideMod and outsideMod arrays. Dust and steam render in the matched captures."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The audit lists two AfternoonStudy/AtmosphereParticles bindings with no outside dependencies. DustMote.mat and TeaSteam.mat both reference shader GUID 03c9e206a1c95014e84484ea243824f4, matching AtmosphereParticles.shader.meta inside Assets/AfternoonStudy/Shaders. Both effects remain in the matched stills."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The atmosphere effects remain visible in the room views. The audit counts two AfternoonStudy/AtmosphereParticles bindings and reports no outside dependencies."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The visible atmosphere effects persist in the room views. The r01 audit still lists two AfternoonStudy/AtmosphereParticles bindings and empty outside-mod dependency lists."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "Dust and steam still render in the room views. The r02 audit retains two AfternoonStudy/AtmosphereParticles bindings and empty built-in and outside-mod dependency lists."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The rebake audit retains two AfternoonStudy/AtmosphereParticles bindings, with no built-in or outside-mod dependencies. The packet contains t=0 stills, so this entry verifies the shader binding."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. The room stills show no pink or black particle-material failure. The newest layout audit retains two AfternoonStudy/AtmosphereParticles bindings and no built-in or outside-mod dependencies. This verifies the binding in the saved scene."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Steam remains soft in est_desk without pink or black shader artifacts. The r00 audit lists two AfternoonStudy/AtmosphereParticles bindings and empty builtIns, sceneOutsideMod and shippedOutsideMod lists."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The dust and tea steam runtime renderers both bind AfternoonStudy/AtmosphereParticles. The faint motes in live warudo_left render softly, and the four live frames and the runtime shader audit show zero error-magenta or missing particle materials."
+        }
+      ]
+    },
+    {
+      "id": "L008",
+      "stage_found": "vfx",
+      "round_found": 0,
+      "owner_stage": "export",
+      "severity": "major",
+      "root_cause": "Export/Warudo. The stage scene lacks the EnvironmentSettings component required by the export checklist.",
+      "summary": "The scene lacks the EnvironmentSettings component required before export.",
+      "views": "audit / warudo_wide",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "vfx",
+          "round": 0,
+          "status": "deferred",
+          "evidence": "The audit reports zero errors and warns that the scene has no EnvironmentSettings component. Editor captures show the window and sky, and the compatibility rules require copied environment settings for export."
+        },
+        {
+          "stage": "vfx",
+          "round": 1,
+          "status": "deferred",
+          "evidence": "The r01 audit still warns about missing EnvironmentSettings and records zero errors. warudo_wide shows the editor-lit window and sky. The export checklist owns the component."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "deferred",
+          "evidence": "The saved audit still warns that EnvironmentSettings is absent. warudo_wide shows a readable Unity framing and does not verify that the component exists. Export owns the component."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "deferred",
+          "evidence": "Unresolved and deferred. The r02 audit still warns that EnvironmentSettings is absent. The sky visible in warudo_wide is from the Unity capture setup."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "deferred",
+          "evidence": "Lighting rebake r01. The current layout audit still warns that EnvironmentSettings is absent. The warudo_wide editor image shows the dome through the casement. The required component remains an export task."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Live warudo_wide and warudo_right retain casement sky and baked lighting. The preflight records the EnvironmentSettings copy, the runtime object list contains EnvironmentSettings, and warudo-export-verification.json records environmentSettingsApplied=true. Its SDK script is the sole declared platform dependency and the final export audit is clean."
+        }
+      ]
+    },
+    {
+      "id": "L009",
+      "stage_found": "assembly_exterior",
+      "round_found": 0,
+      "owner_stage": "assembly_exterior",
+      "severity": "major",
+      "blocking": false,
+      "root_cause": "Exterior geometry placement within a fixed, oblique aperture. The baseline shows the same curtain and reveal limits. The surviving glazing rays in this round intersect portions of bay openings and intervening masonry, so the exterior layout does not present a complete stack in the available strip. warudo_right and est_nook reveal the same kind of geometry clearly when the aperture is wider.",
+      "summary": "Fixed wide casement sightline",
+      "views": "warudo_wide",
+      "status": "waived",
+      "history": [
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "open",
+          "evidence": "At 1280×720, the nook casement shows a blue top and green low in the panes. Its upper and middle portions show clipped fragments of individual opposite windows. A recognizable façade window stack takes a crop or a closer view. The other casement is largely off-frame."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "partially_resolved",
+          "evidence": "At 1280 x 720 in the unchanged warudo_wide pose, r01 lowers the near linden below more of the facade and retains a legible blue sky strip. Above the lamp, the thin right-hand strip still shows cropped dark openings with no laterally complete stack, and the left strip remains largely reveal and foliage. In warudo_right and est_nook the wider glass exposes facade rows clearly. The wide-view requirement remains partially resolved."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "partially_resolved",
+          "evidence": "Partially resolved. At native 1280 x 720, the unchanged warudo_wide casement retains the blue sky strip and low linden crown. Two vertically aligned opposite openings are easier to distinguish above the lamp than in r01, and their sills are clearer. The upper opening's left surround and the lower opening's left jamb still run into the dark room-side sash/reveal edge. The aperture does not show two complete exterior surrounds. warudo_right and est_nook retain their clearer facade rows."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "waived",
+          "by": "user (via orchestrator, 2026-12-07)",
+          "evidence": "User decision after both fix rounds (7.54 -> 7.67 -> 7.76). In warudo_wide the window is a sliver of about 40 px behind the curtain, where any opposite-window frame touches the strip edge; the exterior reads clearly in warudo_right/est_nook/exterior_window_1/2. Waived as non-blocking for export acceptance; do not re-open unless it regresses."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "waived",
+          "evidence": "The narrow warudo_wide casement still shows blue sky, facade fragments, and lower linden foliage. The broader warudo_right and est_nook apertures retain legible facade depth. The user waiver remains in force."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "waived",
+          "evidence": "Lighting rebake r01. The matched warudo_wide aperture still shows a sky strip, facade fragments and lower linden foliage. The broader warudo_right and est_nook openings retain legible facade depth. The fixed wide sightline waiver remains in force."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "waived",
+          "evidence": "At full frame, the narrow warudo_wide aperture retains a blue sky strip, fragments of the opposite windows and low linden foliage. Wider glass in warudo_right and est_nook retains layered facade depth. The existing waiver applies."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "waived",
+          "evidence": "The live warudo_wide curtain still leaves a narrow strip of blue sky, cropped facade openings and linden foliage, matching Unity. The broader live warudo_right and Unity est_nook maintain the layered view. The waiver recorded by the user via Orchestrator on 2026-12-07 applies. This item is non-blocking for export acceptance."
+        }
+      ]
+    },
+    {
+      "id": "L010",
+      "stage_found": "assembly_exterior",
+      "round_found": 0,
+      "owner_stage": "assembly_exterior",
+      "severity": "major",
+      "blocking": true,
+      "root_cause": "Geometry and placement. The saved row repeats each bay model three times per 10.8 m parcel on a 3.6 m grid. The roofs use two prefabs on a common elevation. Tint and façade setbacks make the parcels distinct in color but leave a conspicuously uniform silhouette and window rhythm.",
+      "summary": "Opposite townhouse repetition",
+      "views": "exterior_overview / exterior_window_1 / exterior_window_2",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "open",
+          "evidence": "The middle ochre parcel repeats the same arched window and rail in three adjacent bays. The gray and cream parcels change the trim but repeat their own bays on the same pitch, with centered entrances, shared cornice height and regularly spaced dormers. This rhythm persists in grayscale and is visible through both close-ups."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "The r01 overview and grayscale sheet show a single middle ochre balcony in place of three identical rails. The cream entry moves from the center to the left bay, its bay widths and spacing differ from the grey row, its cornice steps down from the ochre parcel, and the cream roof has two separated dormers in place of three. Both window close-ups corroborate the break in the repeated rhythm while the period palette and trim remain cohesive."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "Resolved and preserved. exterior_overview, its grayscale sheet and both casement close-ups retain a single middle ochre balcony, the offset cream entry, different bay spacing, the cream cornice step and two cream dormers."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The rebaked exterior_overview and its grayscale sheet retain the single central ochre balcony, the cream parcel's offset entry, the cornice break and the differentiated dormer spacing. This preserves the break in the repeated townhouse rhythm."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. The r01 exterior_overview, gray sheet and both casement close-ups retain the single central ochre balcony, offset cream entry, cream cornice step and staggered dormer spacing that break up the townhouse row."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The visible casement slices in warudo_right and est_nook retain distinct window surrounds and roof/cornice levels with no apparent return of identical frontage rhythm. This confirms continuity in the visible parcels only; the overview and entry are outside the supplied views."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The exterior slices in live warudo_right and Unity est_nook retain window surrounds, cornices, and readable roof levels behind foliage, with no return of distracting identical frontage rhythm in the visible area. These views sample the window-facing elevations. The earlier exterior overview remains the evidence for the complete row."
+        }
+      ]
+    },
+    {
+      "id": "L011",
+      "stage_found": "assembly_exterior",
+      "round_found": 0,
+      "owner_stage": "lighting",
+      "severity": "major",
+      "blocking": false,
+      "root_cause": "Light/sky/GI carryover. The cool cast follows the shade and sun division on one continuous floor and is retained by the unchanged interior bake.",
+      "summary": "Shaded parquet color cast",
+      "views": "top / est_nook / warudo_wide",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "assembly_exterior",
+          "round": 0,
+          "status": "deferred",
+          "evidence": "The broad shaded floor still reads lavender-pink against the honey-oak target in board tiles 08 and 10. The warm strips on the same floor retain their prior color, and the colored floor areas match optimization r00 within one code value."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "deferred",
+          "evidence": "The broad shaded parquet remains lavender-pink beside the warmer sun strip in matched r00 and r01, against the honey-oak target in board tiles 08 and 10."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "deferred",
+          "evidence": "Unresolved and deferred. The same broad lavender-pink shade borders the warmer direct stripe on the continuous parquet in top, est_nook and warudo_wide. Board tiles 08 and 10 call for honey oak, and the matched captures preserve the r01 floor values."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "The same shaded parquet reads warm brown in top, est_nook, warudo_wide and warudo_front. The matched top (480,130,760,220) and est_nook (960,560,1100,650) crops move from median RGB #67545D and #66535B (HSV 331.6°/334.7°) to #975D32 and #935B32 (25.5°/25.4°), near #8E5F38 at 27.2°. All pixels in those rebake patches fall in the sampled warm 18°–42° hue band."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. The shaded parquet remains honey oak in top, est_nook, warudo_wide and warudo_front. The original top and est_nook samples retain median RGB #975D32 and #935B32, hue 25.5 and 25.4 degrees. The complete sampled patches remain inside the 18-42 degree warm band."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Shaded herringbone remains honey-oak in top, est_nook and warudo_wide. Independent shaded samples in top and est_nook have median RGB about #7F4E2A and #87532D (both roughly 25 degrees hue)."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Live warudo_wide keeps the shaded parquet warm red-brown, with warmer highlights around the rug. The Unity top and est_nook views preserve the same warm floor-to-wall relationship, without a cool cast across the shade."
+        }
+      ]
+    },
+    {
+      "id": "L012",
+      "stage_found": "assembly_exterior",
+      "round_found": 1,
+      "owner_stage": "assembly_exterior",
+      "severity": "major",
+      "blocking": true,
+      "root_cause": "Geometry/placement. The matched views show the cream roof silhouette lowered relative to the far-right chimney and the higher adjoining roof plane. The new sky wedge and exposed underside track that roof-height transition in two views, including grayscale.",
+      "summary": "Open far-right roof junction and exposed chimney base",
+      "views": "exterior_window_2 / exterior_overview",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "assembly_exterior",
+          "round": 1,
+          "status": "open",
+          "evidence": "In r01 exterior_window_2, a sky wedge opens at the far-right end of the cream roof below a projecting blue-grey roof plane, exposing the flat underside of the brick chimney. The same plane edge projects across the chimney in exterior_overview and its grayscale sheet. Matched r00 shows the roof behind and below the chimney as a continuous silhouette without the exposed underside or sky wedge."
+        },
+        {
+          "stage": "assembly_exterior",
+          "round": 2,
+          "status": "resolved",
+          "evidence": "Resolved. In exterior_window_2, the round 1 sky wedge is filled by a continuous roof return and the flat brick underside is hidden at the roof contact. exterior_overview and its grayscale sheet show the return meeting the lower cream roof and the chimney rising from the joined silhouette."
+        },
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "In exterior_overview and its grayscale sheet the rightmost chimney rises from a continuous adjoining roof silhouette. The old open sky wedge and exposed brick underside do not recur in this capture."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. The far-right chimney meets a continuous roof return in exterior_window_2 and the exterior_overview gray sheet. The previous sky wedge and exposed brick underside remain closed."
+        }
+      ]
+    },
+    {
+      "id": "L013",
+      "stage_found": "lighting",
+      "round_found": 0,
+      "owner_stage": "assembly",
+      "severity": "major",
+      "blocking": false,
+      "root_cause": "Geometry/placement. The intentional lower, larger frame occupies the head backdrop at the matched front camera pose, including in grayscale.",
+      "summary": "Painting_High competes with the avatar head in the fixed front framing.",
+      "views": "warudo_front / warudo_wide / sheet_gray",
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "lighting",
+          "round": 0,
+          "status": "deferred",
+          "evidence": "The enlarged Painting_High fills the area directly behind the front proxy head. In the grayscale sheet the painted gable nearly touches the crown, the bright sky flanks the silhouette, and the lower frame meets the head outline below. The oblique views move the painting clear of the head. This is the intentional 2026-12-07 user layout edit and remains an assembly choice."
+        },
+        {
+          "stage": "lighting",
+          "round": 1,
+          "status": "resolved",
+          "evidence": "Lighting rebake r01. Painting_High is smaller and higher in warudo_front, with about 42 px of olive wall between the frame's lower edge and the current capsule crown. Warudo_wide and sheet_gray show the same clear separation. This verifies the placement against the current proxy. Clearance for a real avatar remains provisional."
+        },
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Painting_High is above the warudo_front crop; its projected bottom is about y=-17 px and the observed silhouette begins near y=73 px. The painting is visibly above the head in warudo_wide and clear in the obliques."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "Painting_High stays above the live warudo_front crop and has about 80 px of vertical separation from the live halo in warudo_wide. Both live obliques and the Unity gray sheet keep the frame away from the head."
+        }
+      ]
+    },
+    {
+      "id": "L014",
+      "stage_found": "optimization",
+      "round_found": 0,
+      "owner_stage": "assembly",
+      "severity": "major",
+      "blocking": false,
+      "root_cause": "geometry/placement. Candle_Sideboard and Candle_Sideboard_2 sit on the sideboard at y≈0.903 m. Their tall profiles enter the real avatar's height band in the matched baseline as well as r00.",
+      "summary": "Two sideboard tapers extend into Surimukeki's specified 1.07–1.37 m front head-height band.",
+      "views": [
+        "warudo_front"
+      ],
+      "status": "resolved",
+      "history": [
+        {
+          "stage": "optimization",
+          "round": 0,
+          "status": "deferred",
+          "evidence": "In the 1280x720 warudo_front image the two taper tips sit at x≈503/532 and y≈141, left of the head outline. Projecting the tips back to the saved candle depths (z≈-1.85 m) gives y≈1.26 m, within the required 1.07–1.37 m band. The tapers, clock, and wall match the same-rig baseline, and the clock crown is near y≈1.06 m."
+        },
+        {
+          "stage": "warudo_validation",
+          "round": 0,
+          "status": "resolved",
+          "evidence": "In the 1280 x 720 live warudo_front frame the tapers are at about x=507 and 535. The closer tip is separated from the head outline by about 60 px of plain plaster at tip height, consistent with the Unity reference. The tapers remain in the height band and clear the head and halo silhouette under the creative director's clarified criterion."
+        }
+      ]
+    }
+  ]
+}

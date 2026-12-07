@@ -1,0 +1,279 @@
+{
+  "envName": "AfternoonStudy",
+  "stage": "optimization",
+  "round": 0,
+  "profile": "standard",
+  "passScore": 7.5,
+  "producer": {
+    "projectId": "warudoenvstudio",
+    "sessionId": "warudoenvstudio-32",
+    "agent": "codex",
+    "producerNumber": 4,
+    "accountIdentity": "Verify production and reviewer accounts in Orchestrator at dispatch."
+  },
+  "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": false,
+    "neutralFill": false,
+    "avatarProxy": false,
+    "exposureEV": 0,
+    "toneMapping": "none",
+    "renderMode": "Built-in RP linear color space, fixed sRGB ARGB32 capture, 4x MSAA",
+    "lightingMode": "live scene lighting and baked data",
+    "avatar": {
+      "asset": "Assets/EnvHarness/ReferenceAvatar/SuriMukeki_Reference.fbx",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "headingY": 0,
+      "pose": "T-pose",
+      "eyeHeightMetres": 1.133369,
+      "haloTopMetres": 1.366684,
+      "crownHeightMetres": 1.262946,
+      "referenceType": "Editor-only neutral and probe-lit reference mesh"
+    },
+    "viewRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+    "viewOrder": [
+      "warudo_front",
+      "warudo_wide",
+      "warudo_left",
+      "warudo_right",
+      "est_nook",
+      "est_desk",
+      "top"
+    ],
+    "poses": {
+      "warudo_front": {
+        "position": [
+          0,
+          1.083369,
+          2.6
+        ],
+        "lookAt": [
+          0,
+          0.583369,
+          0
+        ],
+        "fov": 42
+      },
+      "warudo_wide": {
+        "position": [
+          0,
+          1.433369,
+          5.5
+        ],
+        "lookAt": [
+          0,
+          0.833369,
+          0
+        ],
+        "fov": 50
+      },
+      "warudo_left": {
+        "position": [
+          -1.83544,
+          1.233369,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          0.833369,
+          0
+        ],
+        "fov": 45
+      },
+      "warudo_right": {
+        "position": [
+          1.83544,
+          1.233369,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          0.833369,
+          0
+        ],
+        "fov": 45
+      },
+      "est_nook": {
+        "position": [
+          2.45,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          -1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "est_desk": {
+        "position": [
+          -2.55,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "top": {
+        "position": [
+          0,
+          3.32,
+          2
+        ],
+        "lookAt": [
+          0,
+          0,
+          2
+        ],
+        "fov": 102,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "vfxTimeSeconds": 7,
+    "rigRevision": "Surimukeki real eye line",
+    "verticalCameraDeltaMetres": -0.266631
+  },
+  "captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/top.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/manifest.json"
+  },
+  "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/optimization-regression-r00.json",
+  "snapshot": "optimization-regression-r00",
+  "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-regression-r00.unity",
+  "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-regression-r00_assets/manifest.json",
+  "beforeStageSnapshot": "optimization-regression-pre",
+  "beforeStageSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-regression-pre.unity",
+  "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-regression-pre_assets/manifest.json",
+  "reviewOutput": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-regression-r0-codex.json",
+  "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+  "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+  "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+  "issueLedger": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/issue_ledger.json",
+  "previousStageFinal": {
+    "lightingRequest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r1-request.json",
+    "lightingVerdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r1-codex.json",
+    "lightingCaptures": {
+      "views": [
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/warudo_front.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/warudo_wide.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/warudo_left.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/warudo_right.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/est_nook.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/est_desk.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/top.png"
+      ],
+      "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/sheet.png",
+      "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/sheet_gray.png",
+      "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/compare.png",
+      "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/manifest.json",
+      "fillOnlyViews": [
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_fill/r01/warudo_front.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_fill/r01/warudo_wide.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_fill/r01/warudo_left.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_fill/r01/warudo_right.png"
+      ],
+      "fillOnlyManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_fill/r01/manifest.json",
+      "exteriorOverview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_exterior/r01/exterior_overview.png",
+      "exteriorOverviewManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_exterior/r01/manifest.json"
+    },
+    "vfxRequest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/vfx-r1-request.json",
+    "vfxVerdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/vfx-r1-codex.json",
+    "vfxCaptures": {
+      "views": [
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_front.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_wide.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_left.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_right.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/est_nook.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/est_desk.png",
+        "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/top.png"
+      ],
+      "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/sheet.png",
+      "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/sheet_gray.png",
+      "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/compare.png",
+      "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/manifest.json"
+    },
+    "acceptedOptimizationRequest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-r0-request.json",
+    "acceptedOptimizationVerdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-r0-codex.json"
+  },
+  "vfxSampling": {
+    "seededPrerollSeconds": 7.0,
+    "systems": [
+      {
+        "name": "Window Shafts • Floating Dust",
+        "randomSeed": 12841,
+        "particleCount": 16,
+        "time": 7.00003529
+      },
+      {
+        "name": "Teacup • Steam",
+        "randomSeed": 54197,
+        "particleCount": 8,
+        "time": 7.00001431
+      }
+    ]
+  },
+  "changes": [],
+  "globalSettingsTouched": [],
+  "cycle": "real_3d_exterior_regression",
+  "fixRoundLimit": 2,
+  "legacyProxyRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.proxy-lighting.json",
+  "referenceAvatar": {
+    "sourceMeasurements": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/staging/reference_avatar/result.json",
+    "sourcePreview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/staging/reference_avatar/preview.png",
+    "comparisonManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/manifest.json",
+    "frontSilhouette": {
+      "paintingBottomTopOriginPx": -16.9394588,
+      "crownTopOriginPx": 111.751816,
+      "observedHaloAndEarTopApproxPx": 73,
+      "estimatedGapPx": 89.93946
+    },
+    "treatment": "Editor-only 1:1 neutral reference, transient at capture. Excluded from saved scene, lightmapping and export."
+  },
+  "matchedLightingBaseline": {
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/manifest.json",
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/top.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/compare.png"
+  },
+  "focus": [
+    "Confirm no visual regression against the included matched lighting r01 recapture. Both use the same real-size Surimukeki reference and revised fixed rig. The optimization capture includes the accepted seven-second particle preroll; the matched lighting capture is at frame zero. The proxy-era evidence uses the separate archived rig.",
+    "Check the real-avatar head and halo framing in warudo_front. The clock and candlesticks sit clear of the head; the painting is above the front crop and visible in the wide and oblique views. No scene placements changed and no new bake was needed.",
+    "Verify Standard budgets and the exterior-specific limits in the audit. The candidate matches the lighting scene byte for byte. The six VFX files and metadata match the accepted r01 backup, and all ten serialized VFX hierarchy records match accepted r01.",
+    "EnvironmentSettings is assigned to export as L008. The user waived assembly_exterior L009."
+  ]
+}

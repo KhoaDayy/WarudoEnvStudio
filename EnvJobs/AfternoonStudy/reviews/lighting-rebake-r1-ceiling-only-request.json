@@ -1,0 +1,578 @@
+{
+  "envName": "AfternoonStudy",
+  "stage": "lighting",
+  "round": 1,
+  "cycle": "real_3d_exterior_rebake",
+  "profile": "standard",
+  "passScore": 7.5,
+  "fixRoundLimit": 2,
+  "producer": {
+    "projectId": "warudoenvstudio",
+    "sessionId": "warudoenvstudio-25",
+    "agent": "codex",
+    "effort": "high",
+    "accountIdentity": "Resolve producer account in Orchestrator at dispatch."
+  },
+  "snapshot": "lighting-rebake-r01-ceiling-only",
+  "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-r01-ceiling-only.unity",
+  "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-r01-ceiling-only_assets/manifest.json",
+  "beforeStageSnapshot": "lighting-rebake-pre",
+  "beforeStageSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-pre.unity",
+  "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-pre_assets/manifest.json",
+  "priorExterior": {
+    "snapshot": "assembly_exterior-r02",
+    "status": "passed_with_waiver",
+    "finalScore": 7.76,
+    "waived": "L009",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly_exterior-r2-codex.json"
+  },
+  "previousAcceptedLighting": {
+    "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r2-request.json",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r2-codex.json",
+    "score": 7.9
+  },
+  "captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/top.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_ceiling_only/r01/manifest.json",
+    "fillOnlyViews": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill_ceiling_only/r01/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill_ceiling_only/r01/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill_ceiling_only/r01/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill_ceiling_only/r01/warudo_right.png"
+    ],
+    "fillOnlyManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill_ceiling_only/r01/manifest.json",
+    "exteriorOverview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_exterior_ceiling_only/r01/exterior_overview.png",
+    "exteriorOverviewManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_exterior_ceiling_only/r01/manifest.json"
+  },
+  "beforeRebakeShadeReference": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_baseline/r00/manifest.json",
+  "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/lighting-rebake-r01-ceiling-only.json",
+  "measurementFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/lighting_rebake-measurements-r01-ceiling-only.json",
+  "avatarProbeAdjustment": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/lighting-rebake-r01-probe-adjustment-ceiling-only.json",
+  "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+  "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+  "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+  "issueLedger": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/issue_ledger.json",
+  "reviewOutput": null,
+  "measurements": {
+    "stage": "lighting_rebake",
+    "round": "r01",
+    "shadeTarget": "#8E5F38",
+    "targetHueDegrees": 27.2,
+    "shadeMethod": "Coordinate-matched displayed sRGB channel medians; HSV hue from median RGB, upper bounds exclusive and y from top. Historical r00 is included alongside the actual pre-rebake scene capture.",
+    "shades": [
+      {
+        "view": "warudo_wide",
+        "xyxy": [
+          438,
+          477,
+          485,
+          526
+        ],
+        "historical": {
+          "medianHex": "#90695B",
+          "hueDegrees": 15.8,
+          "saturation": 0.368,
+          "displayLumaMean": 0.442,
+          "hueDistanceDegrees": 11.4,
+          "pixels": 2303
+        },
+        "before": {
+          "medianHex": "#90695B",
+          "hueDegrees": 15.8,
+          "saturation": 0.368,
+          "displayLumaMean": 0.442,
+          "hueDistanceDegrees": 11.4,
+          "pixels": 2303
+        },
+        "after": {
+          "medianHex": "#9C6034",
+          "hueDegrees": 25.4,
+          "saturation": 0.667,
+          "displayLumaMean": 0.415,
+          "hueDistanceDegrees": 1.8,
+          "pixels": 2303
+        }
+      },
+      {
+        "view": "est_nook",
+        "xyxy": [
+          938,
+          575,
+          1070,
+          650
+        ],
+        "historical": {
+          "medianHex": "#67535A",
+          "hueDegrees": 339.0,
+          "saturation": 0.194,
+          "displayLumaMean": 0.346,
+          "hueDistanceDegrees": 48.2,
+          "pixels": 9900
+        },
+        "before": {
+          "medianHex": "#67535A",
+          "hueDegrees": 339.0,
+          "saturation": 0.194,
+          "displayLumaMean": 0.346,
+          "hueDistanceDegrees": 48.2,
+          "pixels": 9900
+        },
+        "after": {
+          "medianHex": "#975D33",
+          "hueDegrees": 25.2,
+          "saturation": 0.662,
+          "displayLumaMean": 0.404,
+          "hueDistanceDegrees": 2.0,
+          "pixels": 9900
+        }
+      },
+      {
+        "view": "est_desk",
+        "xyxy": [
+          235,
+          567,
+          345,
+          650
+        ],
+        "historical": {
+          "medianHex": "#73656D",
+          "hueDegrees": 325.7,
+          "saturation": 0.122,
+          "displayLumaMean": 0.41,
+          "hueDistanceDegrees": 61.5,
+          "pixels": 9130
+        },
+        "before": {
+          "medianHex": "#73656D",
+          "hueDegrees": 325.7,
+          "saturation": 0.122,
+          "displayLumaMean": 0.41,
+          "hueDistanceDegrees": 61.5,
+          "pixels": 9130
+        },
+        "after": {
+          "medianHex": "#965C33",
+          "hueDegrees": 24.8,
+          "saturation": 0.66,
+          "displayLumaMean": 0.401,
+          "hueDistanceDegrees": 2.4,
+          "pixels": 9130
+        }
+      },
+      {
+        "view": "top",
+        "xyxy": [
+          430,
+          125,
+          760,
+          225
+        ],
+        "historical": {
+          "medianHex": "#66545E",
+          "hueDegrees": 326.7,
+          "saturation": 0.176,
+          "displayLumaMean": 0.348,
+          "hueDistanceDegrees": 60.5,
+          "pixels": 33000
+        },
+        "before": {
+          "medianHex": "#66545E",
+          "hueDegrees": 326.7,
+          "saturation": 0.176,
+          "displayLumaMean": 0.348,
+          "hueDistanceDegrees": 60.5,
+          "pixels": 33000
+        },
+        "after": {
+          "medianHex": "#955C32",
+          "hueDegrees": 25.5,
+          "saturation": 0.664,
+          "displayLumaMean": 0.396,
+          "hueDistanceDegrees": 1.7,
+          "pixels": 33000
+        }
+      }
+    ],
+    "face": [
+      {
+        "view": "warudo_front",
+        "samples": 2080,
+        "region": {
+          "x": 640,
+          "yBottom": 565.9189,
+          "rx": 24.52243,
+          "ry": 26.9746742
+        },
+        "displayFaceMedian": 0.5498,
+        "displayFillMedian": 0.3212,
+        "keyToFill": 2.127,
+        "litToFill": 3.127
+      },
+      {
+        "view": "warudo_wide",
+        "samples": 294,
+        "region": {
+          "x": 640,
+          "yBottom": 403.112579,
+          "rx": 9.305724,
+          "ry": 10.2362967
+        },
+        "displayFaceMedian": 0.5573,
+        "displayFillMedian": 0.3212,
+        "keyToFill": 2.222,
+        "litToFill": 3.222
+      },
+      {
+        "view": "warudo_left",
+        "samples": 1154,
+        "region": {
+          "x": 640,
+          "yBottom": 444.402374,
+          "rx": 18.3050766,
+          "ry": 20.1355839
+        },
+        "displayFaceMedian": 0.5458,
+        "displayFillMedian": 0.3173,
+        "keyToFill": 2.169,
+        "litToFill": 3.157
+      },
+      {
+        "view": "warudo_right",
+        "samples": 1154,
+        "region": {
+          "x": 639.999939,
+          "yBottom": 444.402374,
+          "rx": 18.3050766,
+          "ry": 20.1355839
+        },
+        "displayFaceMedian": 0.533,
+        "displayFillMedian": 0.3182,
+        "keyToFill": 1.968,
+        "litToFill": 2.98
+      }
+    ],
+    "faceMethod": "Same four previous lighting-r02 face ellipses. Median linear per-pixel key contribution divided by median linear fill. Fill-only disables only the existing realtime avatar bounce.",
+    "quality": [
+      {
+        "view": "est_nook",
+        "ceilingBox": [
+          470,
+          30,
+          670,
+          100
+        ],
+        "stripeBox": [
+          345,
+          575,
+          428,
+          606
+        ],
+        "ceilingMean": 0.628,
+        "stripeP99": 0.653
+      },
+      {
+        "view": "est_desk",
+        "ceilingBox": [
+          450,
+          70,
+          630,
+          120
+        ],
+        "stripeBox": [
+          475,
+          463,
+          531,
+          483
+        ],
+        "ceilingMean": 0.633,
+        "stripeP99": 0.643
+      }
+    ],
+    "stats": [
+      {
+        "view": "warudo_front",
+        "mean": 0.326,
+        "clipped": 0.0,
+        "magenta": 0.0
+      },
+      {
+        "view": "warudo_wide",
+        "mean": 0.372,
+        "clipped": 0.003,
+        "magenta": 0.0
+      },
+      {
+        "view": "warudo_left",
+        "mean": 0.319,
+        "clipped": 0.0,
+        "magenta": 0.0
+      },
+      {
+        "view": "warudo_right",
+        "mean": 0.33,
+        "clipped": 0.0,
+        "magenta": 0.0
+      },
+      {
+        "view": "est_nook",
+        "mean": 0.397,
+        "clipped": 0.002,
+        "magenta": 0.0
+      },
+      {
+        "view": "est_desk",
+        "mean": 0.402,
+        "clipped": 0.002,
+        "magenta": 0.0
+      },
+      {
+        "view": "top",
+        "mean": 0.371,
+        "clipped": 0.002,
+        "magenta": 0.0
+      }
+    ]
+  },
+  "bakedLayoutEvidence": {
+    "priorCalibrationFrames": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_tuning/r05/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_tuning/r05/warudo_right.png"
+    ],
+    "note": "Both intentional edits are visible in this preceding calibration. The later CPU bake wrote a fresh directional atlas after these frames; the final lighting data and directional atlas match the saved r00 asset checkpoint."
+  },
+  "focus": [
+    "Review the owned L005 ceiling-band blocker from r00 at matched fixed pose/exposure in warudo_wide, est_nook and est_desk. Compare the gray sheet and the matched regions in ceilingRegression.",
+    "Check lighting regressions, including clear window/direct-floor hierarchy, shaded sideboard lid, honey-oak shade hue, and the paired face readings. Use the same frame regions/conditions as r00.",
+    "The user-approved layout and camera rig are the same as r00. Prior assembly-owned and export-owned carryovers are included in the ledger."
+  ],
+  "userLayoutEdit": {
+    "label": "user layout edit 2026-12-07",
+    "confirmedBy": "user via Orchestrator",
+    "coordinateSpace": "Unity local transforms in metres and unitless scale",
+    "objects": [
+      {
+        "name": "Painting_High",
+        "before": {
+          "position": [
+            0.0,
+            2.86,
+            -1.99
+          ],
+          "scale": [
+            0.58,
+            0.58,
+            0.58
+          ]
+        },
+        "after": {
+          "position": [
+            0.0,
+            1.108,
+            -1.947
+          ],
+          "scale": [
+            3.21,
+            2.56567812,
+            2.56567812
+          ]
+        }
+      },
+      {
+        "name": "Curtains_1",
+        "before": {
+          "positionX": -2.915
+        },
+        "after": {
+          "positionX": -3.142
+        }
+      },
+      {
+        "name": "Curtains_2",
+        "before": {
+          "positionX": -2.915
+        },
+        "after": {
+          "positionX": -3.142
+        }
+      }
+    ],
+    "reviewTreatment": "Intentional user-approved baseline. Evaluate the resulting framing and quality, including the painting behind the avatar in warudo_front."
+  },
+  "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": false,
+    "neutralFill": false,
+    "avatarProxy": true,
+    "exposureEV": 0,
+    "toneMapping": "none",
+    "renderMode": "Built-in RP linear color space, fixed sRGB ARGB32 capture, 4x MSAA",
+    "lightingMode": "live scene lighting and baked data",
+    "avatar": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "headingY": 0,
+      "proxy": "1.60 m neutral Standard-material capsule"
+    },
+    "viewRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+    "viewOrder": [
+      "warudo_front",
+      "warudo_wide",
+      "warudo_left",
+      "warudo_right",
+      "est_nook",
+      "est_desk",
+      "top"
+    ],
+    "poses": {
+      "warudo_front": {
+        "position": [
+          0,
+          1.35,
+          2.6
+        ],
+        "lookAt": [
+          0,
+          0.85,
+          0
+        ],
+        "fov": 42
+      },
+      "warudo_wide": {
+        "position": [
+          0,
+          1.7,
+          5.5
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 50
+      },
+      "warudo_left": {
+        "position": [
+          -1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "warudo_right": {
+        "position": [
+          1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "est_nook": {
+        "position": [
+          2.45,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          -1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "est_desk": {
+        "position": [
+          -2.55,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "top": {
+        "position": [
+          0,
+          3.32,
+          2
+        ],
+        "lookAt": [
+          0,
+          0,
+          2
+        ],
+        "fov": 102,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "vfxTimeSeconds": 0
+  },
+  "priorRequest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r0-request.json",
+  "priorVerdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r0-codex.json",
+  "beforeRoundSnapshot": "lighting-rebake-r01-pre",
+  "beforeRoundSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-r01-pre.unity",
+  "assetBackupBeforeRound": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-r01-pre_assets/manifest.json",
+  "priorRoundCaptures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/top.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake/r00/manifest.json",
+    "fillOnlyViews": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill/r00/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill/r00/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill/r00/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill/r00/warudo_right.png"
+    ],
+    "fillOnlyManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_fill/r00/manifest.json",
+    "exteriorOverview": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_exterior/r00/exterior_overview.png",
+    "exteriorOverviewManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_exterior/r00/manifest.json"
+  },
+  "ceilingRegression": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/lighting-rebake-r01-ceiling-regression-ceiling-only.json",
+  "fix": {
+    "issue": "L005",
+    "change": "Aimed the baked rear-wall room bounce 36° down and reran the CPU bake. Saved calibration captures isolate its ceiling spill while the floor-facing Ceiling Diffuse Sky Bounce source was held at 1.55. Restored the same 0.263 scale on the same 16 avatar-zone baked probes after the bake and verified it after scene reload."
+  },
+  "superseded": true,
+  "reviewed": false,
+  "supersededBy": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r1-request.json"
+}

@@ -1,0 +1,69 @@
+{
+  "pass": true,
+  "score": 8.24,
+  "verdict": "PASS",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.6,
+      "note": "In live warudo_front, the rug and low walnut sideboard anchor Surimukeki while the bookcases frame a quiet plaster backdrop. The adjusted painting clears the front crop and sits well above the avatar in warudo_wide. The writing desk and the tied-back casement reading nook balance the wide view, with generous foreground around the standing mark."
+    },
+    {
+      "name": "lighting",
+      "score": 8,
+      "note": "In live warudo_wide, the warm parquet pool and bright left skirting land in the same places as Unity, and the shaded ivory ceiling stays below the direct highlights. Surimukeki's visible eye and cheek retain a soft gradient in warudo_front and warudo_right. The live left view shades the writing desk more deeply than Unity. The desk outline, chair and sideboard drawers remain legible. The lighting-owned L002 ratio is outside this score."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.2,
+      "note": "Live warudo_front keeps the sage-olive plaster, warm oak, walnut and faded madder/blue rug visually distinct. The floor is a muted reddish oak and the plaster is less green than in Unity. In warudo_right, the cool blue beyond the linen curtains separates the outdoor light from the amber wood and ivory shade."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.5,
+      "note": "In live warudo_front, the closer taper stays about 60 px left of the head at tip height, and the clock sits below the face. The left and right frames keep the bookcases, window frame and lamp outside the head and halo silhouette. In warudo_wide the painting and bright casement read as secondary accents around an uncluttered avatar zone."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.9,
+      "note": "Live warudo_front preserves the sideboard wood grain, matte plaster, and the rug's worn border. Live warudo_right retains the linen pleats, tea-service glaze and glass view through to the linden canopy and opposite plaster. The dark leather reads more softly in Warudo than in Unity. Across the individual stills and Unity gray/top views, the sideboard, rug, chair and books appear grounded and there are no visible z-fighting patterns, material failures or consequential prop intersections. Still frames test visible placement and rendering."
+    },
+    {
+      "name": "atmosphere",
+      "score": 8.1,
+      "note": "In live warudo_right the teapot, open book and pleated floor lamp make the window nook feel occupied, and warudo_wide carries the late-afternoon light across the parquet without washing out the room. The right casement separates near linden leaves, an opposite townhouse facade and roof, and blue sky. Unity est_nook and top corroborate that exterior depth. The narrow wide-view aperture retains the user-waived L009 sightline."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 8.4,
+      "note": "The high cornice, herringbone oak, tall casement and radiator in warudo_wide/right establish the Berlin Altbau, and the banker lamp, globe and book-lined writing desk in warudo_left support the period. Matched layouts and props preserve scale. The fresh package's size and SHA-256 match the export verification, which records installed hash parity. All four live capture hashes match their manifest. Warudo retains 173/173 objects, 133/133 active renderers, 85/85 baked renderers and 1/1 directional lightmap, with zero missing meshes, missing materials or error shaders. SkyDome binds the mod-local procedural sky. The only outside dependency is the declared platform EnvironmentSettings SDK script. The editor avatar reference is absent from the export. The audits report zero errors or warnings and 273181/900000 tris, 70/120 materials, 369.1/500 MB of textures, a 2048 px texture cap and 1/3 mixed or realtime lights. Exterior audit shows 70480 tris, 7 materials, 1024 px max and zero realtime lights. In live JPGs, independently measured maxima are blackFrac 0.01441, clippedFrac 0.00251 and error-magenta fraction 0, against flags of 0.25, 0.05 and any error magenta. The Unity manifest maxima are 0.007, 0.003 and 0."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Avatar face key-to-fill (L002)",
+      "view": "warudo_right, checked across all four Warudo views",
+      "evidence": "The latest paired lighting ledger measurement for the right view was 1.73:1 by linear ROI means against approximately 2:1. The final Unity face reference retains the accepted soft gradients. In the live right view, the visible eye and cheek remain readable, with equally clear face separation in front, wide and left. The runtime stills supply a combined-light appearance only. The residual ratio shortfall is immaterial to export acceptance.",
+      "root_cause": "light/sky/GI. In the paired lighting evidence, the avatar window-bounce key was slightly weak relative to fill on the right. The continued soft face gradients and the absence of a new fill-only image support retaining the partial resolution.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Measure the right-view key and fill with the final rig under locked exposure. If the ratio still needs adjustment, nudge the existing avatar window-bounce key and recheck that view."
+    },
+    {
+      "severity": "minor",
+      "area": "Runtime exposure",
+      "view": "warudo_left",
+      "evidence": "Live frame mean display luma is 0.293 versus 0.333 in matched Unity and a 0.30 art-direction floor. The desk, chair back and sideboard are darker in the live frame but remain separable. Black fraction is 0.01441 and the room's light hierarchy holds.",
+      "root_cause": "post/VFX, likely capture presentation. All four live views are roughly 0.035-0.045 lower in mean display luma under the recorded user runtime render stack, with matched sun-patch placement and directional lightmap bindings. The exact stack control remains unisolated.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "For closer parity, compare a left capture with the runtime post stack bypassed. If exposure explains the difference, make a small camera exposure adjustment for that pose and preserve the wide-view highlights."
+    }
+  ],
+  "deferred_summary": {
+    "lighting": [
+      "L002 remains partially resolved. The live face reads clearly in all four views. A matched fill-only capture would be needed to remeasure the right-view key-to-fill ratio."
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "pass": false,
+  "score": 8,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.5,
+      "note": "The single low sideboard and two end bookcases frame the centered proxy in warudo_front, following the calm cabinet arrangement in board tile 04. The rug, desk and reading nook occupy distinct depth layers in warudo_wide, and top shows a clear standing zone."
+    },
+    {
+      "name": "lighting",
+      "score": 7.9,
+      "note": "In sheet_gray, the pale casement trim and light parquet separate from the darker sage wall and walnut furniture, as in reference tiles 01 and 05. The neutral key and fill keep the casement and clock readable in warudo_right and are appropriate for a shaders pass. All seven views report blackFrac, clippedFrac and magentaFrac of 0.000."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.1,
+      "note": "In warudo_wide and compare, olive-sage plaster, honey-oak parquet, oat drapes and faded madder and blue-green rug follow the palette roles in tile 10. The broadleaf plant's muted green holds beside its terracotta pot in warudo_right. The steep-angle glass in top takes on a faint cooler tint while the room palette matches materials r02."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.4,
+      "note": "The proxy silhouette has clear headroom and plain sage plaster behind the head in all four warudo views. In warudo_left and warudo_right, the shelves, rail, clock and window mullions clear the head. The desk globe and lamp, and the nook's chair and tea service, stay legible as secondary groups in warudo_wide."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.8,
+      "note": "The casements transmit the exterior continuously through their panes in est_nook and warudo_right, and the sideboard clock dial stays visible in warudo_front and warudo_left. The desk-side plant in warudo_left and the broadleaf plant by the drapes in warudo_wide retain intact cutout silhouettes without obvious card seams or disappearing clusters. Across the seven fixed stills, I see no transparent draw-order break or visible regression in the r02 walnut, parquet, rug, linen or leather. Mean luminance differs from materials r02 by at most 0.002. The recorded OldGlass design is custom Built-in RP glass with Fresnel and no shadow caster, a class permitted by Warudo. The audit lists two OldGlass materials and no unsupported pipeline shader family. The stills support the transparency result and leave the Fresnel curve, shadow pass and Warudo runtime unverified. The external foliage dependency fails the packaging gate."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.6,
+      "note": "The tea service, book and rust throw at the armchair in warudo_right and the notebook under the banker lamp in top establish a reading break and a writing corner. The neutral pass makes those cues legible at this stage. The warm window bounce and leafy exterior in tiles 02 and 06 are deferred to lighting and excluded from the shaders score."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 7.8,
+      "note": "In est_nook, the tall casements, tied drapes and ivory radiator place the room in the same townhouse vocabulary as tiles 02 and 06. The dark walnut, cognac seat and aged brass in warudo_right fit tiles 09 and 11. In top and the establishing views, the furniture feet, pots and table dressing appear seated on their supports, with no obvious unintended intersection, floating prop or z-fighting in the stills. The audit reports zero errors and totals of 202,665/900,000 triangles, 60/120 materials, 414.3/500 MB textures and 0/3 realtime or mixed lights. It lists a 2,048 px cap without per-texture dimensions."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "blocker",
+      "area": "warudo",
+      "view": "audit / warudo_left / warudo_wide / warudo_right",
+      "evidence": "The audit lists three materials using EnvHarness/FoliageTwoSided. The two large plants look intact in these editor captures, but the shader asset lives in Assets/EnvHarness. Under the documented Warudo mod-folder rule it is outside the supported contents of the AfternoonStudy .warudo export and is disallowed as an external scene dependency. Treat it as missing for export acceptance. The editor's zero-error audit does not verify bundle contents. Missing it can leave the foliage pink or black at runtime.",
+      "root_cause": "export/Warudo. The two-sided foliage materials reference a shader asset outside Assets/AfternoonStudy.",
+      "owner_stage": "shaders",
+      "blocking": true,
+      "fix": "Copy the shader into Assets/AfternoonStudy/Shaders with a unique shader name and bind the three foliage materials to that copy. Verify the scene dependency resolves inside the mod folder."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_front / warudo_right",
+      "evidence": "The floor book stack beside the ottoman clips the bottom-right corner in warudo_front and is fully visible in warudo_right, as in materials r02.",
+      "root_cause": "geometry/placement. The stack sits on the edge of the front camera's framing.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Nudge the stack away from the front crop while leaving the tea table feet clear."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_wide / warudo_right / est_nook",
+      "evidence": "The tied drape reduces the nook window to a narrow strip in warudo_wide. A broad pane is visible in warudo_right, and both casements read in est_nook.",
+      "root_cause": "geometry/placement. The camera-side drape occludes the pane in the wide angle.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Gather the camera-side drape slightly closer to its jamb."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_front / warudo_wide / sheet_gray",
+      "evidence": "The proxy's front is dim and its hard shadow crosses the rug medallion. Mean luminance is 0.252 in warudo_front, 0.228 in warudo_left and 0.279 in warudo_right, below the final lighting target of 0.30.",
+      "root_cause": "light/sky/GI. The neutral capture key has hard shadows and limited frontal bounce.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Add soft window bounce at face height when setting the final key and fill."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "est_nook / est_desk / warudo_wide",
+      "evidence": "The ceiling reads taupe beside the ivory cornice in both establishing views. The earlier materials review measured matching ceiling and trim albedo luma of 0.84.",
+      "root_cause": "light/sky/GI. The broad ceiling field is underfilled relative to the cornice.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Lift the indirect ceiling fill until the field reads as shaded ivory."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_right / est_nook",
+      "evidence": "Both casements show the blue-gray preview horizon instead of the leafy exterior in board tile 02. The same horizon appears through the r02 glass and the shader audit lists Default-Skybox.",
+      "root_cause": "light/sky/GI. The preview sky is visible through the panes and the planned exterior dome is pending.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Add the planned mod-local sky dome with late-afternoon leafy or townhouse detail."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_left / warudo_right / sheet_gray",
+      "evidence": "The sideboard lid stays slightly lighter than its drawers in the left oblique and reads as brown walnut in the right oblique, as in materials r02. Earlier lid/body albedo luma was 0.19/0.18, and removing environment reflections changed the lid luma by 0.003.",
+      "root_cause": "light/sky/GI. Preview key light favors the horizontal lid over the shaded drawer fronts.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Keep the lid out of the final direct window-key patch and recheck warudo_left."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_left / warudo_front",
+      "evidence": "The candle feet and stems catch small glints and the wax stays matte. The prior whole-material metallic average of 0.64 leaves the brass pixels unverified at this capture scale.",
+      "root_cause": "material/texture values. The mixed brass-and-wax mask requires a per-region check.",
+      "owner_stage": "materials",
+      "blocking": false,
+      "fix": "Check the feet and stems in the metallic mask and set any underspecified brass pixels to 1.00."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_right / top",
+      "evidence": "The rust throw remains matte on the table-side arm but shows little visible knit on its outer fold at either capture distance, matching materials r02.",
+      "root_cause": "material/texture values. The knit normal detail is too subtle at these distances.",
+      "owner_stage": "materials",
+      "blocking": false,
+      "fix": "Raise the outer fold's knit normal strength slightly."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_left / warudo_right",
+      "evidence": "Several shelves repeat the same gold-banded spines and leaning tan book. The repetition stays outside the head background.",
+      "root_cause": "geometry/placement. The same book group is reused on multiple shelves.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Swap one prominent repeat on each bookcase for the second book-row asset."
+    },
+    {
+      "severity": "minor",
+      "area": "tech",
+      "view": "est_desk / est_nook",
+      "evidence": "The thin ivory picture-rail highlight stair-steps along the same diagonals as materials r02. The fixed stills cannot establish temporal z-fighting.",
+      "root_cause": "camera/capture rig. The aligned edge pattern is consistent with subpixel aliasing.",
+      "owner_stage": "optimization",
+      "blocking": false,
+      "fix": "Test the same diagonal with one higher antialiasing setting."
+    },
+    {
+      "severity": "minor",
+      "area": "warudo",
+      "view": "audit",
+      "evidence": "The audit's sole warning is the missing EnvironmentSettings component. There are zero scene cameras and zero lightmaps at this stage.",
+      "root_cause": "export/Warudo. The scene has no EnvironmentSettings component to carry the final environment parameters.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "Add EnvironmentSettings and copy the finalized environment settings before export."
+    }
+  ],
+  "deferred_summary": {
+    "assembly": [
+      "Nook floor book stack clipped in warudo_front",
+      "Nook window partly occluded by drape in warudo_wide",
+      "Repeated book rows on the end bookcases"
+    ],
+    "lighting": [
+      "Dim avatar front and hard rug shadow",
+      "Underfilled ceiling",
+      "Default sky horizon through the casements",
+      "Remaining sideboard lid value separation"
+    ],
+    "materials": [
+      "Confirm brass pixels in the candlestick metallic mask",
+      "Increase knit definition on the throw's outer fold"
+    ],
+    "optimization": [
+      "Check picture-rail edge aliasing"
+    ],
+    "export": [
+      "Add and populate EnvironmentSettings"
+    ]
+  }
+}

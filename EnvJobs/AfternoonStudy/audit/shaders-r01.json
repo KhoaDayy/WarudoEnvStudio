@@ -1,0 +1,62 @@
+{
+ "stage": "shaders",
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+ ],
+ "stats": {
+  "renderers": 63,
+  "staticRenderers": 63,
+  "triangles": 202665,
+  "vertices": 227806,
+  "materials": 60,
+  "textures": 160,
+  "textureMB": 414.3,
+  "shaders": {
+   "Standard": 55,
+   "AfternoonStudy/OldGlass": 2,
+   "AfternoonStudy/FoliageTwoSided": 3
+  },
+  "lights": 0,
+  "realtimeOrMixedLights": 0,
+  "lightmaps": 0,
+  "directionalMode": "n/a",
+  "lightmapper": "n/a",
+  "reflectionProbes": 0,
+  "lightProbeGroups": 0,
+  "prefabInstancesWithOverrides": 28,
+  "cameras": 0,
+  "fog": false,
+  "ambientMode": "Skybox",
+  "skybox": "Default-Skybox",
+  "sceneDirty": false
+ },
+ "budget": {
+  "maxTris": 900000,
+  "maxMaterials": 120,
+  "maxRealtimeLights": 3,
+  "maxTexMB": 500,
+  "maxTexSize": 2048
+ },
+ "dependencyCheck": {
+  "method": "AssetDatabase.GetDependencies(path, recursive=true) on Assets/AfternoonStudy/Environment.unity and on every asset under Assets/AfternoonStudy; plus a SerializedObject walk of every component under ENV_AfternoonStudy for references into built-in resources or other folders",
+  "sceneDependencyCount": 298,
+  "modAssetsScanned": 437,
+  "outsideModFolder": [],
+  "sceneObjectRefsBuiltinOrOutside": [],
+  "builtinReferences": [
+   {
+    "what": "RenderSettings.skybox = Resources/unity_builtin_extra :: Default-Skybox",
+    "allowedBecause": "built-in Unity resource; warudo-compat.md: Warudo does not render the scene skybox (sky dome planned in lighting)"
+   },
+   {
+    "what": "Standard shader (built-in)",
+    "allowedBecause": "built-in BiRP shader; warudo-compat.md allows any BiRP shader"
+   }
+  ],
+  "lightingSettings": "none (assigned in lighting stage)",
+  "result": "0 dependencies outside Assets/AfternoonStudy",
+  "detail": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/shaders-r01-dependencies.json"
+ }
+}

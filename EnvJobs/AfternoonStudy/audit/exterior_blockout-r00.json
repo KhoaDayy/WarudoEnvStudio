@@ -1,0 +1,53 @@
+{
+  "stage": "exterior_blockout",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 129,
+    "staticRenderers": 111,
+    "triangles": 212089,
+    "vertices": 235063,
+    "materials": 70,
+    "textures": 162,
+    "textureMB": 356.5,
+    "shaders": {
+      "Standard": 62,
+      "AfternoonStudy/OldGlass": 2,
+      "AfternoonStudy/FoliageTwoSided": 3,
+      "AfternoonStudy/Exterior/ProceduralSky": 1,
+      "AfternoonStudy/AtmosphereParticles": 2
+    },
+    "lights": 7,
+    "realtimeOrMixedLights": 1,
+    "lightmaps": 1,
+    "directionalMode": "Single, Dual",
+    "lightmapper": "ProgressiveGPU",
+    "reflectionProbes": 1,
+    "lightProbeGroups": 1,
+    "prefabInstancesWithOverrides": 45,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "AfternoonSkyGI",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 1200000,
+    "maxMaterials": 150,
+    "maxRealtimeLights": 4,
+    "maxTexMB": 700,
+    "maxTexSize": 4096
+  },
+  "dependencyCheck": {
+    "sceneOutside": [],
+    "shippedOutside": [],
+    "photoPanoramas": [],
+    "exteriorLights": 0,
+    "exteriorMaterials": 8,
+    "shaderMessages": [],
+    "linear": "Linear"
+  }
+}

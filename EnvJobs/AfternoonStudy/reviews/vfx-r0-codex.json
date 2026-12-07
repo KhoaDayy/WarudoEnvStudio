@@ -1,0 +1,89 @@
+{
+  "pass": false,
+  "score": 7.7,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.7,
+      "note": "The sage plaster between the bookcases frames the proxy cleanly in warudo_front. Only a small particle footprint near the lower right book stack changes across all three timed front views. In top, the arrangement leaves the center rug and standing area readable."
+    },
+    {
+      "name": "lighting",
+      "score": 8.2,
+      "note": "The raking parquet band in est_nook and the bright casements in warudo_wide preserve the late-afternoon light pattern from reference tiles 01 and 05. All seven camera poses and exposure settings match lighting r02, and the lighting audit sections are identical. Pixel differences are localized to dust and steam plus isolated one-level edge differences, with 180 to 1,489 changed pixels per 1280x720 view."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.5,
+      "note": "Warm points near the Window 2 curtain in est_nook fit the honey parquet and sage plaster from the palette board. The neutral steam over the tea set in warudo_right remains subordinate to the cognac and ivory around it."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.6,
+      "note": "The proxy silhouette and plain back wall stay stable in the warudo_front motion views. Steam stays beside the armchair in warudo_right. A soft dust point projects high onto the plaster in warudo_left, well above the proxy cap."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.5,
+      "note": "The gray sheet shows separation between the walnut sideboard, plaster and rug. The right-window steam blends softly over the glass and sky at all three sampled times. No VFX sorting swaps, z-fighting, new intersections or detached solid props are evident. The capture manifest records maximum blackFrac 0.014, clippedFrac 0.011 and magentaFrac 0. The particle shader binding misses the mod-local asset requirement."
+    },
+    {
+      "name": "atmosphere",
+      "score": 6.1,
+      "note": "The fine dust near Window 2 in est_nook supports the quiet afternoon and does not read as snowfall. Window 1 at the reading nook has no dust coverage. The cup plume in est_desk breaks into curls above the chair, diluting the effect of one tiny wisp. The timed samples show gradual drift and steady counts, with no obvious whole-effect flashes. Three snapshots leave between-sample flicker unverified."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 6.3,
+      "note": "The cup, open book and armchair in warudo_right carry the reading-break story. Dust at only the nearer casement in est_nook leaves the two-shaft brief incomplete. The saved scene has exactly two native particle systems, caps of 30 and 14, zero scene-level MonoBehaviours and zero post volumes, with no visible lamp flicker or leaves. The audit records 203,469 of 900,000 triangles, 64 of 120 materials, 457.1 of 500 MB of textures and 1 of 3 realtime or mixed lights, with zero errors. The stage spec permits native particles and the compatibility guide permits Built-in RP shaders. Warudo runtime rendering was not tested in this capture review."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Dust coverage and shaft edges",
+      "view": "est_nook / est_desk / top / warudo_left / warudo_front motion at 6, 7 and 8.25 s",
+      "evidence": "Only Window 2 has dust. The sole dust system at x -1.62, y 1.26, z 2.22 has sampled z bounds 1.640 to 2.632 m at 7 s, well clear of the Window 1 shaft over the same x range. Matched pixels in est_nook show fine mote changes at the nearer window and steam near the nook chair. The brighter soft dots projected onto the writing chair and high plaster in warudo_left come from the Window 2 system. Counts stay at 16, 16 and 17, and the front head and shoulder region remains clear in all three motion samples.",
+      "root_cause": "Post/VFX. The saved dust emitter uses one tilted box aligned to Window 2. Its color curve fades by particle age, and the bound legacy shader has no position-based shaft-edge fade. The scene contains no second dust spawn region.",
+      "owner_stage": "vfx",
+      "blocking": true,
+      "fix": "Keep one dust system and replace its single-box spawn shape with a mesh of spawn points in the interior of both shafts. Split the current emission across them and fade alpha with distance to each shaft edge. Keep the Window 1 points outside the avatar clearance and front head projection."
+    },
+    {
+      "severity": "major",
+      "area": "Particle shader dependency",
+      "view": "audit / DustMote.mat / TeaSteam.mat",
+      "evidence": "Both particle materials and texture GUIDs resolve under Assets/AfternoonStudy/VFX. Both materials bind built-in shader fileID 203 (GUID 0000000000000000f000000000000000), identified in the audit as Legacy Shaders/Particles/Alpha Blended. The audit lists zero outside-mod paths and an empty builtIns list, but neither bound particle shader is an asset under the mod folder. Captures show both effects rendering in Built-in RP.",
+      "root_cause": "Shader dependency. The VFX materials directly reference Unity's built-in shader identifier. The audit's path lists do not capture that binding.",
+      "owner_stage": "vfx",
+      "blocking": true,
+      "fix": "Bind both VFX materials to one alpha-blended Built-in RP particle shader saved under Assets/AfternoonStudy. Preserve depth testing, vertex color and the existing render queues."
+    },
+    {
+      "severity": "minor",
+      "area": "Teacup steam silhouette",
+      "view": "est_desk / warudo_right and est_nook motion at 6, 7 and 8.25 s",
+      "evidence": "A soft plume originates over the teacup and stays to the side of the avatar. The est_desk still shows several separated curls rising past the chair back. In warudo_right the upper plume reaches roughly 160 to 220 source pixels above the cup across the timed samples, and the 7 s manifest measures a 0.701 m vertical bound. The counts are 8, 8 and 9. This reads as a long series of small puffs against the chair and casement.",
+      "root_cause": "Post/VFX. The single cone emitter's 2.65 to 4.1 s particle lifetime allows several rising billboards to separate before their alpha fades.",
+      "owner_stage": "vfx",
+      "blocking": false,
+      "fix": "Shorten the steam lifetime and bring forward its alpha falloff so successive sprites overlap into one short, faint wisp near the cup."
+    },
+    {
+      "severity": "major",
+      "area": "Warudo environment settings",
+      "view": "audit / warudo_wide",
+      "evidence": "The audit reports zero errors and warns that the scene has no EnvironmentSettings component. Editor captures show the window and sky, and the compatibility rules require copied environment settings for export.",
+      "root_cause": "Export/Warudo. The stage scene lacks the EnvironmentSettings component required by the export checklist.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "Before export, add EnvironmentSettings and use Copy from current environment settings."
+    }
+  ],
+  "deferred_summary": {
+    "export": [
+      "Add EnvironmentSettings and copy the current environment settings before export."
+    ]
+  }
+}

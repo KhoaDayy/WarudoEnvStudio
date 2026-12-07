@@ -1,0 +1,80 @@
+{
+  "stage": "lighting_rebake_layout",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 133,
+    "staticRenderers": 130,
+    "triangles": 273181,
+    "vertices": 358948,
+    "materials": 70,
+    "textures": 172,
+    "textureMB": 377.1,
+    "shaders": {
+      "Standard": 61,
+      "AfternoonStudy/OldGlass": 2,
+      "AfternoonStudy/FoliageTwoSided": 4,
+      "AfternoonStudy/Exterior/ProceduralSky": 1,
+      "AfternoonStudy/AtmosphereParticles": 2
+    },
+    "lights": 9,
+    "realtimeOrMixedLights": 1,
+    "lightmaps": 1,
+    "directionalMode": "Single, Dual",
+    "lightmapper": "ProgressiveCPU",
+    "reflectionProbes": 1,
+    "lightProbeGroups": 1,
+    "prefabInstancesWithOverrides": 109,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "AfternoonSkyGI",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxRealtimeLights": 3,
+    "maxTexMB": 500,
+    "maxTexSize": 2048
+  },
+  "dependencyCheck": {
+    "assetCount": 347,
+    "sceneOutsideMod": [],
+    "builtIns": [],
+    "photoHdrPanoramas": []
+  },
+  "exterior": {
+    "trianglesIncludingDome": 70480,
+    "materials": 7,
+    "maxTexture": 1024,
+    "renderers": 64,
+    "bakedRenderers": 64,
+    "realtimeLights": 0
+  },
+  "lighting": {
+    "mapper": "ProgressiveCPU",
+    "ambientSky": "Assets/AfternoonStudy/Exterior/AfternoonSkyGI.mat",
+    "rearWallBounceEuler": [
+      36.0000038,
+      180.0,
+      0.0
+    ],
+    "probeCount": 180,
+    "atlas": "Assets/AfternoonStudy/Environment/Lightmap-0_comp_light.exr",
+    "direction": "Assets/AfternoonStudy/Environment/Lightmap-0_comp_dir.png",
+    "atlasSize": 512,
+    "atlasSha256": "ef5a70a9cbba09101444dfc2638463f285d1d76a1d8c16b7378a674d24cfcb87",
+    "lightingData": "Assets/AfternoonStudy/Environment/LightingData.asset",
+    "lightingDataSha256": "3ef3c1abf322017a8c21810d0a06a2b8df1f9caa14ffd8c203fd93376d4835e9",
+    "floorMaterial": "Assets/AfternoonStudy/Models/room_shell/Materials/Floor_Parquet.mat",
+    "floorMaterialSha256": "ed65e96d3bba1adc1d284e309841facc787be318c9a323c31d00af96190ee73b"
+  },
+  "snapshot": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-r01-layout.unity",
+  "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-r01-layout_assets/manifest.json",
+  "savedSceneSha256": "49e179c147ff544bda4001ecd31aba3d30389d9d0867b6785ddb322f0398704d",
+  "sceneMatchesSnapshot": true
+}

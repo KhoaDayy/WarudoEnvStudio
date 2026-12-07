@@ -1,0 +1,18 @@
+{
+  "scene": "Assets/AfternoonStudy/Environment.unity",
+  "copied": true,
+  "sdkType": "Warudo.Plugins.Core.Assets.Environment.EnvironmentSettings",
+  "sdkScript": "Packages/app.warudo.modtool/Warudo/Scripts/Warudo/Plugins/Core/Assets/Environment/EnvironmentSettings.cs",
+  "shippedAssetCount": 487,
+  "sceneDependencyCount": 348,
+  "shippedDependencyCount": 488,
+  "sceneOutside": [
+    "Packages/app.warudo.modtool/Warudo/Scripts/Warudo/Plugins/Core/Assets/Environment/EnvironmentSettings.cs"
+  ],
+  "shippedOutside": [
+    "Packages/app.warudo.modtool/Warudo/Scripts/Warudo/Plugins/Core/Assets/Environment/EnvironmentSettings.cs"
+  ],
+  "builtIns": [],
+  "snapshotBefore": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy\\snapshots/export-afternoonstudy-pre.unity",
+  "assetBackupBefore": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy\\snapshots/export-afternoonstudy-pre_assets\\manifest.json"
+}

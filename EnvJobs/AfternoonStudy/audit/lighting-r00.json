@@ -1,0 +1,168 @@
+{
+  "stage": "lighting-r00",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 66,
+    "staticRenderers": 65,
+    "triangles": 203457,
+    "vertices": 228369,
+    "materials": 62,
+    "textures": 161,
+    "textureMB": 456.9,
+    "shaders": {
+      "Standard": 56,
+      "AfternoonStudy/OldGlass": 2,
+      "AfternoonStudy/FoliageTwoSided": 3,
+      "AfternoonStudy/SkyDomeEquirect": 1
+    },
+    "lights": 7,
+    "realtimeOrMixedLights": 1,
+    "lightmaps": 1,
+    "directionalMode": "Single, Dual",
+    "lightmapper": "ProgressiveGPU",
+    "reflectionProbes": 1,
+    "lightProbeGroups": 1,
+    "prefabInstancesWithOverrides": 45,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "SkyboxPanoramic",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxRealtimeLights": 3,
+    "maxTexMB": 500,
+    "maxTexSize": 2048
+  },
+  "dependencyCheck": {
+    "scene": "Assets/AfternoonStudy/Environment.unity",
+    "shippedRootsScanned": 448,
+    "sceneDependencies": 309,
+    "shippedDependencies": 448,
+    "sceneOutsideMod": [],
+    "outsideMod": [],
+    "builtIns": []
+  },
+  "lighting": {
+    "settings": "Assets/AfternoonStudy/Environment/EnvLighting.lighting",
+    "mapper": "ProgressiveGPU",
+    "directional": true,
+    "lightmapResolution": 17.0,
+    "lightmapMaxSize": 512,
+    "directSampleCount": 24,
+    "indirectSampleCount": 80,
+    "environmentSampleCount": 48,
+    "albedoBoost": 1.25,
+    "indirectScale": 1.66,
+    "maxBounces": 5,
+    "lightmaps": [
+      {
+        "color": "Assets/AfternoonStudy/Environment/Lightmap-0_comp_light.exr",
+        "direction": "Assets/AfternoonStudy/Environment/Lightmap-0_comp_dir.png"
+      }
+    ],
+    "bakedData": "Assets/AfternoonStudy/Environment/LightingData.asset",
+    "bakedProbes": 180,
+    "boxReflection": {
+      "boxProjection": true,
+      "resolution": 128,
+      "baked": "Assets/AfternoonStudy/Environment/ReflectionProbe-0.exr"
+    },
+    "lights": [
+      {
+        "name": "Sun • West Windows",
+        "intensity": 1.6,
+        "type": "Directional",
+        "bakeType": "Baked",
+        "shadows": "Soft",
+        "kelvin": 3800.0,
+        "color": "#FFDAA9",
+        "rotation": "(18.00, 96.00, 0.00)",
+        "shadowAngle": 1.5,
+        "isBaked": true
+      },
+      {
+        "name": "Desk Lamp • 2700 K",
+        "intensity": 0.8,
+        "type": "Spot",
+        "bakeType": "Baked",
+        "shadows": "Soft",
+        "kelvin": 2700.0,
+        "color": "#FFB46B",
+        "rotation": "(44.23, 262.15, 0.00)",
+        "shadowAngle": 0.0,
+        "isBaked": true
+      },
+      {
+        "name": "Floor Lamp • 2700 K",
+        "intensity": 0.46,
+        "type": "Point",
+        "bakeType": "Baked",
+        "shadows": "Soft",
+        "kelvin": 2700.0,
+        "color": "#FFB46B",
+        "rotation": "(0.00, 0.00, 0.00)",
+        "shadowAngle": 0.0,
+        "isBaked": true
+      },
+      {
+        "name": "Avatar • Warm Window Bounce",
+        "intensity": 1.04,
+        "type": "Spot",
+        "bakeType": "Realtime",
+        "shadows": "None",
+        "kelvin": 4600.0,
+        "color": "#FFE8D4",
+        "rotation": "(14.16, 144.73, 0.00)",
+        "shadowAngle": 0.0,
+        "isBaked": false
+      },
+      {
+        "name": "Window 2 • Diffuse Skylight",
+        "intensity": 1.42,
+        "type": "Rectangle",
+        "bakeType": "Baked",
+        "shadows": "Soft",
+        "kelvin": 6570.0,
+        "color": "#D6E3F2",
+        "rotation": "(0.00, 90.00, 0.00)",
+        "shadowAngle": 0.0,
+        "isBaked": true
+      },
+      {
+        "name": "Parquet • Front Sun Patch Bounce",
+        "intensity": 1.42,
+        "type": "Rectangle",
+        "bakeType": "Baked",
+        "shadows": "Soft",
+        "kelvin": 6570.0,
+        "color": "#FFF3E0",
+        "rotation": "(270.00, 180.00, 0.00)",
+        "shadowAngle": 0.0,
+        "isBaked": true
+      },
+      {
+        "name": "Parquet • Rear Sun Patch Bounce",
+        "intensity": 0.42,
+        "type": "Rectangle",
+        "bakeType": "Baked",
+        "shadows": "Soft",
+        "kelvin": 6570.0,
+        "color": "#FFDEBC",
+        "rotation": "(270.00, 180.00, 0.00)",
+        "shadowAngle": 0.0,
+        "isBaked": true
+      }
+    ],
+    "skyShader": "AfternoonStudy/SkyDomeEquirect",
+    "skyBakeMaterial": "Assets/AfternoonStudy/Materials/SkyboxPanoramic.mat",
+    "colorSpace": "Linear",
+    "postProcessVolumes": 0
+  }
+}

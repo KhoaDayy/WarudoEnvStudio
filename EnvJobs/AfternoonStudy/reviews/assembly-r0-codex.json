@@ -1,0 +1,121 @@
+{
+  "pass": false,
+  "score": 7.6,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 7.8,
+      "note": "The sage wall stays clear behind the capsule head in warudo_front, warudo_wide, warudo_left and warudo_right. In top, the rug is the only dressing inside the 1 m avatar zone. The wide view places the writing desk and reading nook on opposite sides of the avatar, while warudo_front crops the proxy base and both bookcases and warudo_wide reduces window 1 to a narrow slit."
+    },
+    {
+      "name": "lighting",
+      "score": 7.6,
+      "note": "In sheet_gray, the bright window and floor in warudo_right separate from the dark bookcase and plain back wall. The neutral preview leaves the capsule face plane dim in warudo_front (frame mean 0.200) and casts a long hard shadow through the centre of the rug in warudo_wide. The head backdrop stays clear of a bright shaft. Audit records zero scene lights, so baked fill and the planned sun patches remain lighting-stage checks."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8,
+      "note": "In compare and warudo_wide, olive-sage plaster, walnut furniture, honey parquet and the faded madder/indigo rug stay in the reference palette. The brown ceiling in warudo_wide and est_nook reads much warmer and darker than the ivory cornice beside it and the art bible's ivory ceiling."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 7.8,
+      "note": "In warudo_wide, the rug locates the capsule first and the banker lamp and window-side armchair identify the two secondary clusters. The window and floor-lamp shade stay out of the head band in warudo_right. In warudo_left, the sideboard plant peeks out against the proxy's right edge, adding a tangent below the head."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.8,
+      "note": "Parquet grain, faded rug border and ottoman leather are distinguishable at assembly distance in warudo_right. The sideboard tops in warudo_left catch broad gray highlights against the dark carved fronts, and several bright trim edges appear jagged in the stills. The rug border in top shows no obvious overlap bands or z-fighting. Audit has 0 errors. Manifest maxima across the seven views are blackFrac 0.001, clippedFrac 0 and magentaFrac 0. Audit records 189843/900000 triangles, 51/120 materials, 390.3/500 MB of textures and 0/3 realtime or mixed lights. It lists a 2048 px texture cap without reporting individual texture dimensions."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.4,
+      "note": "In warudo_right and est_nook, a cup and teapot within reach of the leather chair suggest a reading break, and the open notebook and banker lamp establish letter writing in top and warudo_wide. The bare chair arm and closed ottoman stack leave the reading beat underdressed. Both windows in est_nook show the preview horizon where reference tile 02 shows a leafy exterior."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 6.8,
+      "note": "The casements, radiators, tied drapes and antiques in est_nook share the Altbau period language of reference tiles 02, 03 and 06. Chair, ottoman, table and chest feet read as grounded in the oblique views, the tea set meets the tabletop and no clear prop interpenetration is visible. The pair of identical carved chests in warudo_left and warudo_right breaks the single-sideboard composition of reference tile 04, and the repeated landscape prints and matching terracotta planters read as copies in warudo_wide and est_nook."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "composition",
+      "view": "warudo_left / warudo_right",
+      "evidence": "The central backdrop clearly shows two identical carved drawer chests. The gap, twin inner feet and repeated arches are visible from both sides. The plan calls for one low sideboard, and reference tile 04 anchors the wall with one cabinet.",
+      "fix": "Use one roughly 2.2 m wide, under-1.0 m tall walnut sideboard in the same footprint and keep the two retained accents at opposite ends."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_front",
+      "evidence": "The talk shot leaves about 26% headroom, cuts off the proxy base and shows cropped bookcase sides as dark bars at both edges. The ottoman adds a cropped mass at bottom right.",
+      "fix": "Lower the front rig aim a few degrees and check that the proxy base and rug remain inside frame with usable headroom."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_wide / est_nook",
+      "evidence": "Window 1 appears as a narrow slit between the drapes in the wide shot. The establishing view confirms the two casements and their radiators, so the loss is specific to the wide angle.",
+      "fix": "Draw the room-facing drape of window 1 closer to its jamb until more of the casement reads in warudo_wide."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_front / warudo_wide / sheet_gray",
+      "evidence": "The capsule front is dim against the sage wall and its hard shadow crosses the rug medallion. The grayscale reference board uses the window as key and separates the subject with floor and wall bounce.",
+      "fix": "In lighting, bake the 18-degree window key and add soft bounce at the avatar face plane, keeping the direct patches off the avatar and head backdrop."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_right / est_nook",
+      "evidence": "The casement panes expose a flat blue-to-gray preview horizon. Reference tile 02 shows exterior detail and Warudo ignores the scene skybox.",
+      "fix": "In lighting, add the planned Warudo-compatible sky dome with a warm late-afternoon HDRI that gives the windows a leafy or townhouse exterior."
+    },
+    {
+      "severity": "minor",
+      "area": "warudo",
+      "view": "audit",
+      "evidence": "The assembly audit reports a missing EnvironmentSettings component. The blockout lightmap UV warning is absent from this audit.",
+      "fix": "Before export, add EnvironmentSettings and copy the finalized environment settings into it."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_wide / est_nook",
+      "evidence": "The ceiling field reads tan-brown against its ivory cornice. The art bible assigns both surfaces the warm ivory role.",
+      "fix": "In materials, bring the ceiling plaster toward #E4D9C3 and check the ceiling against the cornice after the bake."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_left / est_desk",
+      "evidence": "The sideboard tops pick up broad pale highlights. Bright trim and dresser edges show fine speckling in the stills, which do not establish z-fighting.",
+      "fix": "At the materials pass, tune the sideboard tops to satin walnut and compare the bright trim edges in adjacent angles before changing any geometry."
+    },
+    {
+      "severity": "major",
+      "area": "style",
+      "view": "warudo_right / est_nook / top",
+      "evidence": "The armchair has one cushion and a bare arm, and the reading cluster has only a closed book stack on the footstool. The throw, second cushion and face-down open book are absent from both these captures and the hierarchy. The plan calls for five loose stacks or groupings. The hierarchy lists three, on the desk, footstool and one shelf.",
+      "fix": "Drape the throw over the chair arm, put the second cushion on the footstool, and move the closed stack to the floor beside it. Add the face-down open book next to the tea and one small stack in a shelf gap."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_left / warudo_wide / est_desk",
+      "evidence": "The hierarchy lists two of the three small plants, a single candlestick instead of the planned pair, and only the clock as a separate personal object from the four planned. In warudo_left, the sideboard plant also touches the proxy outline. The plan lists an unlit pendant, while the blockout carry-over calls for removing it from room centre or moving it over a cluster.",
+      "fix": "Move the sideboard plant onto the desk, add one small sill plant and complete the shelf set with the second candlestick and three small personal objects. Place the plan's unlit pendant above the nook, clear of the avatar framing."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_wide / est_nook",
+      "evidence": "Both desk-wall frames show the same landscape, and both floor plants on the window wall repeat a broad-leaf silhouette and terracotta pot at nearly the same scale.",
+      "fix": "Swap one desk print and change the second-window planter and leaf silhouette, keeping the terracotta palette."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "envName": "AfternoonStudy",
+ "stage": "shaders",
+ "round": 1,
+ "profile": "standard",
+ "passScore": 7.5,
+ "snapshot": "shaders-r01",
+ "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/shaders-r01.unity",
+ "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/shaders-r01_assets/manifest.json",
+ "captureConditions": {
+  "width": 1280,
+  "height": 720,
+  "neutralLight": true,
+  "neutralFill": true,
+  "lighting": "no scene lights; neutral key 1.1 at (45,-35) + neutral fill 0.35 at (-60,145), default-skybox ambient and reflections (no reflection probe yet)",
+  "views": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json (warudo_front override pos [0,1.35,2.6] look [0,0.85,0] fov 42; others unchanged)",
+  "sameAs": "shaders r00 (identical args)"
+ },
+ "captures": {
+  "views": [
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/warudo_front.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/warudo_wide.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/warudo_left.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/warudo_right.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/est_nook.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/est_desk.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/top.png"
+  ],
+  "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/sheet.png",
+  "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/sheet_gray.png",
+  "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/compare.png",
+  "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01/manifest.json"
+ },
+ "previousStageFinal": {
+  "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r02",
+  "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/materials-r2-codex.json"
+ },
+ "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/shaders-r01.json",
+ "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+ "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+ "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+ "issueLedger": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/issue_ledger.json (open item owned by shaders: L001)",
+ "shaderInventory": {
+  "Standard": 55,
+  "AfternoonStudy/OldGlass": 2,
+  "AfternoonStudy/FoliageTwoSided": 3
+ },
+ "changes": [
+  "L001 only. New shader file Assets/AfternoonStudy/Shaders/AfternoonStudy_FoliageTwoSided.shader = byte copy of the mod-folder FoliageTwoSided.shader with only line 2 changed (Shader \"EnvHarness/FoliageTwoSided\" -> \"AfternoonStudy/FoliageTwoSided\"; diff attached in notes). curtains_linen, potted_plant_01_leaves, potted_plant_02_leaves rebound to it; every property value identical before/after. Before the fix those materials already referenced the mod-folder copy by GUID, but it shared its shader name with Assets/EnvHarness/Shaders/FoliageTwoSided.shader; the unique name removes the ambiguity.",
+  "Equivalence check (shader-art-coding rule: same view before/after): 4 fixed ad-hoc renders (pier plant, desk plant front and back faces, curtain) under the neutral rig, 640x480: at most 5 of 307200 pixels differ per view, max channel delta 1/255. Files: captures/shaders_adhoc/r01_before_*.png, r01_after_*.png, r01_equivalence.txt.",
+  "Dependency check: 0 dependencies outside Assets/AfternoonStudy (298 scene dependencies, 437 mod-folder assets scanned); only built-in references are the Default-Skybox in RenderSettings and the built-in Standard shader. Written into the audit (dependencyCheck)."
+ ],
+ "notChanged": "emissive practicals (fl_linen, lamp_glass_opal already have _EMISSION enabled) are tuned in lighting after the bake; sky dome is a lighting-stage item.",
+ "carriedFromEarlierStages": "deferred items are filed under lighting / optimization / export / assembly in state.json",
+ "stageSpec": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/stages.md#7-shaders",
+ "rubric": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/review-rubric.md",
+ "assetBackupBeforeRound": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/shaders-r01-pre_assets/manifest.json",
+ "previousRound": {
+  "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00",
+  "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/shaders-r0-codex.json"
+ },
+ "dependencyCheck": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/shaders-r01-dependencies.json",
+ "notes": [
+  "Same-cause watch item for lighting: Assets/AfternoonStudy/Shaders/SkyDomeEquirect.shader also carries the harness name EnvHarness/SkyDomeEquirect (unused so far). When the sky dome is built in lighting I will bind it to a uniquely named AfternoonStudy/ copy, following the shader-art-coding rule.",
+  "The old mod-folder FoliageTwoSided.shader is now unreferenced (0 materials), so it is not pulled into the .warudo bundle."
+ ],
+ "extraEvidence": [
+  "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders_adhoc/r01_equivalence.txt"
+ ]
+}

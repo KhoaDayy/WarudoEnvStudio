@@ -1,0 +1,100 @@
+{
+  "pass": false,
+  "score": 7.81,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.2,
+      "note": "The rug locates the avatar at the center of warudo_wide, between the desk and reading nook. The soft face stays readable against olive plaster in warudo_left and warudo_right, and the front light leaves the avatar zone free of a direct shaft. The front painting overlap is recorded under assembly."
+    },
+    {
+      "name": "lighting",
+      "score": 7,
+      "note": "Room frame means are 0.315–0.410. Matched PNG face ellipses give display-luma medians of 0.538/0.525/0.523/0.519 and linear key:fill ratios of 2.07/2.01/1.95/1.71 in front/wide/left/right, using (lit minus fill)/fill on linear ROI means. The warm 2700 K practicals stay local, the window-1 spill stays off the front frame, the sideboard lid is shaded, and the window-2 stripe is visible in top. A bright ceiling band competes with the light from the windows in wide and both establishing views."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.5,
+      "note": "Shaded parquet in top, est_nook, warudo_wide and warudo_front reads warm brown next to olive plaster and darker furniture. Matched top/est_nook shade medians move from #67545D/#66535B (HSV hue 331.6°/334.7°) to #975D32/#935B32 (25.5°/25.4°). The warm hue is close to the #8E5F38 target (27.2°), with a little more saturation."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 7.1,
+      "note": "The grayscale sheet keeps the sideboard and bookcases below the soft proxy face and retains the bright sun strike on the desk-wall skirting. In warudo_wide, the broad central ceiling sample averages 0.843, above the sky through the casement at 0.783 and the parquet stripe p99 at 0.640. The same broad band pulls the eye upward in est_nook and est_desk."
+    },
+    {
+      "name": "material_quality",
+      "score": 8,
+      "note": "Wood grain remains legible on the shaded sideboard in warudo_right and the herringbone stays visible through the window-2 stripe in top. The rug, furniture feet and radiators read grounded with no evident z-fighting. The lighting audit has zero errors, one directional lightmap set, and scene counts of 273,181 triangles, 70 materials, 377.1 MB textures and one realtime light, within the recorded 900,000/120/700 MB/3 limits. The EnvironmentSettings warning belongs to export."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.9,
+      "note": "The warm raking stripe and restrained lamp shades in est_nook carry the late-afternoon study mood. Warudo_right and exterior_overview separate dark near linden leaves, paler townhouse plaster and a softer pale-blue sky. The exterior mean is 0.489 against room means of 0.315–0.410. Room and exterior maxima for black/clipped/magenta fractions are 0.008/0.003/0, and the exterior overview has no hard-clipped white patch."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 8,
+      "note": "The bookcases, warm oak and olive walls in warudo_wide carry the reference board's study palette into the cream and ochre Altbau seen in est_nook. Facade planes stay soft and recesses dark, with warm late sun on exposed dormer and trim faces. Repeated bright pilaster feet in exterior_overview slightly weaken the directional impression. The audit records the baked sun at Euler (18, 96, 0), a mod-local procedural sky dome, no photo panoramas and all 64 exterior meshes baked with zero exterior realtime lights."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Avatar head backdrop (L013)",
+      "view": "warudo_front / warudo_wide",
+      "evidence": "The enlarged Painting_High fills the area directly behind the front proxy head. In the grayscale sheet the painted gable nearly touches the crown, the bright sky flanks the silhouette, and the lower frame meets the head outline below. The oblique views move the painting clear of the head.",
+      "root_cause": "Geometry/placement. The intentional lower, larger frame occupies the head backdrop at the matched front camera pose, including in grayscale.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "If the user wants clear front headroom, raise the frame just enough to clear the top of the proxy head zone in the locked front shot."
+    },
+    {
+      "severity": "major",
+      "area": "Ceiling bounce and window-to-room value hierarchy (L005)",
+      "view": "warudo_wide / est_nook / est_desk / sheet_gray",
+      "evidence": "The rebake introduces a broad bright ceiling band in three views. The central warudo_wide crop at x470–775, y0–42 rises from mean display luma 0.720 to 0.843, above its sky strip at 0.783 and the floor stripe p99 of 0.640. Bright ceiling-band crops average 0.805 in est_nook and 0.756 in est_desk, versus floor stripe p99 values of 0.598 and 0.589. The small sunlit skirting remains a brighter local peak, but the ceiling occupies a large competing area and loses its shaded-ivory role.",
+      "root_cause": "Light/sky/GI. The value band changes on the same ceiling at matched exposure and camera poses. It persists in grayscale, and the audit records a dedicated baked Ceiling Diffuse Sky Bounce rectangle, the first control to test.",
+      "owner_stage": "lighting",
+      "blocking": true,
+      "fix": "Lower Ceiling Diffuse Sky Bounce intensity and rebake. Compare the same three gray frames until the ceiling recedes below the window and direct floor accents."
+    },
+    {
+      "severity": "minor",
+      "area": "Right-view face key:fill (L002)",
+      "view": "warudo_right",
+      "evidence": "The right proxy head has a soft, readable gradient and a median display luma of 0.519. Its matched lit/fill ellipse at (640,288) with radii (36,40) gives a linear key:fill of 1.71:1 by ROI means and 1.83:1 by median pixel ratio, with front/wide/left at 2.07/2.01/1.95 by ROI means. Face medians all pass.",
+      "root_cause": "Light/sky/GI. With only Avatar Warm Window Bounce disabled, the matched right crop shows a smaller key contribution relative to fill than the other views. The visible head shape and pose match.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "If tuning further, nudge the existing avatar bounce toward the right-view face and verify all four face medians and contrasts in matched pairs."
+    },
+    {
+      "severity": "minor",
+      "area": "Repeated warm pilaster-foot accents",
+      "view": "exterior_overview / est_nook",
+      "evidence": "The ochre and cream facades show repeated warm vertical tails rising from the pilaster feet, visible in the gray overview and through the nearer casement. These accents read more like local uplight than the surrounding soft facade fill.",
+      "root_cause": "Light/sky/GI. The brightness gradient starts at the ledge contacts across several modules and survives grayscale. Local baked bounce or chart bleed is likely given the baked exterior and zero exterior realtime lights.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Check the pilaster and ledge bake charts on one affected bay. If the bright tails follow chart borders, increase separation there before rebaking the repeated modules."
+    },
+    {
+      "severity": "minor",
+      "area": "Curtain hem continuity",
+      "view": "est_nook / warudo_right / top",
+      "evidence": "The curtain tails by both radiators break into thin vertical strips near the wall, with the skirting visible between folds. In the matched baseline these same hems read as more continuous fabric.",
+      "root_cause": "Geometry/placement. The breaks are localized to the lower folds nearest the wall and radiator after the curtain move. The upper fabric remains continuous in color and grayscale.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Give the lower folds a small clearance from the adjacent wall and radiator while preserving the curtain heading and layout."
+    }
+  ],
+  "deferred_summary": {
+    "assembly": [
+      "L013 Painting_High crowds the front head backdrop. The intentional layout stays a user decision.",
+      "Curtain tails show local hem breakup near the wall and radiators after the placement adjustment."
+    ]
+  }
+}

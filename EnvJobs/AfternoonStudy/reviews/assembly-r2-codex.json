@@ -1,0 +1,114 @@
+{
+  "pass": true,
+  "score": 8.0,
+  "verdict": "PASS",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.5,
+      "note": "warudo_front shows the proxy from crown to base with about 12% headroom and plain sage plaster behind the head. In top the rug is the only dressing in the 1 m avatar zone. warudo_wide places the desk and nook on opposite sides of the centre aisle, with a sliver of nook-window glass. The floor books still clip the right edge in warudo_front."
+    },
+    {
+      "name": "lighting",
+      "score": 7.6,
+      "note": "sheet_gray shows clear value separation between the parquet, dark furniture and back wall. The casement and pleated shade stay to the side in warudo_right. The proxy face plane in warudo_front is dim and its shadow crosses the rug medallion in warudo_wide. The neutral assembly preview makes the layout legible. The audit records zero scene lights and lightmaps."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8,
+      "note": "compare and warudo_wide show the sage walls, honey-oak floor, walnut furniture and faded madder and indigo rug in the roles assigned by reference tile 10. The rust throw reads as a small accent next to the sage cushion in warudo_right. In est_nook the ceiling field still reads tan-brown against the warm-ivory cornice."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.3,
+      "note": "In all four Warudo views, the head silhouette clears shelf edges, frames, foliage, lamps and window mullions. The banker lamp and globe mark the writing desk at left in warudo_wide. The restored chair profile and tea table define the nook at right. The candlesticks and clock sit clear of the head in the obliques."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.6,
+      "note": "The parquet grain in top, faded rug in warudo_front and cognac seat in warudo_right are legible at assembly quality. No obvious UV stretch, missing textures or rug overlap bands are visible. The pale chest lid in warudo_left and fine rail speckle in est_desk warrant a later materials check. The stills cannot confirm temporal z-fighting. The seven manifest views peak at blackFrac 0.001, clippedFrac 0 and magentaFrac 0, below the review red flags. The audit has zero errors, 202,674/900,000 triangles, 59/120 materials, 414.3/500 MB textures and 0/3 realtime or mixed lights. The audit lists a 2,048 px texture cap without individual texture sizes."
+    },
+    {
+      "name": "atmosphere",
+      "score": 8.1,
+      "note": "The face-down open book, tea service, floor stack and one-arm throw in warudo_right and the close-up establish a reading break. The open notebook under the banker lamp in top and the shelf gaps in warudo_left suggest regular use. Neutral lighting suits assembly. The horizon through the est_nook casements looks flat compared with the leafy exterior in reference tile 02."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 8.1,
+      "note": "The chair throw issue from r01 is resolved. warudo_right, top and r02_throw_closeup show the rust cloth on the table-side arm, clear of the sage cushion, with the leather seat, curved back and carved frame exposed as in reference tile 11. The hierarchy bounds show about 4 cm of separation along the chair's side axis. The chair and ottoman feet, tea service and books appear seated on their supports, with no visible unintended intersections or floating. est_nook shows Altbau casements, radiators and tied drapes as in tiles 02 and 06. The hierarchy accounts for the hero and secondary assets and five loose book groupings. The remaining filler gaps and repeated shelf rows are local. No visual regression was observed across the seven matched r01 and r02 views. Overall score is the equally weighted mean of the seven criteria, rounded to one decimal."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_front / warudo_right",
+      "evidence": "Unresolved from r01. The floor book stack still clips the lower-right edge of warudo_front beside the ottoman. It remains legible in warudo_right.",
+      "fix": "Nudge the stack toward the nook until it clears the right edge of warudo_front, keeping it visible in warudo_right and clear of the table feet."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_wide / warudo_right / est_nook",
+      "evidence": "Unresolved from r01. Window 1 still reads as a vertical sliver behind the drape in warudo_wide. The full casement reads in warudo_right and both window assemblies are visible in est_nook.",
+      "fix": "Gather the camera-side panel of window 1 closer to its jamb until one vertical pane reads in warudo_wide."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_front / warudo_wide / sheet_gray",
+      "evidence": "Unresolved from r01 and appropriate for the assembly preview. The proxy face plane is still dim in warudo_front and its shadow crosses the rug medallion in warudo_wide.",
+      "fix": "At lighting, bake the planned 18-degree window key and lift the proxy face plane with soft bounce."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_right / est_nook",
+      "evidence": "Unresolved from r01. The blue-to-gray horizon remains visible through the casements, where reference tile 02 shows leafy exterior detail. The audit lists Default-Skybox, which Warudo ignores.",
+      "fix": "At lighting, add the planned sky dome mesh with a late-afternoon HDRI that shows trees or townhouse facades through the glass."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_wide / est_nook",
+      "evidence": "Unresolved from r01. The ceiling field still reads brown alongside the warm-ivory cornice. Both have the ivory role in the art bible.",
+      "fix": "At materials, tint the ceiling plaster toward #E4D9C3 and compare it with the cornice under the bake."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_left / est_desk",
+      "evidence": "Unresolved from r01. The sideboard lid still catches a broad pale band in warudo_left, and the picture rail in est_desk still shows fine bright edge breaks. The stills show no conclusive overlap pattern.",
+      "fix": "At materials, tune the lid to satin walnut and check the rail from a nearby angle before changing any geometry."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "r02_throw_closeup",
+      "evidence": "The folded rust throw sits on the arm and has a broad smooth outer face. Knitted wool texture is still indistinct at this distance.",
+      "fix": "At materials, add a subtle knitted wool weave to the throw."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_front / warudo_left / warudo_right",
+      "evidence": "Unresolved from r01. The same gold-banded dark spines and leaning tan book are visible on several shelf levels. The repetition is confined to the bookcases at the sides of the avatar framing.",
+      "fix": "Swap one prominent repeated row on each bookcase for the second planned book-row asset."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_left / warudo_wide / est_desk / est_nook",
+      "evidence": "Unresolved from r01. The desk, sill and shelf pots, candlestick pair and pendant are present. The planned brass vase and reading glasses still cannot be identified in the captures or hierarchy, and the shelf plant still reads as upright.",
+      "fix": "Place a small brass vase and folded reading glasses in existing shelf gaps and replace the upright shelf pot with the planned trailing plant."
+    },
+    {
+      "severity": "minor",
+      "area": "warudo",
+      "view": "audit",
+      "evidence": "Unresolved from r01. The audit confirms the missing EnvironmentSettings component as its sole warning. It reports zero cameras and only Standard and EnvHarness/FoliageTwoSided shaders. The baked environment and Warudo runtime match are later-stage checks.",
+      "fix": "Before export, add EnvironmentSettings and copy the finalized environment settings into it."
+    }
+  ]
+}

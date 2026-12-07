@@ -1,0 +1,575 @@
+{
+  "stage": "asset_research/curation-r1",
+  "budget": {
+    "heroMaxTris": 72000,
+    "propMaxTris": 18000
+  },
+  "sourceTrisSum": 421438,
+  "plannedMaxTrisSum": 148000,
+  "assets": [
+    {
+      "key": "reading_armchair",
+      "sourceId": "ArmChair_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "sourceTris": 5626,
+      "dimensions_mm": [
+        848.4309017658234,
+        765.7602727413177,
+        1065.087635157397
+      ],
+      "maxTris": 8000,
+      "texRes": 2048,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/ArmChair_01"
+    },
+    {
+      "key": "reading_armchair",
+      "sourceId": "fabric_leather_02",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": null,
+      "sourceTris": null,
+      "dimensions_mm": null,
+      "maxTris": 8000,
+      "texRes": 2048,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "diff",
+          "nor_gl",
+          "rough"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/fabric_leather_02"
+    },
+    {
+      "key": "desk_chair",
+      "sourceId": "GreenChair_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "sourceTris": 4213,
+      "dimensions_mm": [
+        673.0944514274597,
+        664.3875539302826,
+        1058.5118799936026
+      ],
+      "maxTris": 6000,
+      "texRes": 1024,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/GreenChair_01"
+    },
+    {
+      "key": "footstool",
+      "sourceId": "Ottoman_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Caspian Fortune"
+      ],
+      "sourceTris": 4240,
+      "dimensions_mm": [
+        884.5577836036682,
+        621.1484670639038,
+        624.3239195573551
+      ],
+      "maxTris": 6000,
+      "texRes": 1024,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "key": "sideboard_low",
+      "sourceId": "GothicCommode_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "sourceTris": 3897,
+      "dimensions_mm": [
+        1201.4026641845703,
+        580.6596577167511,
+        1212.042630148815
+      ],
+      "maxTris": 6000,
+      "texRes": 1024,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/GothicCommode_01"
+    },
+    {
+      "key": "ceiling_pendant",
+      "sourceId": "Chandelier_02",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "sourceTris": 21514,
+      "dimensions_mm": [
+        678.9563298225403,
+        619.0831661224365,
+        848.0727672576904
+      ],
+      "maxTris": 14000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/Chandelier_02"
+    },
+    {
+      "key": "floor_plant_large",
+      "sourceId": "potted_plant_02",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "sourceTris": 69806,
+      "dimensions_mm": [
+        701.1570334434509,
+        657.3865860700607,
+        841.1787391305552
+      ],
+      "maxTris": 18000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "diff",
+          "nor_gl",
+          "rough"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/potted_plant_02"
+    },
+    {
+      "key": "floor_plant_tall",
+      "sourceId": "potted_plant_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "sourceTris": 96030,
+      "dimensions_mm": [
+        588.9185070991516,
+        636.6117596626282,
+        1350.7787585258484
+      ],
+      "maxTris": 18000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "diff",
+          "nor_gl",
+          "rough"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/potted_plant_01"
+    },
+    {
+      "key": "small_plants",
+      "sourceId": "potted_plant_04",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "sourceTris": 6097,
+      "dimensions_mm": [
+        170.27407884597778,
+        185.9453096985817,
+        267.5964875961654
+      ],
+      "maxTris": 6000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/potted_plant_04"
+    },
+    {
+      "key": "small_plants",
+      "sourceId": "planter_pot_clay",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "sourceTris": 3080,
+      "dimensions_mm": [
+        265.9967243671417,
+        263.4630501270294,
+        221.87034250237048
+      ],
+      "maxTris": 6000,
+      "texRes": 1024,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/planter_pot_clay"
+    },
+    {
+      "key": "side_table",
+      "sourceId": "round_wooden_table_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Ulan Cabanilla"
+      ],
+      "sourceTris": 8640,
+      "dimensions_mm": [
+        1399.3489742279053,
+        1399.3489146232605,
+        1005.0213932991028
+      ],
+      "maxTris": 9000,
+      "texRes": 1024,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/round_wooden_table_01"
+    },
+    {
+      "key": "tea_set",
+      "sourceId": "tea_set_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "James Ray Cock",
+        "Rico Cilliers",
+        "Jurita Burger"
+      ],
+      "sourceTris": 40296,
+      "dimensions_mm": [
+        918.4822738170624,
+        483.876571059227,
+        164.99304870376363
+      ],
+      "maxTris": 12000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/tea_set_01"
+    },
+    {
+      "key": "picture_frames",
+      "sourceId": "fancy_picture_frame_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "sourceTris": 938,
+      "dimensions_mm": [
+        603.030264377594,
+        19.993074471130967,
+        464.12645280361176
+      ],
+      "maxTris": 2000,
+      "texRes": 1024,
+      "needsDecimation": false,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "diff",
+          "nor_gl",
+          "rough"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/fancy_picture_frame_01"
+    },
+    {
+      "key": "candle_holders",
+      "sourceId": "brass_candleholders",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Tina"
+      ],
+      "sourceTris": 41936,
+      "dimensions_mm": [
+        1052.9398620128632,
+        364.6823465824127,
+        835.2597653865814
+      ],
+      "maxTris": 9000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/brass_candleholders"
+    },
+    {
+      "key": "small_objects",
+      "sourceId": "mantel_clock_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "Yann Kervran",
+        "Rico Cilliers"
+      ],
+      "sourceTris": 29742,
+      "dimensions_mm": [
+        483.6633503437042,
+        250.80496072769165,
+        160.9499454498291
+      ],
+      "maxTris": 10000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/mantel_clock_01"
+    },
+    {
+      "key": "book_stacks",
+      "sourceId": "book_encyclopedia_set_01",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "John Malcolm"
+      ],
+      "sourceTris": 67306,
+      "dimensions_mm": [
+        551.2974057346582,
+        163.06233406066895,
+        237.41818653931634
+      ],
+      "maxTris": 18000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl",
+          "roughness"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/book_encyclopedia_set_01"
+    },
+    {
+      "key": "desk_items",
+      "sourceId": "binder_notebook",
+      "source": "polyhaven",
+      "license": "CC0",
+      "authors": [
+        "DaDrood"
+      ],
+      "sourceTris": 18077,
+      "dimensions_mm": [
+        584.0288400650024,
+        199.95832443237305,
+        25.289426557719707
+      ],
+      "maxTris": 6000,
+      "texRes": 1024,
+      "needsDecimation": true,
+      "mapSet": {
+        "format": "gltf 1k/2k",
+        "maps": [
+          "arm",
+          "diff",
+          "nor_gl"
+        ],
+        "resolutions": [
+          "1k",
+          "2k",
+          "4k",
+          "8k"
+        ]
+      },
+      "url": "https://polyhaven.com/a/binder_notebook"
+    }
+  ],
+  "previewReport": [
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_book_stacks.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_candle_holders_ceiling_pendant.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_ceiling_pendant.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_footstool_small_plants.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_reading_armchair.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_sideboard_alt.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_sideboard_low_sideboard_alt.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_small_plants.json",
+    "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/research/curation/preview/renders\\report_tea_set_book_stacks.json"
+  ]
+}

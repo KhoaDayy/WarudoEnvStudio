@@ -1,0 +1,44 @@
+{
+  "stage": "assembly_exterior",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 133,
+    "staticRenderers": 130,
+    "triangles": 273181,
+    "vertices": 358948,
+    "materials": 70,
+    "textures": 172,
+    "textureMB": 370.5,
+    "shaders": {
+      "Standard": 61,
+      "AfternoonStudy/OldGlass": 2,
+      "AfternoonStudy/FoliageTwoSided": 4,
+      "AfternoonStudy/Exterior/ProceduralSky": 1,
+      "AfternoonStudy/AtmosphereParticles": 2
+    },
+    "lights": 7,
+    "realtimeOrMixedLights": 1,
+    "lightmaps": 1,
+    "directionalMode": "Single, Dual",
+    "lightmapper": "ProgressiveGPU",
+    "reflectionProbes": 1,
+    "lightProbeGroups": 1,
+    "prefabInstancesWithOverrides": 109,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "AfternoonSkyGI",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxRealtimeLights": 3,
+    "maxTexMB": 700,
+    "maxTexSize": 4096
+  }
+}

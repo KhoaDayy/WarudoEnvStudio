@@ -1,0 +1,60 @@
+{
+ "envName": "AfternoonStudy",
+ "stage": "assembly",
+ "round": 2,
+ "profile": "standard",
+ "passScore": 7.5,
+ "snapshot": "assembly-r02",
+ "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly-r02.unity",
+ "captures": {
+  "views": [
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/warudo_front.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/warudo_wide.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/warudo_left.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/warudo_right.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/est_nook.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/est_desk.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/top.png"
+  ],
+  "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/sheet.png",
+  "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/sheet_gray.png",
+  "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/compare.png",
+  "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02/manifest.json"
+ },
+ "previousRound": {
+  "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r01",
+  "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly-r1-codex.json"
+ },
+ "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/assembly-r02.json",
+ "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+ "referenceBoardGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board_gray.png",
+ "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+ "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+ "assetPlan": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/asset_plan.json",
+ "hierarchy": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/assembly/hierarchy-r02.txt",
+ "viewsJson": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+ "rigChange": "none this round (warudo_front override from r01 kept: pos [0,1.35,2.6] lookAt [0,0.85,0] fov 42)",
+ "changes": [
+  "MAJOR throw: full-chair drape (ThrowBlanket, throw_blanket prefab) removed; replaced by ThrowFolded, a folded strip of the same rust wool material fitted over the near (room-facing, world +Z) arm only: outer flap hangs outside the arm to ~0.36 m, inner flap stops ~4 cm above the seat; top follows the measured arm height. Sage cushion sits clear (>=3.5 cm gap to inner flap). No other scene changes."
+ ],
+ "newAssets": [
+  "Assets/AfternoonStudy/Models/split/throw_folded.asset",
+  "Assets/AfternoonStudy/Prefabs/throw_folded.prefab"
+ ],
+ "notAddressed_assetLimits": [
+  "Only one personal-object asset exists (mantel clock); plan's brass vase/reading glasses have no sourced asset, so 2 of 4 small_objects remain unfilled (sugar bowl used as one ceramic)."
+ ],
+ "carriedToLaterStages": [
+  "lighting: dim capsule face plane + hard proxy shadow across rug (bake window key + bounce)",
+  "lighting: sky dome / exterior through casements",
+  "export: EnvironmentSettings component",
+  "materials: ceiling tan-brown vs ivory #E4D9C3 cornice",
+  "materials: sideboard top broad highlights, trim edge speckling",
+  "warudo_wide: window 1 slit (drape) not changed this round"
+ ],
+ "stageSpec": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/stages.md#5-assembly",
+ "rubric": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/review-rubric.md",
+ "extraEvidence": [
+  "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly_adhoc/r02_throw_closeup.png"
+ ]
+}

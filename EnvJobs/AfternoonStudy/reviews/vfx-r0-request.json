@@ -1,0 +1,280 @@
+{
+  "envName": "AfternoonStudy",
+  "stage": "vfx",
+  "round": 0,
+  "profile": "standard",
+  "passScore": 7.5,
+  "producer": {
+    "projectId": "warudoenvstudio",
+    "sessionId": "warudoenvstudio-13",
+    "agent": "codex",
+    "accountIdentity": "Resolve assigned account from the producer session at review dispatch"
+  },
+  "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": false,
+    "neutralFill": false,
+    "avatarProxy": true,
+    "exposureEV": 0,
+    "toneMapping": "none",
+    "renderMode": "Built-in RP linear color space, fixed sRGB ARGB32 capture, 4x MSAA",
+    "lightingMode": "live scene lighting and baked data",
+    "avatar": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "headingY": 0,
+      "proxy": "1.60 m neutral Standard-material capsule"
+    },
+    "viewRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+    "viewOrder": [
+      "warudo_front",
+      "warudo_wide",
+      "warudo_left",
+      "warudo_right",
+      "est_nook",
+      "est_desk",
+      "top"
+    ],
+    "poses": {
+      "warudo_front": {
+        "position": [
+          0,
+          1.35,
+          2.6
+        ],
+        "lookAt": [
+          0,
+          0.85,
+          0
+        ],
+        "fov": 42
+      },
+      "warudo_wide": {
+        "position": [
+          0,
+          1.7,
+          5.5
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 50
+      },
+      "warudo_left": {
+        "position": [
+          -1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "warudo_right": {
+        "position": [
+          1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "est_nook": {
+        "position": [
+          2.45,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          -1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "est_desk": {
+        "position": [
+          -2.55,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "top": {
+        "position": [
+          0,
+          3.32,
+          2
+        ],
+        "lookAt": [
+          0,
+          0,
+          2
+        ],
+        "fov": 102,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "vfxTimeSeconds": 0
+  },
+  "captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/top.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00/manifest.json"
+  },
+  "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/vfx-r00.json",
+  "snapshot": "vfx-r00",
+  "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-r00.unity",
+  "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-r00_assets/manifest.json",
+  "beforeStageSnapshot": "vfx-pre",
+  "beforeStageSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-pre.unity",
+  "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-pre_assets/manifest.json",
+  "reviewOutput": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/vfx-r0-codex.json",
+  "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+  "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+  "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+  "issueLedger": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/issue_ledger.json",
+  "previousStageFinal": {
+    "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r2-request.json",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r2-codex.json",
+    "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r02",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r02/manifest.json"
+  },
+  "vfxSampling": {
+    "frameZero": "Seeded systems sampled after a 7.0 second fixed-step preroll. All capture settings remain as defined in Lighting. This frame-zero state is also used in later Unity-stage captures.",
+    "seeds": [
+      {
+        "name": "Window 2 • Floating Dust",
+        "live": 16,
+        "max": 30,
+        "centre": "(-1.598, 1.360, 2.136)",
+        "size": "(2.198, 0.942, 0.992)",
+        "min": "(-2.697, 0.889, 1.640)",
+        "maxPosition": "(-0.498, 1.831, 2.632)",
+        "randomSeed": 12841
+      },
+      {
+        "name": "Teacup • Steam",
+        "live": 8,
+        "max": 14,
+        "centre": "(-2.332, 1.068, -0.094)",
+        "size": "(0.315, 0.701, 0.249)",
+        "min": "(-2.490, 0.717, -0.218)",
+        "maxPosition": "(-2.174, 1.418, 0.031)",
+        "randomSeed": 54197
+      }
+    ],
+    "motionEvidence": [
+      {
+        "simSeconds": 6,
+        "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r00/manifest.json",
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r00/sheet.png",
+        "views": [
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r00/warudo_right.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r00/est_nook.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r00/warudo_front.png"
+        ]
+      },
+      {
+        "simSeconds": 7,
+        "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r01/manifest.json",
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r01/sheet.png",
+        "views": [
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r01/warudo_right.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r01/est_nook.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r01/warudo_front.png"
+        ]
+      },
+      {
+        "simSeconds": 8.25,
+        "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r02/manifest.json",
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r02/sheet.png",
+        "views": [
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r02/warudo_right.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r02/est_nook.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r02/warudo_front.png"
+        ]
+      }
+    ],
+    "counts": [
+      {
+        "time": 6,
+        "file": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r00/sheet.png",
+        "counts": [
+          {
+            "name": "Window 2 • Floating Dust",
+            "particleCount": 16
+          },
+          {
+            "name": "Teacup • Steam",
+            "particleCount": 8
+          }
+        ]
+      },
+      {
+        "time": 7,
+        "file": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r01/sheet.png",
+        "counts": [
+          {
+            "name": "Window 2 • Floating Dust",
+            "particleCount": 16
+          },
+          {
+            "name": "Teacup • Steam",
+            "particleCount": 8
+          }
+        ]
+      },
+      {
+        "time": 8.25,
+        "file": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion/r02/sheet.png",
+        "counts": [
+          {
+            "name": "Window 2 • Floating Dust",
+            "particleCount": 17
+          },
+          {
+            "name": "Teacup • Steam",
+            "particleCount": 9
+          }
+        ]
+      }
+    ]
+  },
+  "changes": [
+    "Sparse warm dust is confined to the window-2 shaft. A rising, fading steam plume starts at the teacup rim. Both use Built-in RP particle billboards, seeded loops, one texture per system, and no scripts or new lights."
+  ],
+  "globalSettingsTouched": []
+}

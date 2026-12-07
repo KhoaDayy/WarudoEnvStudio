@@ -1,0 +1,167 @@
+{
+  "pass": false,
+  "score": 7.54,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.5,
+      "note": "8.5 retained. The sage panel behind the proxy head remains clear in all four Warudo views. Shelves frame the edges in warudo_front and the sideboard props are below the head. The desk, rug and reading chair still separate into depth layers in warudo_wide. No hard capsule shadow crosses the rug medallion in front, wide or top."
+    },
+    {
+      "name": "lighting",
+      "score": 7.4,
+      "note": "Up from 4.5 after L002-L004. All seven means are within 0.30-0.50 and all face medians within 0.40-0.60. The face stays soft and clear of direct sun in front and both angles, with the right ratio still at 1.520:1. The low window-2 stripe still crosses the parquet in top and est_desk without reaching the sideboard lid in warudo_left. The ceiling in est_nook and est_desk is a much stronger competing highlight after the rebake. The audit verifies a 3800 K baked sun at Euler(18, 96, 0), intensity 1.6, one mod-local directional lightmap set and LightingSettings, 180 probes and zero post volumes."
+    },
+    {
+      "name": "color_harmony",
+      "score": 7.3,
+      "note": "Up from 6.8 with the L003 lift. The sage wall and walnut drawers separate clearly in warudo_left and the parquet in top reads warmer in shade than in r00. The still-visible rose-violet shade in the parquet and stronger golden bounce on the ivory ceiling in est_nook temper the match to the board's honey oak and shaded ivory."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 6.5,
+      "note": "Up from 5.7. L002 lifts the proxy face and L004 removes the localized lower-bookcase, pot and skirting accents in warudo_front and warudo_left. In the gray sheet, casements and window-2 stripe remain visible, but the broad bright ceiling in warudo_wide and both establishing views competes with the key accents. This is the remaining lighting blocker."
+    },
+    {
+      "name": "material_quality",
+      "score": 8,
+      "note": "8.0 retained. The sideboard grain in warudo_left, rug weave in warudo_front and parquet joints in est_desk remain readable. Broad wall and ceiling shading varies more visibly after the lift, with the same broad patterns as r00. No clear new lightmap seam, leak, discrete blotch, z-fighting, floating prop or interpenetration is visible at the room junctions or around the furniture."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.4,
+      "note": "Up from 6.0 with L003. The chair, tea setting and warm floor-lamp shade in warudo_right read as a late-afternoon nook now that their shadow detail is visible. The parquet streak carries warmth through est_nook and retains darker adjacent planks. The ceiling glow in that view and the whitened parts of the right-view casement soften the quiet contrast of the board. The shade is brighter but has little distinct local pool."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 7.7,
+      "note": "Up from 7.2 with L002-L004. The desk, sage backdrop and tea nook read together in warudo_wide and the relit walnut furniture supports the board's townhouse references. The broad luminous ceiling and reduced window detail are the visible trade-offs. The audit has zero errors and zero outside-mod dependencies. Budgets pass at 203,469/900,000 tris, 62/120 materials, 456.9/500 MB textures and 1/3 realtime-or-mixed lights. The audit lists a 2048 texture-size cap without reporting the observed maximum. Frame maxima for blackFrac, clippedFrac and magentaFrac are 0.012, 0.011 and 0.000, below the red-flag thresholds and the lighting clipping cap. The manifests match in rig, front override, proxy, 1280x720, EV 0, neutral aids off and no tonemapping. The seven criteria use equal weights."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Ceiling bounce and value hierarchy",
+      "view": "sheet_gray / warudo_wide / est_nook / est_desk",
+      "evidence": "The center of the ivory ceiling reads as a wide luminous patch over the desk and nook, competing with the bright casements and outweighing the raking parquet stripe. In the matched est_nook and est_desk ceiling patches, sampled display-luma means rise from 0.505/0.514 to 0.920/0.927. The sampled parquet bands' 99th percentiles reach 0.669/0.705 in r01. The windows and stripe remain legible, but the ceiling loses the shaded-ivory role defined in the brief and shown in the gray reference board.",
+      "reason": "At fixed exposure the r00 ceiling had the same broad shading pattern at much lower values. The ceiling-to-parquet gap in est_desk widens from 0.064 to 0.222 by these sampled measures, creating a broad competing highlight after the rebake.",
+      "root_cause": "Light/sky/GI. The broad ceiling lift follows the indirect rebake and ceiling-facing parquet bounce at fixed capture exposure. The audit records indirect scale 2.18, albedo boost 1.25 and a 3.47-intensity front parquet bounce, with the baked sun unchanged and zero post volumes.",
+      "owner_stage": "lighting",
+      "blocking": true,
+      "fix": "Trim the ceiling-facing contribution of the existing Front Sun Patch Bounce and rebake. Check that the ceiling returns to shaded ivory below the key accents, keeping all frame means within 0.30-0.50 and the window-2 stripe visible."
+    },
+    {
+      "severity": "minor",
+      "area": "Avatar face-height bounce",
+      "view": "warudo_right",
+      "evidence": "L002 remains partially resolved. The same face sample reads 0.5584 and shows a soft warm gradient, with a 1.520:1 linear key-to-fill against about 2:1. The other three views read 1.839-1.982:1.",
+      "root_cause": "Light/sky/GI. The audit identifies a single 4600 K shadowless realtime spot at intensity 1.92. Fill-only medians are nearly the same in front and right (both 0.3624), while the right view samples less of the spot's directional contribution.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Shift the existing shadowless bounce slightly toward +X and re-aim it at the face. Recheck the right ratio and keep all four face medians at or below 0.60."
+    },
+    {
+      "severity": "minor",
+      "area": "Window 1 exterior highlight detail",
+      "view": "warudo_right / est_nook",
+      "evidence": "The left panes in warudo_right lose patches of leafy and facade detail that were visible in r00. In two matched crops, the fraction of RGB pixels with every channel at least 250/255 rises from 1.9% and 0.0% to 94.1% and 51.2%. Texture remains in the transom and lower panes. Whole-frame clippedFrac is 0.011, below the lighting cap of 0.02.",
+      "reason": "The same panes show more tonal detail in r00 at unchanged framing, EV and tonemapping. The large near-white regions are a round-one change.",
+      "root_cause": "Light/sky/GI. The change is localized to the view through the sash with fixed capture EV and no post volumes, consistent with an increase in effective dome brightness through the glass. The audit does not isolate the dome gain from transmission.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Trim the visible sky dome exposure just enough to restore detail in the affected panes while keeping the windows the brightest exterior shapes."
+    },
+    {
+      "severity": "minor",
+      "area": "Reading-nook practical",
+      "view": "warudo_right / warudo_wide / est_nook",
+      "evidence": "The linen shade beside the armchair reads warmer and brighter in warudo_right and warudo_wide than in r00. A distinct warm falloff on the nearby sage wall or floor still reads weakly compared with the desk lamp and the practical reference tile.",
+      "root_cause": "Light/sky/GI. The unchanged 2700 K, 0.46-intensity baked point and brighter overall fill account for a readable shade with little distinct local practical contribution.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Rebalance the existing floor-lamp point locally until a small warm pool is visible beside the chair."
+    },
+    {
+      "severity": "minor",
+      "area": "Window reveal pinholes",
+      "view": "warudo_wide",
+      "evidence": "The dotted sash-side line in warudo_wide remains at the same jamb positions in both rounds.",
+      "root_cause": "Geometry/placement. Persistence along the same reveal seam across the two lighting conditions points to a gap at the jamb or curtain coverage.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Close the narrow reveal gap if jamb or curtain coverage inspection confirms it."
+    },
+    {
+      "severity": "minor",
+      "area": "Warudo EnvironmentSettings",
+      "view": "audit",
+      "evidence": "The lighting-r01 audit still reports the missing EnvironmentSettings component as its only warning.",
+      "root_cause": "Export/Warudo. The export component and its copied environment settings are pending.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "Add EnvironmentSettings and copy the current environment settings before building the .warudo."
+    }
+  ],
+  "issue_checks": [
+    {
+      "id": "L002",
+      "area": "Avatar face-height bounce",
+      "status": "partially_resolved",
+      "evidence": "The same ellipse coordinates and sample counts measure face medians of 0.5898, 0.5934, 0.5906 and 0.5584 in front, wide, left and right, up from 0.3204, 0.3204, 0.3321 and 0.3008. Linear key-to-fill moves from 0.524, 0.556, 0.676 and 0.371:1 to 1.839, 1.878, 1.982 and 1.520:1. All medians meet 0.40-0.60. The right ratio is still about 24% below 2:1, but its cap reads as a soft gradient without direct sun. The remaining ratio imbalance does not materially impair face readability.",
+      "root_cause": "Light/sky/GI. The audit identifies a single 4600 K shadowless realtime spot at intensity 1.92. Fill-only medians are nearly the same in front and right (both 0.3624), while the right view samples less of the spot's directional contribution.",
+      "owner_stage": "lighting",
+      "blocking": false
+    },
+    {
+      "id": "L003",
+      "area": "Interior exposure and indirect value structure",
+      "status": "resolved",
+      "evidence": "All seven frame means are 0.334-0.472, up from 0.164-0.283 under matched capture settings. Front, left, right and wide rise from 0.164, 0.166, 0.181 and 0.237 to 0.334, 0.339, 0.353 and 0.425. The armchair upholstery and tea-table silhouette separate in warudo_right, and the sideboard drawers and desk chair read in warudo_left and the gray sheet. The ottoman retains dark leather with visible contours.",
+      "root_cause": "Light/sky/GI. The r00 room received too little indirect light. The audited r01 bake uses indirect scale 2.18, albedo boost 1.25 and 180 baked probes. The brighter furniture and higher frame p05 values at fixed EV support restored shadow fill.",
+      "owner_stage": "lighting",
+      "blocking": false
+    },
+    {
+      "id": "L004",
+      "area": "Window 1 spill at frame edge",
+      "status": "resolved",
+      "evidence": "The orange block on the lower +X bookcase rows in warudo_front and the light wedge by the planter in warudo_left disappear in color and gray. Matched display-luma samples in the lower and upper front rows go from 0.283/0.125 to 0.242/0.249. In left they go from 0.281/0.130 to 0.241/0.262, and the skirting beside the pot drops from 0.800 to 0.394. The brighter room has no concentrated lower-row lift. The window-2 parquet stripe remains visible in top and est_desk and clears the sideboard lid in warudo_left.",
+      "root_cause": "Light/sky/GI. The concentrated low shelf and skirting footprint has been suppressed while the audit retains the baked sun at Euler(18, 96, 0), 3800 K and intensity 1.6. This is consistent with local control of the window-1 reach rather than a global sun reduction.",
+      "owner_stage": "lighting",
+      "blocking": false
+    },
+    {
+      "area": "Reading-nook practical",
+      "status": "partially_resolved",
+      "evidence": "The linen shade beside the armchair reads warmer and brighter in warudo_right and warudo_wide than in r00. A distinct warm falloff on the nearby sage wall or floor still reads weakly compared with the desk lamp and the practical reference tile.",
+      "root_cause": "Light/sky/GI. The unchanged 2700 K, 0.46-intensity baked point and brighter overall fill account for a readable shade with little distinct local practical contribution.",
+      "owner_stage": "lighting",
+      "blocking": false
+    },
+    {
+      "area": "Window reveal pinholes",
+      "status": "unresolved",
+      "evidence": "The dotted sash-side line in warudo_wide remains at the same jamb positions in both rounds.",
+      "root_cause": "Geometry/placement. Persistence along the same reveal seam across the two lighting conditions points to a gap at the jamb or curtain coverage.",
+      "owner_stage": "assembly",
+      "blocking": false
+    },
+    {
+      "area": "Warudo EnvironmentSettings",
+      "status": "unresolved",
+      "evidence": "The lighting-r01 audit still reports the missing EnvironmentSettings component as its only warning.",
+      "root_cause": "Export/Warudo. The export component and its copied environment settings are pending.",
+      "owner_stage": "export",
+      "blocking": false
+    }
+  ],
+  "deferred_summary": {
+    "assembly": [
+      "Minor pre-existing pinholes along the interior window reveal in warudo_wide."
+    ],
+    "export": [
+      "Add and populate Warudo EnvironmentSettings before packaging."
+    ]
+  }
+}

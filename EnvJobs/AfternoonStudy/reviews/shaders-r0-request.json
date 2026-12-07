@@ -1,0 +1,60 @@
+{
+ "envName": "AfternoonStudy",
+ "stage": "shaders",
+ "round": 0,
+ "profile": "standard",
+ "passScore": 7.5,
+ "snapshot": "shaders-r00",
+ "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/shaders-r00.unity",
+ "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/shaders-pre_assets/manifest.json",
+ "captureConditions": {
+  "width": 1280,
+  "height": 720,
+  "neutralLight": true,
+  "neutralFill": true,
+  "lighting": "no scene lights; neutral key 1.1 at (45,-35) + neutral fill 0.35 at (-60,145), default-skybox ambient and reflections (no reflection probe yet)",
+  "views": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json (warudo_front override pos [0,1.35,2.6] look [0,0.85,0] fov 42; others unchanged)",
+  "sameAs": "materials r00-r02"
+ },
+ "captures": {
+  "views": [
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/warudo_front.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/warudo_wide.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/warudo_left.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/warudo_right.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/est_nook.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/est_desk.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/top.png"
+  ],
+  "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/sheet.png",
+  "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/sheet_gray.png",
+  "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/compare.png",
+  "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r00/manifest.json"
+ },
+ "previousStageFinal": {
+  "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r02",
+  "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/materials-r2-codex.json"
+ },
+ "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/shaders-r00.json",
+ "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+ "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+ "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+ "issueLedger": "reviews/issue_ledger.json not present at stage start (no open items)",
+ "shaderInventory": {
+  "Standard": 55,
+  "AfternoonStudy/OldGlass": 2,
+  "EnvHarness/FoliageTwoSided": 3,
+  "note": "all BiRP; custom shaders live in Assets/AfternoonStudy/Shaders (FoliageTwoSided and SkyDomeEquirect are the harness copies, identical to Assets/EnvHarness/Shaders, materials reference the mod-folder files)"
+ },
+ "changes": [
+  "New shader Assets/AfternoonStudy/Shaders/OldGlass.shader (AfternoonStudy/OldGlass): BiRP CG, premultiplied transparent, ZWrite Off, Fresnel (Schlick, F0 0.04) reflection from unity_SpecCube0, faint tint, sun specular, ShadeSH9 body. No ShadowCaster pass and Fallback Off, so glass does not block window light; RenderType Transparent with low _Color.a so the lightmapper treats it as transmissive. Compiles with no errors.",
+  "Window_Glass (both windows): Standard Transparent alpha 0.14 -> OldGlass, tint (0.90,0.95,0.90) faint green (art bible: old clear glass with a faint green tint), base opacity 0.08, grazing opacity +0.35, reflectivity 0.8, smoothness 0.92.",
+  "mantel_clock_01_glass: Standard Transparent with black albedo -> OldGlass near-clear (0.95 tint, opacity 0.05, reflectivity 0.6), so the dial reads through it.",
+  "Leaves: potted_plant_02_leaves (pier plant) and potted_plant_01_leaves (desk-corner tall plant) Standard single-sided cutout -> EnvHarness/FoliageTwoSided (Cull Off, back-face normal flip, translucency 0.35, smoothness 0.40; albedo, normal map and tint kept). Small plants (potted_plant_04, pot+plant in one material) left on Standard.",
+  "Tall plant mesh: mod-folder copy Models/split/potted_plant_01_dedup.asset with 9 exactly-duplicated leaf triangles removed (avoids z-fighting under Cull Off)."
+ ],
+ "notChanged": "emissive practicals (fl_linen, lamp_glass_opal already have _EMISSION enabled) are tuned in lighting after the bake; sky dome is a lighting-stage item.",
+ "carriedFromEarlierStages": "deferred items are filed under lighting / optimization / export / assembly in state.json",
+ "stageSpec": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/stages.md#7-shaders",
+ "rubric": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/review-rubric.md"
+}

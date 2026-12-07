@@ -1,0 +1,130 @@
+{
+  "pass": true,
+  "score": 8.45,
+  "verdict": "PASS",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.6,
+      "note": "The front view leaves a broad plaster field around the avatar head, framed by bookcases at the edges. In warudo_wide the writing desk and reading nook balance the rug and sideboard. The top view confirms clear circulation around the avatar."
+    },
+    {
+      "name": "lighting",
+      "score": 8.4,
+      "note": "The shaded ivory ceiling, warm parquet stripe and sideboard falloff retain the lighting r02 value structure in est_nook and est_desk. Previously sampled ceiling and stripe regions and internal face patches in all four Warudo views are pixel-identical to r02."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.5,
+      "note": "In warudo_wide and est_nook, muted olive-sage plaster, ivory casements, dark walnut and the faded madder rug follow the reference palette. The warmer parquet stripe remains distinct from the cooler shaded floor."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.6,
+      "note": "In warudo_front and warudo_right the lit proxy head reads against the low-detail sage panel. The tall casement and pleated floor lamp sit to the right of the head, and the bright raking floor stripe stays beneath the subject in the wide view."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.9,
+      "note": "The walnut grain and drawer bevels in warudo_left, the leather and upholstery edges in warudo_right and the parquet pattern in top remain readable. The desk AO and smoothness cap changes shift fine shading at drawer edges. The compressed HDR backdrop shifts a few pane-edge highlights. Neither shows discernible detail loss in the matched normal-size views."
+    },
+    {
+      "name": "atmosphere",
+      "score": 8.2,
+      "note": "The faint curls above the tea service in est_desk and the dust flecks beside the window and high plaster in warudo_wide and warudo_left remain under the same seeded seven-second preroll. The 4,500-pixel est_desk plume crop is pixel-identical to VFX r01."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 8.3,
+      "note": "The deep ivory casement reveals, tied-back drapes and parquet in est_nook carry the Altbau reference. The globe and notebook at the desk in est_desk and tea service beside the reading chair hold together as separate, readable activities."
+    },
+    {
+      "name": "optimization_budgets",
+      "score": 8.8,
+      "note": "The audit tied to the warudo_wide scene reports 203,469/900,000 triangles, 64/120 materials, 361.8/500 MB of textures and 1/3 realtime or mixed lights. Both 2700 K practicals are baked. The audit uses a 2048 max texture size and reports zero errors. A read-only check of all 285 mod-local texture importers found caps of 2048 or below. VFX r01 reported 457.1 MB."
+    },
+    {
+      "name": "visual_regression",
+      "score": 8.5,
+      "note": "All seven views were compared against VFX r01 at the same poses, 1280x720, EV 0 and 4x MSAA. The coving and jambs in est_nook, floor shadows in est_desk and top, and prop silhouettes and contacts in the Warudo views retain their lightmap transitions, detail and placement. There is no visible new seam, shadow displacement, softness, merged or missing prop, or batching artifact. All 2,218 pixels changing by at least eight RGB code values between lighting r02 and VFX r01 are within two code values of VFX r01 in optimization r00."
+    },
+    {
+      "name": "technical_integrity",
+      "score": 8.5,
+      "note": "Audit errors and outside-mod scene and shipped dependencies are zero. The matrix of seven views peaks at blackFrac 0.014 in est_desk, clippedFrac 0.011 in warudo_right and magentaFrac 0 throughout. Furniture feet, planter bases and rug edges in top and the wider views show no visible new floating, interpenetration or z-fighting. The audit records one directional lightmap set and zero scene cameras."
+    },
+    {
+      "name": "warudo_framing",
+      "score": 8.7,
+      "note": "The front, wide and both side views preserve clear sage plaster behind the proxy head and no sun stripe across the face. The sideboard dressings, lamps, foliage and book rows stay clear of the head silhouette. The overhead view shows an open rug zone around the proxy."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Avatar face-height key-to-fill (L002)",
+      "view": "warudo_right",
+      "evidence": "The soft face gradient stays readable. The latest independent paired measurement in lighting r02 was 1.679:1 against about 2:1; 1.520:1 was r01. The current sampled face interiors are pixel-identical to r02 in all four Warudo views, and the lighting audit is unchanged. The lightmap files predate the lighting r02 capture. No optimization rebake is evidenced.",
+      "root_cause": "Light/sky/GI. The unchanged shadowless 4600 K window-bounce spot contributes less at the right-facing sample than the intended key relative to the baked fill.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "If revisited in lighting, tune the existing bounce spot for warudo_right and confirm the same face ellipses with a matched fill-only capture."
+    },
+    {
+      "severity": "minor",
+      "area": "Window 1 exterior highlight detail",
+      "view": "warudo_right / est_nook",
+      "evidence": "Some bright exterior shapes through the left panes merge into white in both baselines and optimization r00, while the transom and lower panes retain detail. The clipped fraction in warudo_right is unchanged at 0.011.",
+      "root_cause": "Light/sky/GI. The same localized highlights are already bright in the lighting baseline at the same EV. Their appearance is consistent with effective sky-dome brightness through the glass.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "If revisited in lighting, lower visible dome exposure until the affected pane detail separates."
+    },
+    {
+      "severity": "minor",
+      "area": "Dotted inner-sash reveal",
+      "view": "warudo_wide",
+      "evidence": "A narrow line of bright pinholes at the reading-nook casement is present in lighting r02, VFX r01 and optimization r00 at the same jamb.",
+      "root_cause": "Geometry/placement. The dots follow the fixed jamb edge across all three stages, consistent with a narrow gap at the sash or adjoining reveal.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Locate and close the gap at the inner jamb."
+    },
+    {
+      "severity": "minor",
+      "area": "Rail edge aliasing",
+      "view": "est_desk / est_nook",
+      "evidence": "The diagonal ivory picture rail still steps over the sage wall in the matched baseline and optimization capture. In the AA diagnostic, the sampled rail and curtain-rod strips are pixel-identical between the labeled 4x and 8x captures. The supersampled frames visibly soften those steps with the rail line and rod contour intact.",
+      "root_cause": "Camera/capture rig. Subpixel sampling of thin, high-contrast edges produces the steps. The captures show that supersampling improves the result and that the labeled 8x setting makes no discernible change.",
+      "owner_stage": "optimization",
+      "blocking": false,
+      "fix": "Use the supersampled capture path for review images that need a smoother rail edge."
+    },
+    {
+      "severity": "minor",
+      "area": "Teacup steam curls",
+      "view": "est_desk",
+      "evidence": "The separate faded curls extend above the reading chair back at the seeded sample, matching the VFX r01 plume crop exactly. They stay to the side of the avatar framing.",
+      "root_cause": "Post/VFX. The accepted VFX review traced the separated curls to the steam emitter lifetime, and the matched crop carries the same sprite pattern.",
+      "owner_stage": "vfx",
+      "blocking": false,
+      "fix": "If revisited in VFX, shorten the steam lifetime so the wisps fade closer to the cup."
+    }
+  ],
+  "issue_checks": [],
+  "deferred_summary": {
+    "assembly": [
+      "Pre-existing bright pinholes at the inner sash reveal."
+    ],
+    "lighting": [
+      "L002 remains open and non-blocking. The latest independently measured right key-to-fill is 1.679:1.",
+      "Pre-existing exterior highlight clipping in Window 1."
+    ],
+    "vfx": [
+      "Pre-existing separated steam curls above the reading chair."
+    ],
+    "export": [
+      "L008 EnvironmentSettings remains assigned to export."
+    ]
+  }
+}

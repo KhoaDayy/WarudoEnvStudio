@@ -1,0 +1,41 @@
+{
+  "stage": "assembly",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 63,
+    "staticRenderers": 63,
+    "triangles": 202674,
+    "vertices": 227806,
+    "materials": 59,
+    "textures": 160,
+    "textureMB": 414.3,
+    "shaders": {
+      "Standard": 58,
+      "EnvHarness/FoliageTwoSided": 1
+    },
+    "lights": 0,
+    "realtimeOrMixedLights": 0,
+    "lightmaps": 0,
+    "directionalMode": "n/a",
+    "lightmapper": "n/a",
+    "reflectionProbes": 0,
+    "lightProbeGroups": 0,
+    "prefabInstancesWithOverrides": 27,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "Default-Skybox",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxRealtimeLights": 3,
+    "maxTexMB": 500,
+    "maxTexSize": 2048
+  }
+}

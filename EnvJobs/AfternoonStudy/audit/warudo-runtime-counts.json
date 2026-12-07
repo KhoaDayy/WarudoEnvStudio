@@ -1,0 +1,3057 @@
+{
+  "scene": "Assets/AfternoonStudy/Environment.unity",
+  "environmentRoot": "ENV_AfternoonStudy",
+  "objectCount": 173,
+  "rendererCount": 133,
+  "activeRendererCount": 133,
+  "uniqueMeshes": 69,
+  "uniqueMaterials": 70,
+  "lightmapCount": 1,
+  "lightmapsMode": "CombinedDirectional",
+  "lightmaps": [
+    {
+      "index": 0,
+      "color": "Lightmap-0_comp_light",
+      "directional": "Lightmap-0_comp_dir",
+      "shadowMask": null
+    }
+  ],
+  "bakedRendererCount": 85,
+  "objectNames": [
+    "Avatar • Warm Window Bounce",
+    "BackWall",
+    "Bay_Cream_Classical -23.4",
+    "Bay_Cream_Classical -27.0",
+    "Bay_Cream_Classical -30.6",
+    "Bay_Cream_Classical 1.8",
+    "Bay_Cream_Classical 5.4",
+    "Bay_Cream_Classical 9.0",
+    "Bay_Grey_Balcony -12.6",
+    "Bay_Grey_Balcony -16.2",
+    "Bay_Grey_Balcony -19.8",
+    "Bay_Grey_Balcony 12.6",
+    "Bay_Grey_Balcony 16.2",
+    "Bay_Grey_Balcony 19.8",
+    "Bay_Ochre_Arched -1.8",
+    "Bay_Ochre_Arched -34.2",
+    "Bay_Ochre_Arched -37.8",
+    "Bay_Ochre_Arched -41.4",
+    "Bay_Ochre_Arched -5.4",
+    "Bay_Ochre_Arched -9.0",
+    "Berlin Streetscape",
+    "BookStack_Desk",
+    "BookStack_Floor",
+    "BookStack_Floor_Top",
+    "BookStack_ShelfL",
+    "BookStack_ShelfL_Top",
+    "Bookcase_L",
+    "Bookcase_R",
+    "BooksRows_L",
+    "BooksRows_R",
+    "Candle_Sideboard",
+    "Candle_Sideboard_2",
+    "Ceiling • Diffuse Sky Bounce",
+    "CeilingPendant",
+    "Cobblestone Street and Sidewalks",
+    "Curtains_1",
+    "Curtains_2",
+    "Cushion_Armchair",
+    "Cushion_Footstool",
+    "Desk",
+    "Desk Lamp • 2700 K",
+    "DeskChair",
+    "DeskGlobe",
+    "DeskItems",
+    "DeskLamp",
+    "Door",
+    "Door • Interior Light Probe Anchor",
+    "ENV_AfternoonStudy",
+    "EnvironmentSettings",
+    "Exterior",
+    "Floor Lamp • 2700 K",
+    "FloorLamp",
+    "Foliage",
+    "Footstool",
+    "Frame_Desk_A",
+    "Frame_Desk_B",
+    "Ground_Entry -16.2",
+    "Ground_Entry -27.0",
+    "Ground_Entry -37.8",
+    "Ground_Entry -5.4",
+    "Ground_Entry 5.4",
+    "Ground_Window -1.8",
+    "Ground_Window -12.6",
+    "Ground_Window -19.8",
+    "Ground_Window -23.4",
+    "Ground_Window -30.6",
+    "Ground_Window -34.2",
+    "Ground_Window -41.4",
+    "Ground_Window -9.0",
+    "Ground_Window 1.8",
+    "Ground_Window 12.6",
+    "Ground_Window 16.2",
+    "Ground_Window 19.8",
+    "Ground_Window 9.0",
+    "Interior Diffuse Probes",
+    "Interior • Box Reflection",
+    "Lighting",
+    "Linden Street Trees",
+    "Linden_Spreading -23.2",
+    "Linden_Spreading -6.3",
+    "Linden_Spreading 6.8",
+    "Linden_Upright -14.4",
+    "Linden_Upright -18.4",
+    "Linden_Upright -33.2",
+    "Linden_Upright 15.4",
+    "Lower Floor 1",
+    "Lower Floor 2",
+    "Lower Floor 3",
+    "MantelClock",
+    "Nook",
+    "OpenBook_SideTable",
+    "Opposite Altbau Row",
+    "Painting_High",
+    "Parquet • Front Sun Patch Bounce",
+    "Parquet • Rear Sun Patch Bounce",
+    "Plant_DeskCorner",
+    "Plant_Pier",
+    "Probes",
+    "Props",
+    "Radiator_1",
+    "Radiator_2",
+    "ReadingArmchair",
+    "Rear Wall • Diffuse Room Bounce",
+    "Roof_Clay_Dormers -16.2",
+    "Roof_Clay_Dormers -37.8",
+    "Roof_Clay_Dormers 5.4",
+    "Roof_Slate_Dormers -27.0",
+    "Roof_Slate_Dormers -5.4",
+    "Roof_Slate_Dormers 16.2",
+    "RoomShell",
+    "Rug",
+    "Shell",
+    "Shelves",
+    "SideTable",
+    "Sideboard",
+    "SkyDome",
+    "SmallPlant_Desk",
+    "SmallPlant_ShelfR",
+    "SmallPlant_Sill",
+    "Street Level 1",
+    "Street Level 2",
+    "Street Level 3",
+    "Street Segment -16.2",
+    "Street Segment -27.0",
+    "Street Segment -37.8",
+    "Street Segment -5.4",
+    "Street Segment 16.2",
+    "Street Segment 5.4",
+    "Study Building Exterior",
+    "SugarBowl_ShelfR",
+    "Sun • West Windows",
+    "TeaCup",
+    "Teacup • Steam",
+    "Teapot",
+    "ThrowFolded",
+    "Townhouse 01",
+    "Townhouse 02",
+    "Townhouse 03",
+    "Townhouse 04",
+    "Townhouse 05",
+    "Townhouse 06",
+    "Upper Floor 1",
+    "Upper Floor 2",
+    "Upper Floor 3",
+    "VFX",
+    "Window 1 • Desk Bookcase Sun Cut",
+    "Window 1 • Front Framing Sun Cut",
+    "Window 1 • Sideboard Sun Cut",
+    "Window 2 • Diffuse Skylight",
+    "Window Shafts • Floating Dust",
+    "Window_1",
+    "Window_2",
+    "Windows",
+    "WritingDesk",
+    "books_rows",
+    "books_rows.001",
+    "books_rows.002",
+    "books_rows.003",
+    "books_rows.004",
+    "books_rows.005",
+    "books_rows.006",
+    "books_rows.007",
+    "books_rows.008",
+    "books_rows.009",
+    "room_shell_ceiling",
+    "room_shell_cornice",
+    "room_shell_floor",
+    "room_shell_picture_rail",
+    "room_shell_skirting",
+    "room_shell_wall_negX",
+    "room_shell_wall_negZ",
+    "room_shell_wall_posX",
+    "room_shell_wall_posZ"
+  ],
+  "rendererNames": [
+    "Bay_Cream_Classical -23.4",
+    "Bay_Cream_Classical -27.0",
+    "Bay_Cream_Classical -30.6",
+    "Bay_Cream_Classical 1.8",
+    "Bay_Cream_Classical 5.4",
+    "Bay_Cream_Classical 9.0",
+    "Bay_Grey_Balcony -12.6",
+    "Bay_Grey_Balcony -16.2",
+    "Bay_Grey_Balcony -19.8",
+    "Bay_Grey_Balcony 12.6",
+    "Bay_Grey_Balcony 16.2",
+    "Bay_Grey_Balcony 19.8",
+    "Bay_Ochre_Arched -1.8",
+    "Bay_Ochre_Arched -34.2",
+    "Bay_Ochre_Arched -37.8",
+    "Bay_Ochre_Arched -41.4",
+    "Bay_Ochre_Arched -5.4",
+    "Bay_Ochre_Arched -9.0",
+    "BookStack_Desk",
+    "BookStack_Floor",
+    "BookStack_Floor_Top",
+    "BookStack_ShelfL",
+    "BookStack_ShelfL_Top",
+    "Bookcase_L",
+    "Bookcase_R",
+    "Candle_Sideboard",
+    "Candle_Sideboard_2",
+    "CeilingPendant",
+    "Curtains_1",
+    "Curtains_2",
+    "Cushion_Armchair",
+    "Cushion_Footstool",
+    "DeskChair",
+    "DeskGlobe",
+    "DeskItems",
+    "DeskLamp",
+    "Door",
+    "FloorLamp",
+    "Footstool",
+    "Frame_Desk_A",
+    "Frame_Desk_B",
+    "Ground_Entry -16.2",
+    "Ground_Entry -27.0",
+    "Ground_Entry -37.8",
+    "Ground_Entry -5.4",
+    "Ground_Entry 5.4",
+    "Ground_Window -1.8",
+    "Ground_Window -12.6",
+    "Ground_Window -19.8",
+    "Ground_Window -23.4",
+    "Ground_Window -30.6",
+    "Ground_Window -34.2",
+    "Ground_Window -41.4",
+    "Ground_Window -9.0",
+    "Ground_Window 1.8",
+    "Ground_Window 12.6",
+    "Ground_Window 16.2",
+    "Ground_Window 19.8",
+    "Ground_Window 9.0",
+    "Linden_Spreading -23.2",
+    "Linden_Spreading -6.3",
+    "Linden_Spreading 6.8",
+    "Linden_Upright -14.4",
+    "Linden_Upright -18.4",
+    "Linden_Upright -33.2",
+    "Linden_Upright 15.4",
+    "Lower Floor 1",
+    "Lower Floor 2",
+    "Lower Floor 3",
+    "MantelClock",
+    "OpenBook_SideTable",
+    "Painting_High",
+    "Plant_DeskCorner",
+    "Plant_Pier",
+    "Radiator_1",
+    "Radiator_2",
+    "ReadingArmchair",
+    "Roof_Clay_Dormers -16.2",
+    "Roof_Clay_Dormers -37.8",
+    "Roof_Clay_Dormers 5.4",
+    "Roof_Slate_Dormers -27.0",
+    "Roof_Slate_Dormers -5.4",
+    "Roof_Slate_Dormers 16.2",
+    "Rug",
+    "SideTable",
+    "Sideboard",
+    "SkyDome",
+    "SmallPlant_Desk",
+    "SmallPlant_ShelfR",
+    "SmallPlant_Sill",
+    "Street Level 1",
+    "Street Level 2",
+    "Street Level 3",
+    "Street Segment -16.2",
+    "Street Segment -27.0",
+    "Street Segment -37.8",
+    "Street Segment -5.4",
+    "Street Segment 16.2",
+    "Street Segment 5.4",
+    "SugarBowl_ShelfR",
+    "TeaCup",
+    "Teacup • Steam",
+    "Teapot",
+    "ThrowFolded",
+    "Upper Floor 1",
+    "Upper Floor 2",
+    "Upper Floor 3",
+    "Window 1 • Desk Bookcase Sun Cut",
+    "Window 1 • Front Framing Sun Cut",
+    "Window 1 • Sideboard Sun Cut",
+    "Window Shafts • Floating Dust",
+    "Window_1",
+    "Window_2",
+    "WritingDesk",
+    "books_rows",
+    "books_rows.001",
+    "books_rows.002",
+    "books_rows.003",
+    "books_rows.004",
+    "books_rows.005",
+    "books_rows.006",
+    "books_rows.007",
+    "books_rows.008",
+    "books_rows.009",
+    "room_shell_ceiling",
+    "room_shell_cornice",
+    "room_shell_floor",
+    "room_shell_picture_rail",
+    "room_shell_skirting",
+    "room_shell_wall_negX",
+    "room_shell_wall_negZ",
+    "room_shell_wall_posX",
+    "room_shell_wall_posZ"
+  ],
+  "missingMeshes": [],
+  "missingMaterials": [],
+  "errorShaders": [],
+  "shaders": [
+    "AfternoonStudy/AtmosphereParticles",
+    "AfternoonStudy/Exterior/ProceduralSky",
+    "AfternoonStudy/FoliageTwoSided",
+    "AfternoonStudy/OldGlass",
+    "Standard"
+  ],
+  "renderers": [
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_ceiling",
+      "name": "room_shell_ceiling",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_ceiling",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Ceiling_Ivory"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_cornice",
+      "name": "room_shell_cornice",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_cornice",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Trim_Ivory"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_floor",
+      "name": "room_shell_floor",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_floor",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Floor_Parquet"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_picture_rail",
+      "name": "room_shell_picture_rail",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_picture_rail",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Trim_Ivory"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_skirting",
+      "name": "room_shell_skirting",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_skirting",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Trim_Ivory"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_wall_negX",
+      "name": "room_shell_wall_negX",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_wall_negX",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Wall_Plaster"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_wall_negZ",
+      "name": "room_shell_wall_negZ",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_wall_negZ",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Wall_Plaster"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_wall_posX",
+      "name": "room_shell_wall_posX",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_wall_posX",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Wall_Plaster"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/RoomShell/room_shell_wall_posZ",
+      "name": "room_shell_wall_posZ",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "room_shell_wall_posZ",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Wall_Plaster"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/Windows/Window_1",
+      "name": "Window_1",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "tall_window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Window_Paint",
+        "Window_Glass",
+        "Window_Brass"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/OldGlass",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/Windows/Window_2",
+      "name": "Window_2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "tall_window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Window_Paint",
+        "Window_Glass",
+        "Window_Brass"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/OldGlass",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/Windows/Radiator_1",
+      "name": "Radiator_1",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "radiator",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "radiator_paint",
+        "radiator_brass"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/Windows/Radiator_2",
+      "name": "Radiator_2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "radiator",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "radiator_paint",
+        "radiator_brass"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/Windows/Curtains_1",
+      "name": "Curtains_1",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "curtains_hem_clearance",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "curtains_linen",
+        "curtains_brass"
+      ],
+      "shaderNames": [
+        "AfternoonStudy/FoliageTwoSided",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/Windows/Curtains_2",
+      "name": "Curtains_2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "curtains_hem_clearance",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "curtains_linen",
+        "curtains_brass"
+      ],
+      "shaderNames": [
+        "AfternoonStudy/FoliageTwoSided",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Shell/Door",
+      "name": "Door",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "panel_door",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "door_paint",
+        "door_brass"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/BackWall/Bookcase_L",
+      "name": "Bookcase_L",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "bookcase_tall",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "bookcase_tall_walnut"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/BackWall/Bookcase_R",
+      "name": "Bookcase_R",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "bookcase_tall",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "bookcase_tall_walnut"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/BackWall/Sideboard",
+      "name": "Sideboard",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "sideboard_low_lidsplit",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "GothicCommode_01",
+        "GothicCommode_lid"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/BackWall/Painting_High",
+      "name": "Painting_High",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "picture_frames",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "fancy_picture_frame_01",
+        "canvas_crop_mill"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/BackWall/MantelClock",
+      "name": "MantelClock",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "small_objects",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "mantel_clock_01",
+        "mantel_clock_01_glass"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/OldGlass"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/BackWall/Candle_Sideboard",
+      "name": "Candle_Sideboard",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "candle_single",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "brass_candleholders_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/BackWall/Candle_Sideboard_2",
+      "name": "Candle_Sideboard_2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "candle_single",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "brass_candleholders_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/ReadingArmchair",
+      "name": "ReadingArmchair",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "reading_armchair",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "reading_armchair_frame",
+        "reading_armchair_upholstery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/Footstool",
+      "name": "Footstool",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "footstool",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Ottoman_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/SideTable",
+      "name": "SideTable",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "side_table",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "round_wooden_table_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/Teapot",
+      "name": "Teapot",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "teapot",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "tea_set_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/TeaCup",
+      "name": "TeaCup",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "tea_cup_a",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "tea_set_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/FloorLamp",
+      "name": "FloorLamp",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "floor_lamp",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "fl_brass",
+        "fl_walnut",
+        "fl_linen"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/Cushion_Armchair",
+      "name": "Cushion_Armchair",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "cushion_oat",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Cushion_A_Velvet_Sage"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/BookStack_Floor",
+      "name": "BookStack_Floor",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "book_stack_a",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "book_encyclopedia_set_01_cover",
+        "book_encyclopedia_set_01_paper"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/Cushion_Footstool",
+      "name": "Cushion_Footstool",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "cushion_sage",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Cushion_B_Linen_Oat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/BookStack_Floor_Top",
+      "name": "BookStack_Floor_Top",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "book_stack_b",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "book_encyclopedia_set_01_cover",
+        "book_encyclopedia_set_01_paper"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/OpenBook_SideTable",
+      "name": "OpenBook_SideTable",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "open_book",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "open_book_cover",
+        "open_book_pages"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/CeilingPendant",
+      "name": "CeilingPendant",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "ceiling_pendant",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Chandelier_02",
+        "Chandelier_02_bulb"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Nook/ThrowFolded",
+      "name": "ThrowFolded",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "throw_folded",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "throw_knit"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Rug",
+      "name": "Rug",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "rug",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "rug_wool",
+        "rug_fringe"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/WritingDesk",
+      "name": "WritingDesk",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "writing_desk",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "writing_desk_wood",
+        "writing_desk_leather",
+        "writing_desk_brass"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/DeskChair",
+      "name": "DeskChair",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "desk_chair",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "GreenChair_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/DeskLamp",
+      "name": "DeskLamp",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "desk_lamp",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "lamp_brass",
+        "lamp_glass_green",
+        "lamp_glass_opal"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/DeskGlobe",
+      "name": "DeskGlobe",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "desk_globe",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "desk_globe_brass",
+        "desk_globe_walnut",
+        "desk_globe_map"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/DeskItems",
+      "name": "DeskItems",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "desk_items",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "binder_notebook"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/BookStack_Desk",
+      "name": "BookStack_Desk",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "book_stack_b",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "book_encyclopedia_set_01_cover",
+        "book_encyclopedia_set_01_paper"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/Frame_Desk_A",
+      "name": "Frame_Desk_A",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "picture_frames",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "fancy_picture_frame_01",
+        "fancy_picture_frame_01_canvas"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Desk/Frame_Desk_B",
+      "name": "Frame_Desk_B",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "picture_frames",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "fancy_picture_frame_01",
+        "canvas_crop_hills"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_L/books_rows",
+      "name": "books_rows",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_L/books_rows.001",
+      "name": "books_rows.001",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.001",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_L/books_rows.002",
+      "name": "books_rows.002",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.002",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_L/books_rows.003",
+      "name": "books_rows.003",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.003",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_L/books_rows.004",
+      "name": "books_rows.004",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.004",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_R/books_rows.005",
+      "name": "books_rows.005",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.005",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_R/books_rows.006",
+      "name": "books_rows.006",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.006",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_R/books_rows.007",
+      "name": "books_rows.007",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.007",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_R/books_rows.008",
+      "name": "books_rows.008",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.008",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BooksRows_R/books_rows.009",
+      "name": "books_rows.009",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "books_rows.009",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "books_rows_mat"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BookStack_ShelfL",
+      "name": "BookStack_ShelfL",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "book_stack_a",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "book_encyclopedia_set_01_cover",
+        "book_encyclopedia_set_01_paper"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/BookStack_ShelfL_Top",
+      "name": "BookStack_ShelfL_Top",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "book_stack_b",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "book_encyclopedia_set_01_cover",
+        "book_encyclopedia_set_01_paper"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Props/Shelves/SugarBowl_ShelfR",
+      "name": "SugarBowl_ShelfR",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "tea_sugar",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "tea_set_01"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Foliage/SmallPlant_Desk",
+      "name": "SmallPlant_Desk",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "small_plants",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "planter_pot_clay",
+        "potted_plant_04"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Foliage/Plant_Pier",
+      "name": "Plant_Pier",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "floor_plant_large",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "potted_plant_02_pot",
+        "potted_plant_02_leaves"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Foliage/Plant_DeskCorner",
+      "name": "Plant_DeskCorner",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "potted_plant_01_dedup",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "potted_plant_01_leaves",
+        "potted_plant_01_pot"
+      ],
+      "shaderNames": [
+        "AfternoonStudy/FoliageTwoSided",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Foliage/SmallPlant_ShelfR",
+      "name": "SmallPlant_ShelfR",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "small_plants",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "planter_pot_clay",
+        "potted_plant_04"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Foliage/SmallPlant_Sill",
+      "name": "SmallPlant_Sill",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "small_plants",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "planter_pot_clay",
+        "potted_plant_04"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Lighting/SkyDome",
+      "name": "SkyDome",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "SkyDome",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "AfternoonSkyDome"
+      ],
+      "shaderNames": [
+        "AfternoonStudy/Exterior/ProceduralSky"
+      ],
+      "errorShader": false,
+      "lightmapIndex": -1,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Lighting/Window 1 • Sideboard Sun Cut",
+      "name": "Window 1 • Sideboard Sun Cut",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Cube",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Default-Material"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Lighting/Window 1 • Front Framing Sun Cut",
+      "name": "Window 1 • Front Framing Sun Cut",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Cube",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Default-Material"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Lighting/Window 1 • Desk Bookcase Sun Cut",
+      "name": "Window 1 • Desk Bookcase Sun Cut",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Cube",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Default-Material"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 65534,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/VFX/Window Shafts • Floating Dust",
+      "name": "Window Shafts • Floating Dust",
+      "type": "ParticleSystemRenderer",
+      "active": true,
+      "mesh": null,
+      "meshRequired": false,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "DustMote"
+      ],
+      "shaderNames": [
+        "AfternoonStudy/AtmosphereParticles"
+      ],
+      "errorShader": false,
+      "lightmapIndex": -1,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/VFX/Teacup • Steam",
+      "name": "Teacup • Steam",
+      "type": "ParticleSystemRenderer",
+      "active": true,
+      "mesh": null,
+      "meshRequired": false,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "TeaSteam"
+      ],
+      "shaderNames": [
+        "AfternoonStudy/AtmosphereParticles"
+      ],
+      "errorShader": false,
+      "lightmapIndex": -1,
+      "validBakedLightmap": false
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 01/Ground_Window 19.8",
+      "name": "Ground_Window 19.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 01/Bay_Grey_Balcony 19.8",
+      "name": "Bay_Grey_Balcony 19.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Grey_Balcony",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 01/Ground_Window 16.2",
+      "name": "Ground_Window 16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 01/Bay_Grey_Balcony 16.2",
+      "name": "Bay_Grey_Balcony 16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Grey_Balcony",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 01/Ground_Window 12.6",
+      "name": "Ground_Window 12.6",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 01/Bay_Grey_Balcony 12.6",
+      "name": "Bay_Grey_Balcony 12.6",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Grey_Balcony",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 01/Roof_Slate_Dormers 16.2",
+      "name": "Roof_Slate_Dormers 16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "R02_Slate_Roof_Junction",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Roof",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 02/Ground_Window 9.0",
+      "name": "Ground_Window 9.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 02/Bay_Cream_Classical 9.0",
+      "name": "Bay_Cream_Classical 9.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Cream_Classical",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 02/Ground_Entry 5.4",
+      "name": "Ground_Entry 5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Entry",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 02/Bay_Cream_Classical 5.4",
+      "name": "Bay_Cream_Classical 5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Cream_Classical",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 02/Ground_Window 1.8",
+      "name": "Ground_Window 1.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 02/Bay_Cream_Classical 1.8",
+      "name": "Bay_Cream_Classical 1.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Cream_Classical",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 02/Roof_Clay_Dormers 5.4",
+      "name": "Roof_Clay_Dormers 5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "R01_Cream_TwoDormers",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Roof",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 03/Ground_Window -1.8",
+      "name": "Ground_Window -1.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 03/Bay_Ochre_Arched -1.8",
+      "name": "Bay_Ochre_Arched -1.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "R01_Ochre_WithoutRail",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 03/Ground_Entry -5.4",
+      "name": "Ground_Entry -5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Entry",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 03/Bay_Ochre_Arched -5.4",
+      "name": "Bay_Ochre_Arched -5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Ochre_Arched",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 03/Ground_Window -9.0",
+      "name": "Ground_Window -9.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 03/Bay_Ochre_Arched -9.0",
+      "name": "Bay_Ochre_Arched -9.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "R01_Ochre_WithoutRail",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 03/Roof_Slate_Dormers -5.4",
+      "name": "Roof_Slate_Dormers -5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "R01_Ochre_StaggeredDormers",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Roof",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 04/Ground_Window -12.6",
+      "name": "Ground_Window -12.6",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 04/Bay_Grey_Balcony -12.6",
+      "name": "Bay_Grey_Balcony -12.6",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Grey_Balcony",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 04/Ground_Entry -16.2",
+      "name": "Ground_Entry -16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Entry",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 04/Bay_Grey_Balcony -16.2",
+      "name": "Bay_Grey_Balcony -16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Grey_Balcony",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 04/Ground_Window -19.8",
+      "name": "Ground_Window -19.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 04/Bay_Grey_Balcony -19.8",
+      "name": "Bay_Grey_Balcony -19.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Grey_Balcony",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 04/Roof_Clay_Dormers -16.2",
+      "name": "Roof_Clay_Dormers -16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Roof_Clay_Dormers",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Roof",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 05/Ground_Window -23.4",
+      "name": "Ground_Window -23.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 05/Bay_Cream_Classical -23.4",
+      "name": "Bay_Cream_Classical -23.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Cream_Classical",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 05/Ground_Entry -27.0",
+      "name": "Ground_Entry -27.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Entry",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 05/Bay_Cream_Classical -27.0",
+      "name": "Bay_Cream_Classical -27.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Cream_Classical",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 05/Ground_Window -30.6",
+      "name": "Ground_Window -30.6",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 05/Bay_Cream_Classical -30.6",
+      "name": "Bay_Cream_Classical -30.6",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Cream_Classical",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 05/Roof_Slate_Dormers -27.0",
+      "name": "Roof_Slate_Dormers -27.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Roof_Slate_Dormers",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Roof",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 06/Ground_Window -34.2",
+      "name": "Ground_Window -34.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "R01_Wide_Ground_Stack",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 06/Bay_Ochre_Arched -34.2",
+      "name": "Bay_Ochre_Arched -34.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "R01_Wide_Ochre_Stack",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 06/Ground_Entry -37.8",
+      "name": "Ground_Entry -37.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Entry",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 06/Bay_Ochre_Arched -37.8",
+      "name": "Bay_Ochre_Arched -37.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Ochre_Arched",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 06/Ground_Window -41.4",
+      "name": "Ground_Window -41.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 06/Bay_Ochre_Arched -41.4",
+      "name": "Bay_Ochre_Arched -41.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Bay_Ochre_Arched",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Opposite Altbau Row/Townhouse 06/Roof_Clay_Dormers -37.8",
+      "name": "Roof_Clay_Dormers -37.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Roof_Clay_Dormers",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Roof",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Cobblestone Street and Sidewalks/Street Segment 16.2",
+      "name": "Street Segment 16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Street_Setts",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Street"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Cobblestone Street and Sidewalks/Street Segment 5.4",
+      "name": "Street Segment 5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Street_Setts",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Street"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Cobblestone Street and Sidewalks/Street Segment -5.4",
+      "name": "Street Segment -5.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Street_Setts",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Street"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Cobblestone Street and Sidewalks/Street Segment -16.2",
+      "name": "Street Segment -16.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Street_Setts",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Street"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Cobblestone Street and Sidewalks/Street Segment -27.0",
+      "name": "Street Segment -27.0",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Street_Setts",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Street"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Cobblestone Street and Sidewalks/Street Segment -37.8",
+      "name": "Street Segment -37.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Street_Setts",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Street"
+      ],
+      "shaderNames": [
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Linden Street Trees/Linden_Upright 15.4",
+      "name": "Linden_Upright 15.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Linden_Upright",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Bark",
+        "Foliage"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Linden Street Trees/Linden_Spreading 6.8",
+      "name": "Linden_Spreading 6.8",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Linden_Spreading",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Bark",
+        "Foliage"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Linden Street Trees/Linden_Spreading -6.3",
+      "name": "Linden_Spreading -6.3",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Linden_Spreading",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Bark",
+        "Foliage"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Linden Street Trees/Linden_Upright -14.4",
+      "name": "Linden_Upright -14.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Linden_Upright",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Bark",
+        "Foliage"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Linden Street Trees/Linden_Spreading -23.2",
+      "name": "Linden_Spreading -23.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Linden_Spreading",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Bark",
+        "Foliage"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Linden Street Trees/Linden_Upright -33.2",
+      "name": "Linden_Upright -33.2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Linden_Upright",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Bark",
+        "Foliage"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Linden Street Trees/Linden_Upright -18.4",
+      "name": "Linden_Upright -18.4",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Linden_Upright",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Bark",
+        "Foliage"
+      ],
+      "shaderNames": [
+        "Standard",
+        "AfternoonStudy/FoliageTwoSided"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Street Level 1",
+      "name": "Street Level 1",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Lower Floor 1",
+      "name": "Lower Floor 1",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Upper Floor 1",
+      "name": "Upper Floor 1",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Street Level 2",
+      "name": "Street Level 2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Lower Floor 2",
+      "name": "Lower Floor 2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Upper Floor 2",
+      "name": "Upper Floor 2",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Street Level 3",
+      "name": "Street Level 3",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Lower Floor 3",
+      "name": "Lower Floor 3",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    },
+    {
+      "path": "ENV_AfternoonStudy/Exterior/Berlin Streetscape/Study Building Exterior/Upper Floor 3",
+      "name": "Upper Floor 3",
+      "type": "MeshRenderer",
+      "active": true,
+      "mesh": "Ground_Window",
+      "meshRequired": true,
+      "missingMesh": false,
+      "missingMaterial": false,
+      "materialNames": [
+        "Masonry",
+        "Joinery"
+      ],
+      "shaderNames": [
+        "Standard",
+        "Standard"
+      ],
+      "errorShader": false,
+      "lightmapIndex": 0,
+      "validBakedLightmap": true
+    }
+  ]
+}

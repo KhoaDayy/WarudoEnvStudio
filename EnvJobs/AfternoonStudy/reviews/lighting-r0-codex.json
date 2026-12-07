@@ -1,0 +1,168 @@
+{
+  "pass": false,
+  "score": 6.67,
+  "verdict": "FAIL",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.5,
+      "note": "The sage panel leaves clear space behind the proxy head in warudo_front, warudo_left, warudo_right and warudo_wide. The sideboard props sit below head height and the shelves stay to the sides. In warudo_wide the rug, reading chair and desk give the room three readable depth layers. The rug medallion stays free of a hard capsule shadow in warudo_front, warudo_wide and top."
+    },
+    {
+      "name": "lighting",
+      "score": 4.5,
+      "note": "The face in warudo_front has a soft warm gradient and stays clear of direct sun, but all four proxy face medians fall below target at 0.301–0.332. All seven frame means fall below 0.30 at 0.164–0.283. The raking patch across the parquet in top and est_desk has the right low direction. A second warm patch reaches the lower desk-side shelves inside warudo_front. The audit confirms the baked 3800 K sun at Euler(18, 96, 0) and 1.6 intensity, one mod-local directional lightmap set and LightingSettings asset, 180 baked probe samples, and zero post-processing volumes. The scene is clean in the reviewed audit."
+    },
+    {
+      "name": "color_harmony",
+      "score": 6.8,
+      "note": "The sage wall and walnut desk stay distinct in est_desk. In est_nook and top, the cool violet cast on shaded parquet and the concentrated orange shaft pull the honey-oak palette apart. The ceiling and cornice read as warm ivory where the indirect light reaches them."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 5.7,
+      "note": "The windows and foreground parquet patch lead in sheet_gray. The capsule separates from the plain sage wall, but the face falls behind the lit lower book spines in warudo_front and behind the plant and skirting hotspot in warudo_left. The walnut sideboard lid in warudo_left reads as a restrained horizontal plane with visible grain and stays outside the bright patch."
+    },
+    {
+      "name": "material_quality",
+      "score": 8,
+      "note": "The walnut lid grain in warudo_left, rug weave in warudo_front, and herringbone in est_nook remain legible under the final lighting. Comparison with shaders r01 shows stable prop placement, material patterns, glass sorting and foliage silhouettes. Broad ceiling and wall mottling has the same pattern as the baseline. The visible wall and floor junctions and the capsule show no clear new bake seam, wall bleed, blotch, banding or static probe artifact. The stills cannot establish probe continuity for a moving avatar. No clear z-fighting, floating props or interpenetration is visible."
+    },
+    {
+      "name": "atmosphere",
+      "score": 6,
+      "note": "The leafy exterior remains readable through the bright casements in est_nook and warudo_right, and the desk lamp gives a small warm accent in est_desk. The armchair, tea table and walnut furniture sink into shadow in warudo_right. The floor lamp shade reads tan with little visible glow or nearby pool, which makes the reading nook feel closer to dusk."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 7.2,
+      "note": "The tied-back drapes, parquet and tea setting in est_nook carry the townhouse reference through to the quiet sage backdrop in warudo_wide. The window exterior follows reference tile 02. In the wide view, the weak room bounce gives the desk and reading nook too little shape for the clear-afternoon intent. The audit reports zero errors and passes the measured budgets at 203,457/900,000 tris, 62/120 materials, 456.9/500 MB textures and 1/3 realtime-or-mixed lights. It lists a 2048 texture-size cap without an observed maximum. Frame maxima for blackFrac, clippedFrac and magentaFrac are 0.025, 0.002 and 0.000, respectively, within both tech flag thresholds and the lighting clipping limit. The seven criteria use equal weights. The manifest records both neutral aids off, EV 0, 1280×720, fixed view poses including the front override, and no tonemapping for the r00 capture baseline."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Avatar face-height bounce",
+      "view": "warudo_front / warudo_wide / warudo_left / warudo_right",
+      "evidence": "Face medians are 0.3204, 0.3204, 0.3321 and 0.3008 against 0.40–0.60. The measured linear key-to-fill is 0.371–0.676:1 and the total-lit-to-fill reading is 1.371–1.676:1. The softly shaded face loses priority to the lit shelves or trim in the gray sheet.",
+      "root_cause": "Light/sky/GI. The existing 4600 K shadowless window-bounce spot contributes too little at face height relative to fill. The fill-only readings are 0.257–0.261 and the live key raises the face by only 0.044–0.075 on the recorded luminance scale.",
+      "owner_stage": "lighting",
+      "blocking": true,
+      "fix": "Retune the intensity and aim of the existing shadowless avatar bounce after the GI rebake. Measure the same face regions to reach 0.40–0.60 and about 2:1 linear key-to-fill at the fixed avatar spot."
+    },
+    {
+      "severity": "major",
+      "area": "Interior exposure and indirect value structure",
+      "view": "sheet_gray / warudo_front / warudo_left / warudo_right / warudo_wide / est_nook / est_desk / top",
+      "evidence": "Every frame misses the 0.30 minimum mean luminance. The four Warudo means are 0.164 front, 0.166 left, 0.181 right and 0.237 wide. The gray sheet shows dark walls and near-black furniture beneath isolated bright patches. The armchair and sideboard pull the room toward dusk, even though peak clipping is only 0.002.",
+      "root_cause": "Light/sky/GI. At fixed EV 0 the shaded wall, desk and reading nook receive insufficient or uneven indirect lift. The localized skylight and parquet bounce areas leave a large gap between the direct patches and the room midtones.",
+      "owner_stage": "lighting",
+      "blocking": true,
+      "fix": "Increase and rebake the existing HDRI-driven indirect contribution through the scene-local LightingSettings. Use the fixed r00 capture conditions to bring frame means above 0.30 while preserving the window and sun-patch hierarchy."
+    },
+    {
+      "severity": "major",
+      "area": "Window 1 spill at frame edge",
+      "view": "warudo_front / warudo_left / est_nook / top",
+      "evidence": "The lower rows of the +X desk-side bookcase light up in the far-left strip of warudo_front. In warudo_left the same patch hits the adjacent pot and skirting. The middle of the back wall, the proxy face and the sideboard lid stay clear. The bright lower shelves compete with the face in the default gray framing.",
+      "root_cause": "Light/sky/GI. The localized low warm reach at the +X bookcase is consistent with the edge of the baked window-1 footprint predicted at that end of the room. The fixed r00 front override includes the illuminated bookcase edge.",
+      "owner_stage": "lighting",
+      "blocking": true,
+      "fix": "Isolate the baked sun to confirm window 1 as the source, then trim that edge of its footprint at the reveal with a local baked shadow caster. Recheck the fixed warudo_front and warudo_left views and preserve the window-2 parquet stripe."
+    },
+    {
+      "severity": "minor",
+      "area": "Reading-nook practical",
+      "view": "warudo_right / warudo_wide / est_nook",
+      "evidence": "The floor lamp shade beside the armchair is a muted tan silhouette with little visible warm falloff on the adjoining wall or around the base. The desk lamp gives a clearer, localized glow.",
+      "root_cause": "Light/sky/GI. The audit logs a baked 2700 K, 0.46-intensity point at the floor lamp, but the visible shade and nearby surfaces receive too little of its contribution to read as lit.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Give the floor lamp shade a small warm emissive lift and rebake its local pool."
+    },
+    {
+      "severity": "minor",
+      "area": "Window reveal pinholes",
+      "view": "warudo_wide",
+      "evidence": "A thin dotted line appears on the sage reveal beside the interior sash. The dots occupy the same locations in the matching shaders r01 crop and brighten with the new exterior.",
+      "root_cause": "Geometry/placement. The repeated points hug the reveal joint and persist across lighting conditions, suggesting small coverage gaps at the jamb or adjoining curtain edge.",
+      "owner_stage": "assembly",
+      "blocking": false,
+      "fix": "Inspect the reveal joint from warudo_wide and close the narrow coverage gap if confirmed."
+    },
+    {
+      "severity": "minor",
+      "area": "Warudo EnvironmentSettings",
+      "view": "audit",
+      "evidence": "The audit gives one warning for the missing Warudo EnvironmentSettings component.",
+      "root_cause": "Export/Warudo. The environment export component and its copied settings are pending the export stage.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "Add EnvironmentSettings and copy from current environment settings before building the .warudo."
+    }
+  ],
+  "issue_checks": [
+    {
+      "source": "materials-r2-codex",
+      "issue": "Dim proxy, hard shadow on the rug, and low frame means",
+      "status": "partially_resolved",
+      "evidence": "The hard shadow no longer crosses the medallion in warudo_front, warudo_wide or sheet_gray. The face medians and all seven final-lit frame means remain below their own targets."
+    },
+    {
+      "source": "materials-r2-codex",
+      "issue": "Taupe ceiling against the ivory cornice",
+      "status": "resolved",
+      "evidence": "The ceiling in est_nook, est_desk and warudo_wide reads as shaded warm ivory alongside the cornice. Sampled ceiling fields in est_nook and est_desk have sRGB luma of about 0.48, with adjacent sampled cornice around 0.34 and 0.43. The gray sheet confirms that the field stays lifted over the walls."
+    },
+    {
+      "source": "materials-r2-codex",
+      "issue": "Blue-gray preview horizon",
+      "status": "resolved",
+      "evidence": "The est_nook and warudo_right panes show trees and built exterior detail. The scene has a sky dome mesh under Assets/AfternoonStudy. Its material uses the local AfternoonStudy/SkyDomeEquirect shader and the palermo_park_2k HDRI. The bake sky material uses that same local HDRI. Recursive scene and shipped dependency checks report zero outside-mod paths."
+    },
+    {
+      "source": "materials-r2-codex",
+      "issue": "Bright sideboard lid",
+      "status": "resolved",
+      "evidence": "The warudo_left and warudo_right lid reads as dark walnut with grain. In sheet_gray its slight plane-to-plane value difference remains well below the lit pot and skirting. The visible shaft footprint stays clear of the lid."
+    },
+    {
+      "source": "shaders-r1-codex",
+      "issue": "Dim proxy and hard medallion shadow",
+      "status": "partially_resolved",
+      "evidence": "The medallion is unobstructed in warudo_front, warudo_wide and top. The final-lit face remains at 0.301–0.332, below 0.40."
+    },
+    {
+      "source": "shaders-r1-codex",
+      "issue": "Underfilled ceiling beside the cornice",
+      "status": "resolved",
+      "evidence": "The broad ceiling field now sits above the sage walls and alongside or above its adjacent cornice in both establishing views and warudo_wide. Color captures read warm, shaded ivory."
+    },
+    {
+      "source": "shaders-r1-codex",
+      "issue": "Default sky visible through the casements",
+      "status": "resolved",
+      "evidence": "Warudo_right and est_nook show a bright, detailed leafy exterior. The checked mod-local mesh, shader, material and HDRI support the visible dome independently of the bake sky."
+    },
+    {
+      "source": "shaders-r1-codex",
+      "issue": "Lighter walnut sideboard lid",
+      "status": "resolved",
+      "evidence": "In warudo_left and warudo_right the shaded lid stays subdued and retains grain. The gray sheet places the direct patches away from the lid."
+    },
+    {
+      "id": "L001",
+      "issue": "Outside-mod foliage shader",
+      "status": "resolved",
+      "evidence": "The plants in warudo_left, warudo_wide and warudo_right retain their leaf silhouettes. The audit lists three AfternoonStudy/FoliageTwoSided material bindings and no external scene or shipped dependencies. The new sky dome follows the same mod-local dependency rule."
+    }
+  ],
+  "deferred_summary": {
+    "assembly": [
+      "Minor pre-existing pinholes along the interior window reveal in warudo_wide. Check the coverage at the jamb or curtain edge."
+    ],
+    "export": [
+      "Add and populate Warudo EnvironmentSettings before packaging. The lighting audit records this as its only warning."
+    ]
+  }
+}

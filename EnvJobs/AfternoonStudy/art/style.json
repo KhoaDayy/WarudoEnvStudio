@@ -1,0 +1,327 @@
+{
+  "version": 2,
+  "envName": "AfternoonStudy",
+  "realism": "photoreal-scan PBR (Poly Haven level); no stylized, low-poly, PSX, toon or hand-painted assets",
+  "wear": "lived-in, well kept (wear 2/5): softened edges, foot-traffic dulling on floor, slightly faded fabrics, patina on brass; no grime, damage, peeling paint, cracks or abandonment",
+  "era": "European townhouse (Altbau), built c. 1890-1910, furnished with 1900s-1950s antiques and personal objects",
+  "palette": [
+    {
+      "role": "wall (dominant ~35%): lime-wash sage/olive plaster",
+      "hex": "#5E6B52",
+      "valueRange": [
+        0.28,
+        0.45
+      ],
+      "variants": {
+        "dark": "#495340",
+        "light": "#6B7760"
+      },
+      "note": "keep the sage desaturated (#5E6B52). Wall hue/value comes from refs 01 (deeper, cooler) and 04 (lime-wash mottling, yellower and lighter than target); the target is this hex, not either photo"
+    },
+    {
+      "role": "trim, ceiling, window frames, cornice: warm ivory satin paint",
+      "hex": "#E4D9C3",
+      "valueRange": [
+        0.72,
+        0.86
+      ],
+      "variants": {
+        "dark": "#C1B7A5",
+        "light": "#E5DAC4"
+      },
+      "lightVariantMax": 0.86,
+      "note": "light variant clamped to #E5DAC4 (value 0.858); nothing on the ivory scale goes above 0.86"
+    },
+    {
+      "role": "floor: worn honey-oak herringbone parquet",
+      "hex": "#8E5F38",
+      "valueRange": [
+        0.3,
+        0.48
+      ],
+      "variants": {
+        "dark": "#6F4A2C",
+        "light": "#9D7452"
+      }
+    },
+    {
+      "role": "furniture: dark walnut / mahogany",
+      "hex": "#4B3022",
+      "valueRange": [
+        0.15,
+        0.28
+      ],
+      "variants": {
+        "dark": "#3B251B",
+        "light": "#5B4336"
+      }
+    },
+    {
+      "role": "accent: cognac leather, book spines, rug madder",
+      "hex": "#8A4B2A",
+      "valueRange": [
+        0.25,
+        0.4
+      ],
+      "variants": {
+        "dark": "#6C3B21",
+        "light": "#955B3D"
+      }
+    },
+    {
+      "role": "metal: aged brass (lamps, hardware, frames)",
+      "hex": "#B08D57",
+      "valueRange": [
+        0.45,
+        0.62
+      ],
+      "variants": {
+        "dark": "#8C7045",
+        "light": "#B99B6B"
+      }
+    },
+    {
+      "role": "foliage: house-plant green",
+      "hex": "#4E6B3C",
+      "valueRange": [
+        0.22,
+        0.42
+      ],
+      "variants": {
+        "dark": "#3D532F",
+        "light": "#597448"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "role": "rug field faded madder red (<=5% of frame)",
+      "hex": "#8C4A3C"
+    },
+    {
+      "role": "linen textiles (curtains, throw, lamp shades)",
+      "hex": "#CDBFA6"
+    }
+  ],
+  "lightColors": {
+    "sun": "#FFCF94",
+    "sunKelvin": 3800,
+    "skyFill": "#B9CBE3",
+    "skyKelvin": 7000,
+    "practical": "#FFB46B",
+    "practicalKelvin": 2700
+  },
+  "forbidden": [
+    "saturated primaries / neon",
+    "pure white (>0.9 albedo) or pure black (<0.03 albedo) surfaces",
+    "cool blue-grey or modern minimalist furniture",
+    "chrome, plastic, glossy lacquer",
+    "AC units, radiator pipes running across walls, electrical clutter, modern electronics (no monitors/TV/speakers)",
+    "visible damage, peeling plaster, brick reveal (the loft-hall ref is used for palette/light only)",
+    "busy pattern or bright objects directly behind the avatar head"
+  ],
+  "texelDensityPxPerM": 512,
+  "texelDensityNotes": "shell surfaces 512 px/m (2K set over 4 m), hero props ~1024 px/m, small props 512-1024 px/m; accepted range 0.5x-2x",
+  "textureRes": {
+    "shell": 2048,
+    "hero": 2048,
+    "prop": 1024,
+    "small": 512
+  },
+  "maxHeroTris": 60000,
+  "maxPropTris": 20000,
+  "maxFoliageTris": 30000,
+  "maxSmallTris": 6000,
+  "sceneBudget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxTextureMB": 500,
+    "maxRealtimeLights": 3,
+    "maxTextureSize": 2048
+  },
+  "materialRules": [
+    "Unity BiRP Standard (metallic workflow) only, plus EnvHarness/FoliageTwoSided for leaves and a custom BiRP glass shader for windows; no URP/HDRP shaders",
+    "Albedo linear value 0.03-0.90; walls 0.28-0.45, ivory trim 0.72-0.86, walnut 0.15-0.28 (sRGB value ranges in palette)",
+    "Smoothness: plaster 0.05-0.15, oiled/waxed floor 0.30-0.45 with roughness variation (dull traffic paths), walnut furniture satin 0.40-0.55, leather 0.35-0.50, brass 0.55-0.70 metallic 1, fabric 0.0-0.10, glass 0.95",
+    "Normal strength consistent per class (scan normals at 1.0, plaster 0.6-0.8); no baked lighting/AO in albedo",
+    "Colour-grade outliers with _Color tint toward the palette (max hue shift ~15 deg); reject assets that only match after heavy painting",
+    "Floor: herringbone oak, 70x350 mm staves; walls: lime plaster with low-frequency mottling, tiling >= 2 m (no visible repeat in warudo_front)",
+    "Emissive only on practical lamp shades/bulbs (2700 K colour), intensity tuned after bake",
+    "Floor parquet (Poly Haven herringbone_parquet) is cooler/greyer than the palette: apply _Color #FFF0E7 (sRGB; linear project) - warm shift, saturation +15% - mean albedo #917357 -> about #916C4E (value 0.45). Push to at most #FFE8D6 if it still reads grey after lighting",
+    "Prop vocabulary (ref 09) is style evidence, not a selection: ottoman gets _Color toward #8A4B2A / dark brown; lamps must be brass or ceramic with linen shades or the sage-glass banker lamp; reject the floral-porcelain oil lamp"
+  ],
+  "lighting": {
+    "timeOfDay": "late afternoon, ~1.5 h before sunset, clear sky",
+    "sunElevation": 18,
+    "sunAzimuth": 96,
+    "sunAzimuthNote": "Unity Directional Light rotation Euler(18, 96, 0): forward = (+0.946, -0.309, -0.099). Changed from 100 deg in r1: at 100 deg the window-1 shaft reached the back wall from x 1.05 (inside the warudo_front frame, 0.25 m from the head-clear zone). At 96 deg, with window 1 centred at z -0.75, the shaft only reaches the back wall at x >= 2.51 (y <= 1.28): behind/beside the +X bookcase, outside every warudo_front framing",
+    "kelvin": 3800,
+    "sunIntensity": 1.6,
+    "sunMode": "Baked",
+    "ambient": {
+      "source": "baked GI from the sky dome (emissive) + sun bounce; scene skybox is not relied on (Warudo ignores it)",
+      "intensity": 1,
+      "skyColor": "#9DB0C8",
+      "equatorColor": "#A08A70",
+      "groundColor": "#4E3B2C"
+    },
+    "keyToFill": "4:1 in sun patches, 2:1 on the avatar zone",
+    "practicals": [
+      {
+        "name": "desk_lamp",
+        "kelvin": 2700,
+        "intensity": "low, baked, glow visible on desk"
+      },
+      {
+        "name": "floor_lamp",
+        "kelvin": 2700,
+        "intensity": "low, baked, warm pool next to the armchair"
+      }
+    ],
+    "avatarZone": "avatar at [0,0,0] stands between two sun shafts (floor patches in front and behind), lit by window bounce: soft, warm, face readable, no hard sun stripe across the face",
+    "exposureTargets": {
+      "meanLum": [
+        0.3,
+        0.5
+      ],
+      "clippedFracMax": 0.02,
+      "avatarZoneP50": [
+        0.4,
+        0.6
+      ],
+      "windowsMayClip": true
+    },
+    "sunGeometry": {
+      "euler": [
+        18,
+        96,
+        0
+      ],
+      "window1ShaftAtX0_z": [
+        -1.74,
+        -0.44
+      ],
+      "window2ShaftAtX0_z": [
+        1.41,
+        2.71
+      ],
+      "avatarClearance_m": 0.44,
+      "backWallStreak": {
+        "xMin": 2.51,
+        "yMax": 1.28,
+        "visibleInWarudoFront": false
+      },
+      "note": "values computed from window openings (sill 0.55, top 3.15) and the sun vector; re-verify on warudo_front/wide in blockout"
+    },
+    "sunModeNote": "Decided in r1: Baked sun (direct + indirect in lightmaps) so Warudo gets the crisp patches and bounce without spending a realtime light; realtime budget stays for Warudo's own character lighting. Switch to Mixed only if baked shadows on the floor patches are too soft at the chosen lightmap resolution",
+    "sky": {
+      "type": "sky dome mesh",
+      "shader": "EnvHarness/SkyDomeEquirect (unlit, emissive equirect texture)",
+      "texture": "Poly Haven late-afternoon HDRI from asset_plan.hdri, 2k, inside Assets/AfternoonStudy/Textures",
+      "note": "Warudo ignores the scene skybox; the dome is what the windows show and what feeds baked sky GI. Slightly overexposed through the glass; no hard-clipped flat white like ref 01's window"
+    }
+  },
+  "roomDims": {
+    "width_x": 6.4,
+    "depth_z": 8,
+    "height": 3.4,
+    "xRange": [
+      -3.2,
+      3.2
+    ],
+    "zRange": [
+      -2,
+      6
+    ],
+    "floorY": 0,
+    "unit": "m",
+    "backWallZ": -2,
+    "windowWallX": -3.2,
+    "deskWallX": 3.2,
+    "frontWallZ": 6
+  },
+  "openings": [
+    {
+      "type": "tall double-casement window with transom",
+      "wall": "-X",
+      "centerZ": -0.75,
+      "width": 1.3,
+      "sill": 0.55,
+      "height": 2.6,
+      "reveal": 0.35,
+      "note": "moved from z -0.6 in r1 to keep the sun shaft off the back wall framing (see lighting.sunGeometry)",
+      "dressing": "linen drapes tied back to both sides with tiebacks; NO drawn sheers (keeps the sun patches crisp)"
+    },
+    {
+      "type": "tall double-casement window with transom",
+      "wall": "-X",
+      "centerZ": 2.4,
+      "width": 1.3,
+      "sill": 0.55,
+      "height": 2.6,
+      "reveal": 0.35,
+      "dressing": "linen drapes tied back to the sides; optional sheer gathered to one side only, never across the glass"
+    },
+    {
+      "type": "four-panel door with architrave (closed)",
+      "wall": "+X",
+      "centerZ": 4.4,
+      "width": 0.95,
+      "height": 2.4
+    }
+  ],
+  "avatar": {
+    "spot": [
+      0,
+      0,
+      0
+    ],
+    "facing": "+Z",
+    "clearZone": {
+      "radius_m": 1,
+      "note": "no props inside 1.0 m of the spot; rug edge at least 0.3 m away from feet is fine"
+    },
+    "headClearBackWall": {
+      "x": [
+        -0.8,
+        0.8
+      ],
+      "y": [
+        1.1,
+        2.3
+      ],
+      "note": "plain plaster only behind the head in warudo_front"
+    }
+  },
+  "cameraPlan": {
+    "front": {
+      "distance": 2.6,
+      "height": 1.45,
+      "fov": 40
+    },
+    "wide": {
+      "distance": 5.5,
+      "height": 1.7,
+      "fov": 50
+    },
+    "sides": {
+      "angle": 35,
+      "distance": 3.2,
+      "fov": 45
+    }
+  },
+  "referenceRoles": {
+    "10": "palette chips with clamped value variants + accent/light colours",
+    "11": "hero armchair material target: worn cognac tufted leather on walnut, Persian rug edge",
+    "12": "sourced hero candidates: club chair gabszf (primary), chesterfield gluma (alt), sage-glass brass banker lamp dusan.lamos, faded Persian rug nrecord",
+    "01": "wall colour depth (deep green vs warm wood), wing chair + desk, sun patches on floor; ignore AC unit, decay, clipped window",
+    "02": "Altbau architecture: tall casement windows with transoms, ivory frames, radiators, herringbone parquet, bentwood chairs",
+    "03": "deep-reveal window beside a built-in bookcase, warm lamp, soft window light",
+    "04": "sage lime-wash wall mottling + calm back-wall composition (mahogany chest, framed pictures, pendant); its hue is yellower/lighter than #5E6B52",
+    "05": "grayscale crop: SHAPE of the raking window streaks only (colour deliberately removed)",
+    "06": "drapes tied back, low warm sun across the wall, brass/turned-wood floor lamp with pleated linen shade",
+    "07": "dark wood shelving with rows of hardbacks, tall bright window",
+    "08": "floor material (apply the parquet tint rule)",
+    "09": "Poly Haven prop realism/material vocabulary - style evidence, not final selection"
+  }
+}

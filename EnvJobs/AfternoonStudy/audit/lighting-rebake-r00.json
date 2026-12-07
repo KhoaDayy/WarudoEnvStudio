@@ -1,0 +1,218 @@
+{
+  "stage": "lighting_rebake",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 133,
+    "staticRenderers": 130,
+    "triangles": 273181,
+    "vertices": 358948,
+    "materials": 70,
+    "textures": 172,
+    "textureMB": 377.1,
+    "shaders": {
+      "Standard": 61,
+      "AfternoonStudy/OldGlass": 2,
+      "AfternoonStudy/FoliageTwoSided": 4,
+      "AfternoonStudy/Exterior/ProceduralSky": 1,
+      "AfternoonStudy/AtmosphereParticles": 2
+    },
+    "lights": 9,
+    "realtimeOrMixedLights": 1,
+    "lightmaps": 1,
+    "directionalMode": "Single, Dual",
+    "lightmapper": "ProgressiveCPU",
+    "reflectionProbes": 1,
+    "lightProbeGroups": 1,
+    "prefabInstancesWithOverrides": 109,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "AfternoonSkyGI",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxRealtimeLights": 3,
+    "maxTexMB": 700,
+    "maxTexSize": 4096
+  },
+  "dependencyCheck": {
+    "assetCount": 486,
+    "sceneOutsideMod": [],
+    "shippedOutsideMod": [],
+    "builtIns": [],
+    "photoHdrPanoramas": []
+  },
+  "lighting": {
+    "lights": [
+      {
+        "name": "Sun • West Windows",
+        "type": "Directional",
+        "bake": "Baked",
+        "intensity": 2.02,
+        "bounceIntensity": 1.12,
+        "euler": "(18.00, 96.00, 0.00)",
+        "position": "(0.00, 0.00, 0.00)",
+        "rgb": [
+          1.0,
+          0.854901969,
+          0.6627451
+        ]
+      },
+      {
+        "name": "Desk Lamp • 2700 K",
+        "type": "Spot",
+        "bake": "Baked",
+        "intensity": 0.8,
+        "bounceIntensity": 1.0,
+        "euler": "(44.23, 262.15, 0.00)",
+        "position": "(2.98, 1.07, 1.08)",
+        "rgb": [
+          1.0,
+          0.7058824,
+          0.419607848
+        ]
+      },
+      {
+        "name": "Floor Lamp • 2700 K",
+        "type": "Point",
+        "bake": "Baked",
+        "intensity": 0.46,
+        "bounceIntensity": 1.0,
+        "euler": "(0.00, 0.00, 0.00)",
+        "position": "(-2.95, 1.30, 0.50)",
+        "rgb": [
+          1.0,
+          0.7058824,
+          0.419607848
+        ]
+      },
+      {
+        "name": "Avatar • Warm Window Bounce",
+        "type": "Spot",
+        "bake": "Realtime",
+        "intensity": 1.76,
+        "bounceIntensity": 1.0,
+        "euler": "(12.99, 170.10, 0.00)",
+        "position": "(-0.22, 1.71, 1.26)",
+        "rgb": [
+          1.0,
+          0.9098039,
+          0.831372559
+        ]
+      },
+      {
+        "name": "Window 2 • Diffuse Skylight",
+        "type": "Rectangle",
+        "bake": "Baked",
+        "intensity": 1.45,
+        "bounceIntensity": 1.0,
+        "euler": "(0.00, 90.00, 0.00)",
+        "position": "(-3.05, 1.91, 2.40)",
+        "rgb": [
+          0.8392157,
+          0.8901961,
+          0.9490196
+        ]
+      },
+      {
+        "name": "Parquet • Front Sun Patch Bounce",
+        "type": "Rectangle",
+        "bake": "Baked",
+        "intensity": 1.73,
+        "bounceIntensity": 1.0,
+        "euler": "(294.00, 180.00, 0.00)",
+        "position": "(0.68, 0.43, 2.02)",
+        "rgb": [
+          1.0,
+          0.953,
+          0.88
+        ]
+      },
+      {
+        "name": "Parquet • Rear Sun Patch Bounce",
+        "type": "Rectangle",
+        "bake": "Baked",
+        "intensity": 0.96,
+        "bounceIntensity": 1.0,
+        "euler": "(296.05, 180.00, 0.00)",
+        "position": "(0.58, 0.12, -1.17)",
+        "rgb": [
+          1.0,
+          0.870588243,
+          0.7372549
+        ]
+      },
+      {
+        "name": "Ceiling • Diffuse Sky Bounce",
+        "type": "Rectangle",
+        "bake": "Baked",
+        "intensity": 1.55,
+        "bounceIntensity": 0.35,
+        "euler": "(90.00, 0.00, 0.00)",
+        "position": "(0.00, 3.12, 3.30)",
+        "rgb": [
+          1.0,
+          0.99,
+          0.975
+        ]
+      },
+      {
+        "name": "Rear Wall • Diffuse Room Bounce",
+        "type": "Rectangle",
+        "bake": "Baked",
+        "intensity": 1.5,
+        "bounceIntensity": 0.14,
+        "euler": "(0.00, 180.00, 0.00)",
+        "position": "(0.00, 2.02, 1.11)",
+        "rgb": [
+          1.0,
+          0.97,
+          0.925
+        ]
+      }
+    ],
+    "settings": "Assets/AfternoonStudy/Environment/EnvLighting.lighting",
+    "lightmapResolution": 14.0,
+    "lightmapMaxSize": 512,
+    "directSampleCount": 16,
+    "indirectSampleCount": 40,
+    "environmentSampleCount": 24,
+    "indirectScale": 2.18,
+    "albedoBoost": 1.25,
+    "mapper": "ProgressiveCPU",
+    "mode": "Single, Dual",
+    "lightmaps": [
+      {
+        "color": "Assets/AfternoonStudy/Environment/Lightmap-0_comp_light.exr",
+        "direction": "Assets/AfternoonStudy/Environment/Lightmap-0_comp_dir.png",
+        "sha256": "204f108e47796c6d1257a994cd9aa0ecb9ccc3cb94cfbf9a846c168fedb9fb30",
+        "width": 512
+      }
+    ],
+    "colorAtlasChanged": true,
+    "probeCount": 180,
+    "lightingData": "Assets/AfternoonStudy/Environment/LightingData.asset",
+    "assetSha256": "d774e8d0d3fea93391298c7af361a91a02d8d5df026b0a894d31d3cf929ff75a",
+    "bakeLog": [
+      "[PathTracer] Total bake time: 7.954356, raw bake time: 2.769525"
+    ],
+    "exteriorMeshes": 64,
+    "exteriorBakedMeshes": 64,
+    "exteriorRealtimeLights": 0,
+    "sky": "Assets/AfternoonStudy/Exterior/AfternoonSkyGI.mat",
+    "dome": "Assets/AfternoonStudy/Exterior/AfternoonSkyDome.mat",
+    "floorMaterial": "Assets/AfternoonStudy/Models/room_shell/Materials/Floor_Parquet.mat",
+    "floorMaterialSha256": "ed65e96d3bba1adc1d284e309841facc787be318c9a323c31d00af96190ee73b"
+  },
+  "savedSceneSha256": "27f0a7e60661f612df39bb44a50aa8034b364f35dc169434bb84d6572cdc8e7d",
+  "sceneMatchesSnapshot": true,
+  "layoutDecisionPending": false,
+  "userLayoutEdit": "user layout edit 2026-12-07",
+  "measurementFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/lighting_rebake-measurements-r00.json"
+}

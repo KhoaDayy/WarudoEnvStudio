@@ -1,0 +1,200 @@
+{
+  "stage": "assembly_exterior",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "no EnvironmentSettings component (Warudo: add it and 'Copy from current environment settings' before export)"
+  ],
+  "stats": {
+    "renderers": 133,
+    "staticRenderers": 130,
+    "triangles": 273767,
+    "vertices": 358939,
+    "materials": 70,
+    "textures": 172,
+    "textureMB": 377.1,
+    "shaders": {
+      "Standard": 61,
+      "AfternoonStudy/OldGlass": 2,
+      "AfternoonStudy/FoliageTwoSided": 4,
+      "AfternoonStudy/Exterior/ProceduralSky": 1,
+      "AfternoonStudy/AtmosphereParticles": 2
+    },
+    "lights": 7,
+    "realtimeOrMixedLights": 1,
+    "lightmaps": 1,
+    "directionalMode": "Single, Dual",
+    "lightmapper": "ProgressiveGPU",
+    "reflectionProbes": 1,
+    "lightProbeGroups": 1,
+    "prefabInstancesWithOverrides": 109,
+    "cameras": 0,
+    "fog": false,
+    "ambientMode": "Skybox",
+    "skybox": "AfternoonSkyGI",
+    "sceneDirty": false
+  },
+  "budget": {
+    "maxTris": 900000,
+    "maxMaterials": 120,
+    "maxRealtimeLights": 3,
+    "maxTexMB": 500,
+    "maxTexSize": 2048
+  },
+  "dependencyCheck": {
+    "assetCount": 480,
+    "sceneOutsideMod": [],
+    "shippedOutsideMod": [],
+    "builtIns": [],
+    "photoHdrPanoramas": []
+  },
+  "exterior": {
+    "triangles": 70298,
+    "domeTriangles": 768,
+    "trianglesIncludingDome": 71066,
+    "materials": [
+      "Assets/AfternoonStudy/Exterior/AfternoonSkyDome.mat",
+      "Assets/AfternoonStudy/Exterior/AfternoonSkyGI.mat",
+      "Assets/AfternoonStudy/Exterior/Materials/Bark.mat",
+      "Assets/AfternoonStudy/Exterior/Materials/Foliage.mat",
+      "Assets/AfternoonStudy/Exterior/Materials/Joinery.mat",
+      "Assets/AfternoonStudy/Exterior/Materials/Masonry.mat",
+      "Assets/AfternoonStudy/Exterior/Materials/Roof.mat",
+      "Assets/AfternoonStudy/Exterior/Materials/Street.mat"
+    ],
+    "materialCount": 8,
+    "shippedExteriorMaterialCount": 8,
+    "textures": [
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Bark_Albedo.png",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Bark_Normal.png",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Foliage_Albedo.png",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Joinery_Albedo.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Masonry_Albedo.png",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Masonry_Normal.png",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Roof_Albedo.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Roof_Normal.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Street_Albedo.png",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "path": "Assets/AfternoonStudy/Exterior/Textures/Street_Normal.png",
+        "width": 1024,
+        "height": 1024
+      }
+    ],
+    "staticRenderers": 64,
+    "uv2Meshes": 64,
+    "realtimeLights": 0,
+    "unityForward": "-Z; placement corrects yaw by 180 degrees",
+    "streamingAssets": 0,
+    "shaderErrors": [],
+    "previewLightsPresent": false
+  },
+  "acceptedBakeFingerprint": [
+    {
+      "file": "EnvLighting.lighting",
+      "sha256": "b64c9c1403bde2df27187000540abc3d8b0a48cef2c3e9515bc03dfedae6a138",
+      "unchanged": true
+    },
+    {
+      "file": "EnvLighting.lighting.meta",
+      "sha256": "3034602a34f2d6e9cfbf8252c8dbaf5d8bae68f7400e4ceef391a6c672843ea3",
+      "unchanged": true
+    },
+    {
+      "file": "LightingData.asset",
+      "sha256": "94b97c053bd7907aa178f102d3790aae2b235ff825bb006cb66310b03a187ef0",
+      "unchanged": true
+    },
+    {
+      "file": "LightingData.asset.meta",
+      "sha256": "008e090518bd734b0c4d8d968ec096a14a30390033fc856dbe062a5ff7f218a4",
+      "unchanged": true
+    },
+    {
+      "file": "Lightmap-0_comp_dir.png",
+      "sha256": "c6901a055d3d77320ec4655ae1c628fc1b68c0f5f9f45dc25c005dd547d83943",
+      "unchanged": true
+    },
+    {
+      "file": "Lightmap-0_comp_dir.png.meta",
+      "sha256": "83b2d68a45954ef14e155f34fde05b33a63ceec9c3749ceb0f86b04e64eefcad",
+      "unchanged": true
+    },
+    {
+      "file": "Lightmap-0_comp_light.exr",
+      "sha256": "99b06f4a8187fbe74c7e26ef0f3d5e8819a7b09bda038a798ec1576023dd127c",
+      "unchanged": true
+    },
+    {
+      "file": "Lightmap-0_comp_light.exr.meta",
+      "sha256": "2ac5febac58b86a37e82873596686d50faff2d03c0e2a58e17565d3a01e479bc",
+      "unchanged": true
+    },
+    {
+      "file": "ReflectionProbe-0.exr",
+      "sha256": "f9ed78e28c4873b317eb8892f6f1b98063af0f64e4a795d912f7e05a1a5263f1",
+      "unchanged": true
+    },
+    {
+      "file": "ReflectionProbe-0.exr.meta",
+      "sha256": "941c54e16c80c110da3b7ddf70f4238e6dc9d675cb335caba8d3fdcbf7307980",
+      "unchanged": true
+    },
+    {
+      "file": "ReflectionProbe-1.exr",
+      "sha256": "e22bd40537542d55e0fb3be8c1ea7aa25ac4b9cfd1a6b270c512b3b5dd4db86c",
+      "unchanged": true
+    },
+    {
+      "file": "ReflectionProbe-1.exr.meta",
+      "sha256": "00c4545342b265962ba08e555c3f35ce82c76c6d5f6886547319cb212bf7cc7e",
+      "unchanged": true
+    },
+    {
+      "file": "SkyDome.asset",
+      "sha256": "7836893e9265bef059f72c817813697d5c428270f7cd191f6dbdf252a65c7955",
+      "unchanged": true
+    },
+    {
+      "file": "SkyDome.asset.meta",
+      "sha256": "f918ee3f0652fbd6225ff0e2a87bde1a37a4aa653e37a422933dbe52988e92ea",
+      "unchanged": true
+    }
+  ],
+  "savedRoundSceneSha256": "dcbf7d3bb787a5a2890863f8c009169d8874a42fe9f278a3f78ec6fb0523e459"
+}

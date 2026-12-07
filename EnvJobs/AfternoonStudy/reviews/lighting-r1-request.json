@@ -1,0 +1,289 @@
+{
+  "envName": "AfternoonStudy",
+  "stage": "lighting",
+  "round": 1,
+  "profile": "standard",
+  "passScore": 7.5,
+  "fixRoundLimit": 2,
+  "producer": {
+    "projectId": "warudoenvstudio",
+    "sessionId": "warudoenvstudio-13",
+    "agent": "codex",
+    "accountIdentity": "Resolve assigned account from the producer session at review dispatch"
+  },
+  "snapshot": "lighting-r01",
+  "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-r01.unity",
+  "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-r01_assets/manifest.json",
+  "beforeStageSnapshot": "lighting-pre",
+  "beforeStageSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-pre.unity",
+  "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-pre_assets/manifest.json",
+  "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": false,
+    "neutralFill": false,
+    "avatarProxy": true,
+    "exposureEV": 0,
+    "toneMapping": "none",
+    "renderMode": "Built-in RP linear color space, fixed sRGB ARGB32 capture, 4x MSAA",
+    "lightingMode": "live scene lighting and baked data",
+    "avatar": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "headingY": 0,
+      "proxy": "1.60 m neutral Standard-material capsule"
+    },
+    "viewRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+    "viewOrder": [
+      "warudo_front",
+      "warudo_wide",
+      "warudo_left",
+      "warudo_right",
+      "est_nook",
+      "est_desk",
+      "top"
+    ],
+    "poses": {
+      "warudo_front": {
+        "position": [
+          0,
+          1.35,
+          2.6
+        ],
+        "lookAt": [
+          0,
+          0.85,
+          0
+        ],
+        "fov": 42
+      },
+      "warudo_wide": {
+        "position": [
+          0,
+          1.7,
+          5.5
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 50
+      },
+      "warudo_left": {
+        "position": [
+          -1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "warudo_right": {
+        "position": [
+          1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "est_nook": {
+        "position": [
+          2.45,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          -1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "est_desk": {
+        "position": [
+          -2.55,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "top": {
+        "position": [
+          0,
+          3.32,
+          2
+        ],
+        "lookAt": [
+          0,
+          0,
+          2
+        ],
+        "fov": 102,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "vfxTimeSeconds": 0
+  },
+  "captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/top.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r01/manifest.json"
+  },
+  "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/lighting-r01.json",
+  "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+  "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+  "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+  "issueLedger": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/issue_ledger.json",
+  "previousStageFinal": {
+    "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/shaders-r1-codex.json"
+  },
+  "reviewOutput": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r1-codex.json",
+  "measurements": {
+    "targets": {
+      "frameMean": [
+        0.3,
+        0.5
+      ],
+      "clippedFractionMax": 0.02,
+      "faceMedian": [
+        0.4,
+        0.6
+      ],
+      "keyToFillRatio": 2
+    },
+    "faceMethod": "Fixed ellipse projected from the 1.415 m face height. The separate comparison disables only the realtime avatar key and holds all baked lighting and camera conditions fixed. Key to fill is median linear on-minus-fill divided by median linear fill.",
+    "face": [
+      {
+        "view": "warudo_front",
+        "faceMedian": 0.5898,
+        "fillOnlyMedian": 0.3624,
+        "faceSamples": 2080,
+        "linearKeyToFill": 1.839,
+        "linearLitToFill": 2.839,
+        "region": {
+          "x": 640,
+          "yBottom": 565.9189,
+          "rx": 24.52243,
+          "ry": 26.9746742
+        }
+      },
+      {
+        "view": "warudo_wide",
+        "faceMedian": 0.5934,
+        "fillOnlyMedian": 0.3624,
+        "faceSamples": 294,
+        "linearKeyToFill": 1.878,
+        "linearLitToFill": 2.878,
+        "region": {
+          "x": 640,
+          "yBottom": 403.112579,
+          "rx": 9.305724,
+          "ry": 10.2362967
+        }
+      },
+      {
+        "view": "warudo_left",
+        "faceMedian": 0.5906,
+        "fillOnlyMedian": 0.3545,
+        "faceSamples": 1154,
+        "linearKeyToFill": 1.982,
+        "linearLitToFill": 2.982,
+        "region": {
+          "x": 640,
+          "yBottom": 444.402374,
+          "rx": 18.3050766,
+          "ry": 20.1355839
+        }
+      },
+      {
+        "view": "warudo_right",
+        "faceMedian": 0.5584,
+        "fillOnlyMedian": 0.3624,
+        "faceSamples": 1154,
+        "linearKeyToFill": 1.52,
+        "linearLitToFill": 2.52,
+        "region": {
+          "x": 639.999939,
+          "yBottom": 444.402374,
+          "rx": 18.3050766,
+          "ry": 20.1355839
+        }
+      }
+    ],
+    "fillComparisonManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_diagnostic/r12/manifest.json"
+  },
+  "production": {
+    "bake": "Fresh Progressive GPU directional bake at 512 px. 180 baked probes and baked box-projected reflection. Final bake logs UV overlap on 21 objects and no new out-of-memory or device-loss lines.",
+    "sourceHDRI": {
+      "name": "Palermo Park",
+      "creator": "Andreas Mischok",
+      "license": "CC0",
+      "page": "https://polyhaven.com/a/palermo_park",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/palermo_park_2k.hdr",
+      "sha256": "5D6A64CF18B1C1E201161B2F89275D6E5AE484A55D4085C4F1330D03C3F1830C"
+    },
+    "globalSettingsTouched": [],
+    "description": [
+      "Baked west-window sun at Euler(18, 96, 0), intensity 1.6, warm 3800 K reference color encoded in RGB with the project's existing Kelvin conversion switch disabled. Baked desk and floor practicals. Local shadowless avatar bounce is the only realtime light.",
+      "Added window skylight and parquet bounce with baked area sources. Two window-1 exterior shadow casters cover the sideboard lid and front-framing rays. RoomShell shadow casting was restored.",
+      "The custom Built-in RP mod-local dome uses the original HDR panorama. The same texture is sampled through a scene-local panoramic material for the light bake."
+    ]
+  },
+  "beforeRoundSnapshot": "lighting-r01-pre",
+  "beforeRoundSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-r01-pre.unity",
+  "assetBackupBeforeRound": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-r01-pre_assets/manifest.json",
+  "previousRound": {
+    "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r0-request.json",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r0-codex.json",
+    "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r00",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r00/manifest.json"
+  },
+  "blockingFixes": [
+    {
+      "id": "L002",
+      "changes": "Retuned the shadowless realtime bounce to 1.92 and aimed at 1.43 m. Scaled all nine SH coefficients per channel on twelve avatar-core baked probes by 0.2835, stored in LightingData.asset. The center group covers x ±0.45, y [0.96,1.48,1.89], z ±0.44. A later rebake regenerates the coefficients and needs the same calibration reapplied."
+    },
+    {
+      "id": "L003",
+      "changes": "Raised baking-only HDRI exposure to 2.19 and scene LightingSettings indirect scale to 2.18. Re-aimed and retuned the two existing parquet-bounce areas and adjusted the window skylight. Used an interior probe anchor on the door to control clipped highlights. The dome stays in the mod and renders after Unity's scene skybox, with its exterior display exposure set independently."
+    },
+    {
+      "id": "L004",
+      "changes": "A sun-disabled bake removes the lower desk-side shelf highlight. The added upper window-1 reveal shadow caster covers the ray envelope of that shelf and its adjacent probes. The sun direction and window-2 shaft use the existing rig.",
+      "diagnostic": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_sun_isolation/r01/manifest.json"
+    }
+  ]
+}

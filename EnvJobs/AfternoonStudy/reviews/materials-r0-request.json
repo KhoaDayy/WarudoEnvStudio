@@ -1,0 +1,64 @@
+{
+ "envName": "AfternoonStudy",
+ "stage": "materials",
+ "round": 0,
+ "profile": "standard",
+ "passScore": 7.5,
+ "snapshot": "materials-r00",
+ "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/materials-r00.unity",
+ "captures": {
+  "views": [
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/warudo_front.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/warudo_wide.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/warudo_left.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/warudo_right.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/est_nook.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/est_desk.png",
+   "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/top.png"
+  ],
+  "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/sheet.png",
+  "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/sheet_gray.png",
+  "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/compare.png",
+  "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r00/manifest.json"
+ },
+ "previousStageFinal": {
+  "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02",
+  "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly-r2-codex.json"
+ },
+ "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/materials-r00.json",
+ "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+ "referenceBoardGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board_gray.png",
+ "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+ "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+ "measurements": {
+  "before": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/materials-inventory-pre.txt",
+  "beforeGloss": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/materials-gloss-pre.txt",
+  "beforeSurfaceAlbedo": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/materials-surface-albedo-pre.txt",
+  "afterSurface": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/runs/materials-surface-r00.txt",
+  "note": "surface values = texture sampled at each triangle's UV, area-weighted, times _Color (sRGB luminance L; smoothness and metallic from the MS map). Texture-wide means are misleading for atlases with empty space."
+ },
+ "captureRig": "neutralLight + NEW opt-in neutralFill (Assets/EnvHarness/Editor/EnvCapture.cs): adds a weak (0.35) shadowless upward directional so down-facing surfaces (ceiling, undersides) show albedo instead of only the default-skybox ambient ground colour. Assembly captures used neutralLight only, so ceiling/underside brightness is not directly comparable with assembly r02. warudo_front override unchanged.",
+ "changes": [
+  "PBR fixes (new *_MS_fix.png maps next to the originals, originals untouched): reading_armchair_upholstery and reading_armchair_frame were metallic 1.0 -> 0 (leather 0.40, frame 0.50 smoothness); metallic removed from book paper (smooth 0.25), canvas (3 materials, 0.36), potted_plant_01/02 leaves (0.45/0.40); throw_knit metallic 0.35 -> 0.",
+  "Smoothness to art-bible classes (surface values): ivory satin paint door_paint 0.42, Window_Paint 0.42; walnut: GothicCommode_01 (sideboard) 0.64 -> 0.44 (sideboard lid highlight carry-over), bookcase 0.21 -> 0.44, side table 0.46; aged brass metallic 1 at 0.57-0.60: door_brass (was 1.0), lamp_brass, writing_desk_brass, fl_brass, desk_globe_brass, curtains_brass.",
+  "Albedo grades via _Color: Trim_Ivory 0.87 -> 0.84 (cap 0.86); GothicCommode_01 #41200E L0.15 -> #482A15 L0.18 (toward walnut #4B3022, less red); round_wooden_table_01 #3B180D L0.12 -> #4A2314 L0.17; potted_plant_02_leaves 0.47 -> 0.41 (foliage 0.22-0.42); picture frame tint neutralised.",
+  "Wall_Plaster normal strength 1.0 -> 0.7 (rule: plaster 0.6-0.8).",
+  "Throw weave carry-over: ThrowFolded now uses new throw_knit material (Poly Haven knitted_fleece CC0, 1k, tiling 4 = 0.3 m per tile on the 1.2 m throw UVs, rust tint -> surface #774229 L0.30, normal 1.3, smoothness 0.10).",
+  "Ceiling carry-over: Ceiling_Ivory surface albedo measures #DFD5BE L0.84 (target #E4D9C3, 0.72-0.86) before and after this stage, so no material change; the brown in assembly captures came from the down-facing ceiling being lit only by default-skybox ambient. neutralFill shows it under neutral light; final check is under the bake."
+ ],
+ "newAssets": [
+  "Assets/AfternoonStudy/Materials/throw_knit.mat",
+  "Assets/AfternoonStudy/Textures/throw_knit/* (knitted_fleece maps + throw_knit_MS_fix.png)",
+  "Assets/AfternoonStudy/Models/*/Textures/*_MS_fix.png (16 maps)"
+ ],
+ "snapshotLimitation": "env_harness snapshots store the scene only; material asset edits are not in snapshots. Rollback data: original MS maps untouched, original values in runs/materials-inventory-pre.txt.",
+ "carriedToLaterStages": [
+  "shaders: mantel_clock_01_glass surface albedo #000000 (opaque black glass over the dial) -> glass shader",
+  "shaders: window glass",
+  "lighting: proxy face dim + shadow on rug; sky dome; ceiling vs cornice under bake",
+  "export: EnvironmentSettings",
+  "assembly residual minors (book-row repetition, window-1 sliver, floor stack at warudo_front edge, brass vase/reading glasses not sourced)"
+ ],
+ "stageSpec": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/stages.md#6-materials",
+ "rubric": "C:/Users/Hasukatsu/.claude/skills/warudo-env-production/references/review-rubric.md"
+}

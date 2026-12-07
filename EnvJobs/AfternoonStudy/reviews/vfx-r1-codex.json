@@ -1,0 +1,107 @@
+{
+  "pass": true,
+  "score": 8.3,
+  "verdict": "PASS",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.7,
+      "note": "The sage panel between the walnut bookcases leaves room for the proxy’s head and shoulders in warudo_front, in line with reference tile 04. The center rug and standing area remain readable in top. The Window 1 bounds project outside the front frame, and the head, shoulders and surrounding plaster are pixel-identical to the matched baseline in all three motion samples."
+    },
+    {
+      "name": "lighting",
+      "score": 8.2,
+      "note": "The raking parquet band in est_nook, the bright casements in warudo_wide and the ivory ceiling falloff in sheet_gray preserve the afternoon value structure of reference tiles 01 and 05. The captures match both baselines for all seven camera poses, 1280×720 resolution and EV 0. The lighting audit is identical to VFX r00 and lighting r02."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.5,
+      "note": "Warm dust at the casements in est_nook and warudo_wide sits within the honey-oak, ivory and sage palette of tile 10. The cool-neutral teacup steam in warudo_right remains subordinate to the cognac chair and the bright window."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.6,
+      "note": "The proxy cap and its plain sage backdrop remain the focus in warudo_front at 6, 7 and 8.25 s. The remaining far-right motion against the low book stack stays well below shoulder height, and the nook steam and Window 1 motes frame opposite ends of the casement in warudo_right."
+    },
+    {
+      "name": "material_quality",
+      "score": 8.3,
+      "note": "Up from 7.5 because dust and steam now bind the mod-local Built-in RP shader. In warudo_right the steam still blends over the glass and chair without visible sorting jumps. In sheet_gray the sideboard, wall and rug retain the same material separation. The matched views show zero new pink or black rendering, z-fighting, detached props or intersections. Frame maxima are blackFrac 0.014, clippedFrac 0.011 and magentaFrac 0."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.8,
+      "note": "Up from 6.1 because the upper reading-nook shaft now carries fine, faint motes in est_nook and warudo_wide, alongside the nearer Window 2 dust. Across the three motion samples their small shifts read as drift, with feathered edges and sparse visible coverage that stays clear of the front portrait. The separated teacup curls in est_desk are unchanged. Motion assessment is limited to the three captured instants."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 8,
+      "note": "Up from 6.3 because both shafts now support the quiet reading-break story around the armchair and tea table in est_nook and warudo_right. On matched stills, changes above one RGB channel level occupy at most 952 pixels versus lighting r02 and 977 versus VFX r00 per 921,600-pixel frame, localized to particle footprints. The samples show 24, 24 and 26 live dust-plus-steam particles across the two effects, the same totals as r00. The audit records zero errors, zero post volumes, 203,469/900,000 triangles, 64/120 materials, 457.1/500 MB of texture memory and 1/3 realtime or mixed lights. The current evidence establishes sampled density and editor rendering. Warudo runtime is a separate export check."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "Warudo environment settings",
+      "view": "audit / warudo_wide",
+      "evidence": "The r01 audit still reports the missing EnvironmentSettings component. The wide capture shows the editor-lit room and its window sky.",
+      "root_cause": "Export/Warudo. The scene lacks the EnvironmentSettings component required by the export checklist.",
+      "owner_stage": "export",
+      "blocking": false,
+      "fix": "Add EnvironmentSettings before export and use Copy from current environment settings."
+    },
+    {
+      "severity": "minor",
+      "area": "Teacup steam silhouette",
+      "view": "est_desk / warudo_right and est_nook at 6, 7 and 8.25 s",
+      "evidence": "Several separated curls still rise past the armchair back in est_desk. The warudo_right plume region is pixel-identical to the previous round at all three times, with the same 8, 8 and 9 live steam particles. It stays to the side of the avatar.",
+      "root_cause": "Post/VFX. The prior review traced the separated rising sprites to the cone emitter’s 2.65–4.1 s lifetime. The matched plume and live counts show the same behavior in r01.",
+      "owner_stage": "vfx",
+      "blocking": false,
+      "fix": "Shorten the steam lifetime and fade the rising sprites sooner so the plume reads as one short wisp near the cup."
+    }
+  ],
+  "issue_checks": [
+    {
+      "id": "L006",
+      "area": "Dust coverage and shaft edges",
+      "status": "resolved",
+      "root_cause": "Post/VFX. Round zero supplied only the Window 2 spawn region and used age-based fading alone. Round one adds a Window 1 region and attenuates dust opacity against both shaft boundaries.",
+      "owner_stage": "vfx",
+      "blocking": false,
+      "evidence": "Matched views show a few new warm pixels near the upper Window 1 casement in est_nook, est_desk and warudo_wide, matching the projected Window 1 bounds and separated from the lower teacup plume. The 6/7/8.25 s samples record 5/3/2 active Window 1 motes, including 3/3/2 partially faded, and 6/9/11 active Window 2 motes. The shader feathers both projected volumes to zero at their boundaries. Window 1 positions remain over 2 m laterally from avatar center and project above and right of warudo_front. All three front samples have zero changed pixels in the head-and-shoulder region, including its plaster backdrop."
+    },
+    {
+      "id": "L007",
+      "area": "Particle shader dependency",
+      "status": "resolved",
+      "root_cause": "Shader dependency. Both materials previously pointed to the built-in legacy particle shader and now share a shader asset inside the mod.",
+      "owner_stage": "vfx",
+      "blocking": false,
+      "evidence": "DustMote.mat and TeaSteam.mat use shader fileID 4800000 and GUID 03c9e206a1c95014e84484ea243824f4, matching AtmosphereParticles.shader.meta under Assets/AfternoonStudy/Shaders. Both texture GUIDs also resolve under Assets/AfternoonStudy/VFX. The shader preserves vertex color and depth-tested alpha blending, and the materials retain separate dust and steam queues. The recursive audit lists two AfternoonStudy/AtmosphereParticles bindings and empty sceneOutsideMod and outsideMod arrays. Dust and steam render in the matched captures."
+    },
+    {
+      "area": "Teacup steam silhouette",
+      "status": "unresolved",
+      "root_cause": "Post/VFX. The existing emitter lifetime leaves separated rising sprites.",
+      "owner_stage": "vfx",
+      "blocking": false,
+      "evidence": "The plume still separates into several curls in est_desk. The three matched warudo_right plume crops are pixel-identical to r00."
+    },
+    {
+      "id": "L008",
+      "area": "Warudo environment settings",
+      "status": "unresolved",
+      "disposition": "deferred",
+      "root_cause": "Export/Warudo. The required EnvironmentSettings component is absent.",
+      "owner_stage": "export",
+      "blocking": false,
+      "evidence": "The r01 audit repeats the EnvironmentSettings warning, with zero audit errors."
+    }
+  ],
+  "deferred_summary": {
+    "export": [
+      "L008. Add EnvironmentSettings and copy the current environment settings before export."
+    ]
+  }
+}

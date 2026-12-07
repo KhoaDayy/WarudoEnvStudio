@@ -1,0 +1,373 @@
+{
+  "envName": "AfternoonStudy",
+  "stage": "vfx",
+  "round": 1,
+  "profile": "standard",
+  "passScore": 7.5,
+  "producer": {
+    "projectId": "warudoenvstudio",
+    "sessionId": "warudoenvstudio-13",
+    "agent": "codex",
+    "accountIdentity": "Resolve assigned account from the producer session at review dispatch"
+  },
+  "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": false,
+    "neutralFill": false,
+    "avatarProxy": true,
+    "exposureEV": 0,
+    "toneMapping": "none",
+    "renderMode": "Built-in RP linear color space, fixed sRGB ARGB32 capture, 4x MSAA",
+    "lightingMode": "live scene lighting and baked data",
+    "avatar": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "headingY": 0,
+      "proxy": "1.60 m neutral Standard-material capsule"
+    },
+    "viewRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+    "viewOrder": [
+      "warudo_front",
+      "warudo_wide",
+      "warudo_left",
+      "warudo_right",
+      "est_nook",
+      "est_desk",
+      "top"
+    ],
+    "poses": {
+      "warudo_front": {
+        "position": [
+          0,
+          1.35,
+          2.6
+        ],
+        "lookAt": [
+          0,
+          0.85,
+          0
+        ],
+        "fov": 42
+      },
+      "warudo_wide": {
+        "position": [
+          0,
+          1.7,
+          5.5
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 50
+      },
+      "warudo_left": {
+        "position": [
+          -1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "warudo_right": {
+        "position": [
+          1.83544,
+          1.5,
+          2.62129
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 45
+      },
+      "est_nook": {
+        "position": [
+          2.45,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          -1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "est_desk": {
+        "position": [
+          -2.55,
+          2.1,
+          5.5
+        ],
+        "lookAt": [
+          1.7,
+          0.9,
+          -0.6
+        ],
+        "fov": 62
+      },
+      "top": {
+        "position": [
+          0,
+          3.32,
+          2
+        ],
+        "lookAt": [
+          0,
+          0,
+          2
+        ],
+        "fov": 102,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "vfxTimeSeconds": 0
+  },
+  "captures": {
+    "views": [
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_front.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_wide.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_left.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/warudo_right.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/est_nook.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/est_desk.png",
+      "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/top.png"
+    ],
+    "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/sheet.png",
+    "sheetGray": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/sheet_gray.png",
+    "compare": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/compare.png",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01/manifest.json"
+  },
+  "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/vfx-r01.json",
+  "snapshot": "vfx-r01",
+  "snapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-r01.unity",
+  "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-r01_assets/manifest.json",
+  "beforeStageSnapshot": "vfx-pre",
+  "beforeStageSnapshotFile": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-pre.unity",
+  "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-pre_assets/manifest.json",
+  "reviewOutput": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/vfx-r1-codex.json",
+  "referenceBoard": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/reference_board.png",
+  "artBible": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/art_bible.md",
+  "style": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/art/style.json",
+  "issueLedger": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/issue_ledger.json",
+  "previousStageFinal": {
+    "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r2-request.json",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r2-codex.json",
+    "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r02",
+    "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r02/manifest.json"
+  },
+  "vfxSampling": {
+    "frameZero": "7.0 seconds of deterministic particle preroll and the same capture index, pose, resolution and EV as VFX r00.",
+    "motionEvidence": [
+      {
+        "simSeconds": 6,
+        "views": [
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r00/warudo_right.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r00/est_nook.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r00/warudo_front.png"
+        ],
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r00/sheet.png",
+        "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r00/manifest.json"
+      },
+      {
+        "simSeconds": 7,
+        "views": [
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r01/warudo_right.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r01/est_nook.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r01/warudo_front.png"
+        ],
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r01/sheet.png",
+        "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r01/manifest.json"
+      },
+      {
+        "simSeconds": 8.25,
+        "views": [
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r02/warudo_right.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r02/est_nook.png",
+          "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r02/warudo_front.png"
+        ],
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r02/sheet.png",
+        "manifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r02/manifest.json"
+      }
+    ],
+    "shaftCountsAndBounds": [
+      {
+        "time": 6,
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r00/sheet.png",
+        "window1": {
+          "count": 10,
+          "active": 5,
+          "partiallyFaded": 3,
+          "outside": 4,
+          "xRange": [
+            -2.833332,
+            -2.12347364
+          ],
+          "yRange": [
+            2.35433841,
+            2.67844558
+          ],
+          "zRange": [
+            -0.410766751,
+            -0.247464627
+          ]
+        },
+        "window2": {
+          "count": 6,
+          "active": 6,
+          "partiallyFaded": 4,
+          "outside": 0,
+          "xRange": [
+            -2.215059,
+            -0.7938506
+          ],
+          "yRange": [
+            0.72665447,
+            1.58490169
+          ],
+          "zRange": [
+            1.96178627,
+            2.35397339
+          ]
+        },
+        "steam": 8
+      },
+      {
+        "time": 7,
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r01/sheet.png",
+        "window1": {
+          "count": 7,
+          "active": 3,
+          "partiallyFaded": 3,
+          "outside": 3,
+          "xRange": [
+            -2.798991,
+            -2.077135
+          ],
+          "yRange": [
+            2.3776648,
+            2.685893
+          ],
+          "zRange": [
+            -0.403502166,
+            -0.295676023
+          ]
+        },
+        "window2": {
+          "count": 9,
+          "active": 9,
+          "partiallyFaded": 5,
+          "outside": 0,
+          "xRange": [
+            -2.2303133,
+            -0.8155164
+          ],
+          "yRange": [
+            0.7206513,
+            1.594672
+          ],
+          "zRange": [
+            1.86302018,
+            2.51828361
+          ]
+        },
+        "steam": 8
+      },
+      {
+        "time": 8.25,
+        "sheet": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx_motion_r01_verified/r02/sheet.png",
+        "window1": {
+          "count": 6,
+          "active": 2,
+          "partiallyFaded": 2,
+          "outside": 4,
+          "xRange": [
+            -2.75637937,
+            -2.32087851
+          ],
+          "yRange": [
+            2.38409114,
+            2.68815255
+          ],
+          "zRange": [
+            -0.41176644,
+            -0.275474042
+          ]
+        },
+        "window2": {
+          "count": 11,
+          "active": 11,
+          "partiallyFaded": 7,
+          "outside": 0,
+          "xRange": [
+            -2.248459,
+            -0.7292567
+          ],
+          "yRange": [
+            0.7104837,
+            1.610765
+          ],
+          "zRange": [
+            1.83018148,
+            2.50607729
+          ]
+        },
+        "steam": 9
+      }
+    ]
+  },
+  "changes": [
+    "One dust emitter uses a vertex-only spawn selection from a non-rendered mesh with 18 Window 1 and 36 Window 2 seed positions. The alpha feather projects particles against the two window-shaft extents using the baked sun slope.",
+    "Both materials directly reference the mod-local Built-in RP AfternoonStudy atmosphere shader. It preserves vertex color, alpha blend, depth testing, and queues 3001 and 3002. Only dust enables the spatial feather."
+  ],
+  "globalSettingsTouched": [],
+  "beforeRoundSnapshot": "vfx-r01-pre",
+  "assetBackupBeforeRound": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-r01-pre_assets/manifest.json",
+  "previousRound": {
+    "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/vfx-r0-request.json",
+    "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/vfx-r0-codex.json",
+    "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r00"
+  },
+  "blockingFixes": [
+    {
+      "id": "L006",
+      "changes": "One dust emitter uses a vertex-only spawn selection from a non-rendered mesh with 18 Window 1 and 36 Window 2 seed positions. The alpha feather projects particles against the two window-shaft extents using the baked sun slope."
+    },
+    {
+      "id": "L007",
+      "changes": "Both materials directly reference the mod-local Built-in RP AfternoonStudy atmosphere shader. It preserves vertex color, alpha blend, depth testing, and queues 3001 and 3002. Only dust enables the spatial feather."
+    }
+  ],
+  "materialBindings": [
+    {
+      "material": "Assets/AfternoonStudy/VFX/DustMote.mat",
+      "shader": "Assets/AfternoonStudy/Shaders/AtmosphereParticles.shader",
+      "texture": "Assets/AfternoonStudy/VFX/DustMote.png",
+      "queue": 3001,
+      "fade": 1
+    },
+    {
+      "material": "Assets/AfternoonStudy/VFX/TeaSteam.mat",
+      "shader": "Assets/AfternoonStudy/Shaders/AtmosphereParticles.shader",
+      "texture": "Assets/AfternoonStudy/VFX/TeaSteam.png",
+      "queue": 3002,
+      "fade": 0
+    }
+  ]
+}

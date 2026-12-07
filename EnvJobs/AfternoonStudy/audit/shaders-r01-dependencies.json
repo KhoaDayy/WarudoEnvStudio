@@ -1,0 +1,10 @@
+{
+  "scene": "Assets/AfternoonStudy/Environment.unity",
+  "sceneDependencyCount": 298,
+  "sceneDepsOutsideMod": [],
+  "modAssetsScanned": 437,
+  "outsideDependencies": [],
+  "sceneObjectRefsBuiltinOrOutside": [],
+  "renderSettingsSkybox": "Resources/unity_builtin_extra :: Default-Skybox",
+  "lightingSettings": "none (assigned in lighting stage)"
+}

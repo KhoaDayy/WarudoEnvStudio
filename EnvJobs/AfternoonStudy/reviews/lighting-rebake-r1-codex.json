@@ -1,0 +1,69 @@
+{
+  "pass": true,
+  "score": 8.13,
+  "verdict": "PASS",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.2,
+      "note": "L013 resolved for the current proxy. In warudo_front the raised, smaller Painting_High leaves about 42 px of olive plaster between its lower edge and the capsule crown at 1280 x 720. The front and oblique head zones read cleanly in color and grayscale, and the rug still centers the proxy between desk and nook in warudo_wide. Clearance is provisional pending the real-avatar reference. The assembly placement fix leaves the lighting-stage composition score at 8.2."
+    },
+    {
+      "name": "lighting",
+      "score": 8.2,
+      "note": "Raised from 7.0 because the competing Ceiling Diffuse Sky Bounce band recedes in warudo_wide, est_nook and est_desk, resolving L005. With matching 1280 x 720 poses, EV 0 and baked-light capture settings, the seven room means are 0.323-0.401. Matched proxy-face ellipse medians in front/wide/left/right are 0.527/0.525/0.525/0.522, all in 0.40-0.60. The desk and reading lamps remain local, the front face and lower desk-side shelves stay clear of direct light, and top retains the raking parquet stripe. The ceiling and wall junctions show no material new leaks, seams, blotches or bake noise."
+    },
+    {
+      "name": "color_harmony",
+      "score": 8.5,
+      "note": "L011 remains resolved. The shaded parquet in the same top (480,130)-(760,220) and est_nook (960,560)-(1100,650) boxes retains median RGB #975D32 and #935B32, hues 25.5 and 25.4 degrees, with every sampled pixel in the same warm 18-42 degree band as r00. The floor reads as honey oak beside the olive wall in warudo_wide and warudo_front, consistent with the board."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.1,
+      "note": "Raised from 7.1 for the L005 fix. In warudo_wide the documented central ceiling box (470,0)-(775,42) falls from 0.843 to 0.590 mean display luma. The sky strip (1052,119)-(1064,157) holds at 0.784 and the parquet stripe (470,643)-(815,710) reaches 0.646 at p99, up from 0.637. In est_nook and est_desk, matched ceiling boxes (260,67)-(490,111) and (720,96)-(955,142) fall from 0.797/0.745 to 0.580/0.563. The paired parquet stripe boxes (370,572)-(625,625) and (553,517)-(685,587) reach r01 p99 of 0.636/0.660. The near casement highlights in est_nook and the lit window-side edge in est_desk also sit above the sampled ceiling means. The grayscale sheet puts the windows, raking floor strikes and desk-side skirting ahead of the ceiling. The original r00 verdict records coordinates for the wide ceiling only, so the other visible regions use the same newly documented boxes in both rounds."
+    },
+    {
+      "name": "material_quality",
+      "score": 8,
+      "note": "The requested curtain continuity fix is resolved in the captures. The near radiator hems in est_nook, the nook hem by the tea table in warudo_right and the fabric ends in top now read as solid folds without the r00 strips of exposed skirting. Sideboard grain and herringbone remain legible, with no new visible z-fighting, floating, interpenetration, stretching or geometry clipping. The newest layout audit has zero errors, no outside-mod dependencies, one lightmap set with a direction map, and 273,181 triangles, 70 materials, 377.1 MB of textures and one realtime or mixed light against limits of 900,000, 120, 500 MB and three. The EnvironmentSettings warning remains an export item."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.9,
+      "note": "The warm floor strike and modest lamp pools in est_nook retain the board's late-afternoon study mood. The r01 exterior_overview mean is 0.488 versus 0.323-0.401 indoors, with a pale sky, legible facade recesses and shaded linden through warudo_right and both casement close-ups. Final-lit manifest maxima for blackFrac/clippedFrac/magentaFrac are 0.008/0.003/0.000. The t=0 stills cannot verify dust timing or shaft-edge fade."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 8,
+      "note": "The olive plaster, warm oak, shaded sideboard and local practicals in warudo_wide remain coherent with the reference study. The cream and ochre exterior seen through est_nook retains its depth and soft late sun. The same small pilaster-foot accents remain in exterior_overview. The audit retains the mod-local procedural sky, 64 baked exterior renderers and zero exterior realtime lights."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "Right-view face key:fill (L002)",
+      "view": "warudo_right",
+      "evidence": "Partially resolved. The same (640,288) ellipse with radii (36,40) gives face median 0.522 and linear key:fill 1.73:1 by ROI means, compared with 0.519 and 1.71:1 in r00. The capsule gradient stays soft and readable, with a little less contrast than the roughly 2:1 target.",
+      "root_cause": "Light/sky/GI. The paired fill-only capture isolates the avatar bounce contribution on the same unchanged proxy region. The right-view contribution remains slightly weaker relative to fill.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "If refining this view, nudge the existing avatar bounce slightly toward the right-view face and recheck the four paired face samples."
+    },
+    {
+      "severity": "minor",
+      "area": "Repeated warm pilaster-foot accents",
+      "view": "exterior_overview / est_nook",
+      "evidence": "Unresolved and consistent with r00. Narrow warm tails rise from the same ochre and cream pilaster feet in the matched overview and grayscale sheet. They remain localized beside the window openings.",
+      "root_cause": "Light/sky/GI. The repeated gradient starts at ledge contacts and remains in grayscale. The audit shows all exterior renderers baked and zero exterior realtime lights, consistent with local baked bounce or chart bleed.",
+      "owner_stage": "lighting",
+      "blocking": false,
+      "fix": "Inspect one pilaster-to-ledge bake chart and increase chart separation only if the bright tail follows its border."
+    }
+  ],
+  "deferred_summary": {
+    "export": [
+      "L008 remains deferred. The layout audit reports that EnvironmentSettings is absent. Add it and copy the environment settings before export. The editor capture shows the mod-local sky dome through the casement."
+    ]
+  }
+}

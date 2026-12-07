@@ -1,0 +1,1359 @@
+{
+ "job": {
+  "status": "accepted",
+  "acceptedAt": "2026-12-07",
+  "acceptedBy": "final holistic independent review PASS 8.24; no blocking ledger items"
+ },
+ "envName": "AfternoonStudy",
+ "profile": {
+  "name": "standard",
+  "rounds": 2,
+  "reviewers": [
+   "art",
+   "tech"
+  ],
+  "passScore": 7.5,
+  "capture": [
+   1280,
+   720
+  ],
+  "candidates": 5,
+  "texProp": 1024,
+  "texHero": 2048,
+  "budget": {
+   "maxTris": 900000,
+   "maxMaterials": 120,
+   "maxTextureMB": 500,
+   "maxRealtimeLights": 3,
+   "maxTextureSize": 2048
+  }
+ },
+ "brief": "Cozy afternoon study / reading room in an old European townhouse: warm late-afternoon sun through tall windows, worn wooden floor, bookshelves, a reading armchair, a writing desk with a lamp, house plants and small personal clutter. Calm, inviting, photoreal; a VTuber talk-stream background with a clear, softly lit area where the avatar stands.",
+ "project": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio",
+ "startedAt": "2026-12-05T20:51:28.769Z",
+ "updatedAt": "2026-12-06T22:38:40.981309Z",
+ "stages": {
+  "art_direction": {
+   "status": "passed",
+   "finalScore": 7.85,
+   "bestRound": 1,
+   "rounds": 2,
+   "snapshot": "ckpt-art_direction",
+   "unresolved": [
+    {
+     "severity": "major",
+     "area": "composition",
+     "view": "warudo_left / warudo_right",
+     "evidence": "Bookcases at x +-1.75 sit directly behind the head in both side camera framings (silhouette spans about x 0.8..1.5), against art_bible section 9.",
+     "fix": "Move bookcase centres to x +-2.4 (or narrow to 0.9 m at +-2.5) in art_bible section 7, style.json and asset_plan.bookcase_tall; add head-band back-wall rule (x +-0.8..1.6 plain plaster or sideboard only) to headClearBackWall and deferredChecks."
+    },
+    {
+     "severity": "minor",
+     "area": "lighting",
+     "view": "warudo_front",
+     "evidence": "Window-1 sun shaft lights sideboard top behind avatar hips; bookcase side-panel streak in frame; bible wording on back-wall streak inaccurate.",
+     "fix": "Correct wording to occluded by +X bookcase; keep sideboard objects matte/mid-value below 0.9 m or accept as warm accent; check warudo_front in blockout."
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "reference_board",
+     "evidence": "Tiles 03, 07, 06, 01 conflict with palette/forbidden list (socket/cable, red-orange grade, olive drape, teal wall, AC unit); no ref shows #5E6B52 sage under warm light.",
+     "fix": "Crop or annotate tiles as structure/light only; add oat-linen drape and sage-wall refs."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "12_sf_hero_candidates",
+     "evidence": "Primary rug is near-black/high-contrast; banker lamp glass is saturated green; desk candidate oak and 2.75x over tri budget; floor lamp, throw, cushions unnamed.",
+     "fix": "In asset_research tint/desaturate or fall back to procedural rug, tint lamp glass, prefer walnut desk under 60k or procedural, and name concrete candidates first."
+    },
+    {
+     "severity": "minor",
+     "area": "lighting",
+     "view": "art_bible",
+     "evidence": "HDRI candidates include outdoor_umbrellas and palermo_square, incompatible with upper-floor European study.",
+     "fix": "Drop outdoor_umbrellas; prefer rotes_rathaus or leafy street HDRI with sun 15-25 deg, sun azimuth about 96 deg."
+    },
+    {
+     "severity": "minor",
+     "area": "warudo",
+     "view": "compare",
+     "evidence": "Render panels use an avatar proxy on default skybox, so head clearance cannot be verified.",
+     "fix": "Verify head clearance, streak position and avatar-zone lighting in blockout and lighting stages."
+    }
+   ]
+  },
+  "asset_research": {
+   "status": "passed",
+   "finalScore": 8.1,
+   "bestRound": 1,
+   "rounds": 1,
+   "snapshot": null,
+   "selected": 15,
+   "procedural": 14,
+   "unresolved": [
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "selection_board",
+     "evidence": "ArmChair_01 re-upholstery: pale untinted strip on front seat rail/welt; leather value ~0.5 (target 0.30-0.38)",
+     "fix": "assign leather to welt/rail faces; verify leather value on lineup gray sheet"
+    },
+    {
+     "severity": "minor",
+     "area": "scale",
+     "view": "selection_board",
+     "evidence": "side_table (round_wooden_table_01) 0.84 m top at 0.6 m height; glossy new top",
+     "fix": "scale X/Z to ~0.6 m diameter; smoothness <=0.40; edge dulling"
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "selection_board",
+     "evidence": "Ottoman_01 modern block feet",
+     "fix": "keep low visibility under throw or swap feet for bun feet"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "selection_board",
+     "evidence": "near-white chandelier shades, tea porcelain, candle wax; 3-arm candelabra still present",
+     "fix": "clamp albedo to ivory #E4D9C3 (<=0.86); keep only single candle/one candelabra"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "selection_board",
+     "evidence": "encyclopedia spines identical saturated yellow-orange",
+     "fix": "desaturate ~25% toward #8A4B2A/#4B3022; mix with procedural rows; vary rotation"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "selection_board",
+     "evidence": "fancy_picture_frame_01 gilt too bright yellow",
+     "fix": "blend toward #B08D57, value 0.55-0.65, more roughness"
+    },
+    {
+     "severity": "minor",
+     "area": "tech",
+     "view": "selection_board",
+     "evidence": "heavy decimation of plants (96k/70k), books 67k, tea 40k, candles 42k",
+     "fix": "check leaf silhouettes/alpha on lineup; allow ~24k for hero plants if needed"
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "selection_board",
+     "evidence": "procedural heroes (rug, desk, bookcases, book rows, lamps, curtains) unproven vs scans",
+     "fix": "render on same lineup sheet; scan-derived PH maps + AO/curvature wear; reject anything cleaner than scans"
+    }
+   ]
+  },
+  "normalization": {
+   "status": "accepted_with_issues",
+   "finalScore": 7.45,
+   "bestRound": 1,
+   "rounds": 2,
+   "snapshot": "ckpt-normalization",
+   "note": "fix r2 aborted by usage limit; accepted with carried issues",
+   "unresolved": [
+    {
+     "severity": "major",
+     "area": "style",
+     "view": "lineup_row6_F / lineup_row6_B",
+     "evidence": "Last round's books issue is partly fixed: more colour variety (brown, green, rust, ochre, cream) and some leaning books. At 3x zoom each book is still a flat single-colour box: no spine bands, gilt lines, titles, headbands or rounded spines. books_rows_mat has a texture, but nothing spine-like shows. Next to the scanned book_stacks (row8, with leather spine bands) they read as placeholders, and they will fill both bookcases in every framing (ref 07).",
+     "fix": "UV each book's spine to a spine atlas (leather/cloth strips with 2-3 gilt bands and a title block, random U offset per book, albedo 0.15-0.40, smoothness 0.3-0.45), bevel spine edges ~3 mm, and mix in the scanned book_stacks/encyclopedia meshes per the bible's two-asset rule."
+    },
+    {
+     "severity": "major",
+     "area": "materials",
+     "view": "lineup_row5_F / lineup_row5_B",
+     "evidence": "Banker-lamp shade (lamp_glass_green) renders as a uniform flat sage-green rectangle in both F and B, with no curvature shading, glass gloss or rim. It reads as a coloured card, not the cased-glass shade of the named hero candidate (board tile 12). Last round's orange-interior issue cannot be checked from these straight-on views.",
+     "fix": "Check the shade mesh is the curved half-cylinder from the source (not a quad), give lamp_glass_green smoothness ~0.8-0.9 with a slight darker-edge albedo gradient, make the inner face two-sided with lamp_glass_opal at low warm emission (#FFB46B), and capture a 3/4 view."
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "lineup_row9_F / lineup_row9_B",
+     "evidence": "The rug now has detail albedo and normal maps (rug_wool, gl 0.05), so it is partly fixed. It still reads as a clean vector illustration (crisp uniform medallion outlines, flat fills, no pile, wear or abrash), unlike the photographed Persian rug on the board (tile 12) and next to the scanned furniture. It sits under the avatar in every framing.",
+     "fix": "Replace the field texture with a photographed/scan rug albedo (nrecord Persian rug or a CC0 kilim scan) or add abrash colour variation and fibre noise to the painted mask. Raise the detail normal tiling so pile reads at 2 m, and capture it uncropped."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "lineup_row2_F / lineup_row2_B",
+     "evidence": "Throw blanket is partly fixed (weave detail maps, gl 0.08, a faint knit visible) but is still a bright saturated orange (~#C0683C, ~0.5 lit), well above the accent role #8A4B2A (0.25-0.40). The drape is a smooth sheet with sharp pointed corners.",
+     "fix": "Tint throw_blanket_wool _Color toward #8A4B2A or oat #CDBFA6 so albedo lands at 0.25-0.40, and soften the hem corners with a small thickness/solidify."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "lineup_row7_F",
+     "evidence": "Mantel clock dial is a black void inside the brass bezel: no dial face or numerals are visible, and mantel_clock_01_glass appears to render opaque dark.",
+     "fix": "Make the clock glass transparent (Standard Fade/Transparent, low alpha) or hide it so the dial texture shows, and check the dial UV/texture is assigned."
+    },
+    {
+     "severity": "minor",
+     "area": "scale",
+     "view": "lineup_row4_F / lineup_row3_F",
+     "evidence": "Radiator is ~0.6 m tall by the 1.6 m proxy, above the 0.55 m window sill in the bible, so it would clip into the reveal. Its rounded bulbous column tops and smooth cylinders read toy-like beside the scans. The writing desk top is ~0.84 m, high for a period pedestal desk.",
+     "fix": "Scale the radiator to ~0.45-0.5 m tall (it must sit below the 0.55 m sill), flatten the column tops into a cast top rail with slight section detail. Set the desk height to ~0.76 m (scale Y only if the proportions hold, otherwise re-normalize)."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "lineup_row8_F / lineup_row8_B",
+     "evidence": "Tea set saucers do not sit under the cups: each saucer floats beside/behind its cup at rim height in F, and lies separately on the ground in B.",
+     "fix": "Re-parent and offset each saucer so the cup foot rests centred on it (pivot bottom-centre for the cup+saucer pair)."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "lineup_row0_F / lineup_row0_B",
+     "evidence": "Wall plaster mottling repeats as a regular row of dark blotches about every 2 m across the panel. The floor-slab corners at the wall base show as saturated orange wedges. The ceiling (last round's major) was not captured this round. Ceiling_Ivory.mat now exists with gl 0.1, so it is probably fixed, but that is not visually verified.",
+     "fix": "Raise the plaster tiling or add a second low-frequency mottling layer/offset so no repeat reads in warudo_front. Include an interior shell view (ceiling + cornice) in the next capture to verify the ivory ceiling."
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "lineup_row6_F / lineup_row6_B",
+     "evidence": "Procedural books are untextured flat-colour boxes with no spine detail; clearly lower fidelity than the scanned furniture (refs show leather spines).",
+     "fix": "Apply a spine-atlas texture with gilt bands and per-book UV offsets (albedo 0.15-0.40) before assembly."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "lineup_row2_F / lineup_row2_B",
+     "evidence": "Throw blanket is a smooth plasticky rust sheet with no weave or normal map; saturated against the muted palette.",
+     "fix": "Apply a wool/linen fabric set with normal map, smoothness <=0.1, desaturate toward #8A4B2A."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "lineup_row4_F / lineup_row4_B",
+     "evidence": "Radiator reads as a cream bamboo/picket fence (banded wood-like texture); painting back is a near-black flat slab (~L0.1).",
+     "fix": "Give radiator a matte painted-metal ivory material without banding; give painting back a canvas/wood backing colour (albedo >=0.15)."
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "lineup_row5_F / lineup_row5_B",
+     "evidence": "Footstool leather is near-black, below the cognac/dark-brown palette (#4B3022/#8A4B2A).",
+     "fix": "Tint footstool _Color so albedo is 0.15-0.30."
+    },
+    {
+     "severity": "minor",
+     "area": "scale",
+     "view": "lineup_row1_F",
+     "evidence": "Door measures ~2.5m and window ~2.6m against the 1.6m capsule; door is taller than the usual 2.1-2.2m.",
+     "fix": "Confirm against shell height in blockout, or rescale the door to ~2.2m."
+    },
+    {
+     "severity": "minor",
+     "area": "scale",
+     "view": "lineup_row8_F / lineup_row8_B",
+     "evidence": "Tiny props (0.03-0.16m) are 10-30px in the lineup, so material and texture quality cannot be verified.",
+     "fix": "Add a close-up lineup row for props under 0.2m."
+    },
+    {
+     "severity": "minor",
+     "area": "tech",
+     "view": "lineup_row2_B..row4_B",
+     "evidence": "clippedFrac 0.059-0.06 (>0.05 flag) on several B views, mostly sky and white door/radiator. Audit also warns there is no EnvironmentSettings component, and textureMB is 439/500.",
+     "fix": "Not blocking for normalization. Add EnvironmentSettings at the lighting/export stage and cap texture sizes on remaining props to stay under 500MB."
+    },
+    {
+     "severity": "minor",
+     "area": "lighting",
+     "view": "lineup_row9_B",
+     "evidence": "Avatar proxy casts a hard dark shadow on the rug, so the neutral light is now directional. This is acceptable, but the rug pattern is soft and low-detail compared with the reference rug.",
+     "fix": "Keep the neutral key but soften it; use a higher-res rug texture with a weave normal at material stage."
+    }
+   ]
+  },
+  "blockout": {
+   "status": "passed",
+   "finalScore": 7.7,
+   "bestRound": 1,
+   "rounds": 2,
+   "snapshot": "ckpt-blockout",
+   "unresolved": [
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_left / warudo_right",
+     "evidence": "Bottom of gilt painting cut by top frame edge (~145x50 px; left x785-930 y0-50; right x350-495 y0-50).",
+     "fix": "Shrink painting to ~0.35 m tall with bottom edge ~2.85 m, or drop bottom to 2.35-2.4 m and keep out of warudo_front; re-check top 20 px of side views."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_left / warudo_right",
+     "evidence": "Sideboard ends exactly at proxy silhouette edge at hip/arm height (left x725, right x555).",
+     "fix": "Lengthen sideboard to ~2.2-2.3 m (ends at x +-1.1..1.15, >=1.1 m from bookcases) or shorten to 1.3 m so ends clear silhouette by >=60 px; re-capture."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_front",
+     "evidence": "Sideboard top objects sit ~20 px from proxy silhouette (cylinders x443-488, box x790-845).",
+     "fix": "Move top objects to |x| >= 0.8 m (0.85-1.05 if lengthened), >=60 px clear of proxy."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_front",
+     "evidence": "Camera framing still tight: feet cut, 26% headroom; both bookcases cut as ~120 px dark slivers (x0-120, 1160-1280); right inner side face lit as grey bar.",
+     "fix": "Move bookcase inner edges to |x| >= 2.95 at back wall, or keep slivers dark in lighting (no window light on -X bookcase inner face)."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_wide",
+     "evidence": "Window 1 reads as a ~90 px slit (x1010-1100); lit slab (sill/radiator) cut by right edge x1245-1280 y500-630.",
+     "fix": "Tighten drape into reveal to show more glass; move/trim slab fully out of warudo_wide; rely on floor sun patches in lighting."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_right",
+     "evidence": "Floor-lamp shade proxy (x840-890,y237-282) at head height stacks with bookcase and window mullion 125-190 px from head; will compete with face once glowing.",
+     "fix": "Move floor lamp to about x -2.7, z -0.2 in front of plain wall/reveal, >=200 px from head, or lower shade to ~1.3 m."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_front",
+     "evidence": "Bookcases cropped by left/right frame edges and proxy cut at bottom at knee height; heavy dark verticals.",
+     "fix": "Widen FOV slightly or pull camera back ~0.4 m so bookcases are fully in/out and full body shows with headroom."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_left / warudo_right",
+     "evidence": "Bookcase-to-proxy gap only ~50 px with a 0.5 m capsule; real avatar (arms ~0.7 m) will nearly touch shelf edge.",
+     "fix": "Widen proxy to ~0.7 m in capture rig and recheck, or shift bookcases ~0.15 m toward corners."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_left / warudo_right",
+     "evidence": "Painting bottom edge cropped by top frame edge, partial crop above head line (duplicate of first item).",
+     "fix": "Raise or shrink painting so it is fully in or out of every warudo_* view."
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_wide",
+     "evidence": "Window 1 slim slit; cream slab cut by bottom-right frame edge at x1230-1280 y500-630.",
+     "fix": "Tighten drape; move sill/radiator block fully in or out of frame."
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "warudo_wide / est_nook / est_desk",
+     "evidence": "Ceiling is tan beige (~0.6 gray), not ivory #E4D9C3; ceiling pendant at room centre not in bible.",
+     "fix": "Set ceiling and cornice blockout material to #E4D9C3; delete pendant or move over nook/desk."
+    },
+    {
+     "severity": "minor",
+     "area": "tech",
+     "view": "audit",
+     "evidence": "Audit warns: 1 static mesh without lightmap UV2; no EnvironmentSettings component.",
+     "fix": "Enable generate lightmap UVs or mark non-static; add EnvironmentSettings in shaders/lighting stage."
+    }
+   ]
+  },
+  "assembly": {
+   "status": "passed",
+   "finalScore": 8.0,
+   "bestRound": 2,
+   "rounds": 2,
+   "snapshot": "assembly-r02",
+   "unresolved": [
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_front / warudo_right",
+     "evidence": "Unresolved from r01. The floor book stack still clips the lower-right edge of warudo_front beside the ottoman. It remains legible in warudo_right.",
+     "fix": "Nudge the stack toward the nook until it clears the right edge of warudo_front, keeping it visible in warudo_right and clear of the table feet.",
+     "carryTo": "assembly-residual (optional touch-up in materials/optimization; no scene change in later stages unless cheap)"
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_wide / warudo_right / est_nook",
+     "evidence": "Unresolved from r01. Window 1 still reads as a vertical sliver behind the drape in warudo_wide. The full casement reads in warudo_right and both window assemblies are visible in est_nook.",
+     "fix": "Gather the camera-side panel of window 1 closer to its jamb until one vertical pane reads in warudo_wide.",
+     "carryTo": "assembly-residual (optional touch-up in materials/optimization; no scene change in later stages unless cheap)"
+    },
+    {
+     "severity": "minor",
+     "area": "lighting",
+     "view": "warudo_front / warudo_wide / sheet_gray",
+     "evidence": "Unresolved from r01 and appropriate for the assembly preview. The proxy face plane is still dim in warudo_front and its shadow crosses the rug medallion in warudo_wide.",
+     "fix": "At lighting, bake the planned 18-degree window key and lift the proxy face plane with soft bounce.",
+     "carryTo": "lighting"
+    },
+    {
+     "severity": "minor",
+     "area": "lighting",
+     "view": "warudo_right / est_nook",
+     "evidence": "Unresolved from r01. The blue-to-gray horizon remains visible through the casements, where reference tile 02 shows leafy exterior detail. The audit lists Default-Skybox, which Warudo ignores.",
+     "fix": "At lighting, add the planned sky dome mesh with a late-afternoon HDRI that shows trees or townhouse facades through the glass.",
+     "carryTo": "lighting"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "warudo_wide / est_nook",
+     "evidence": "Unresolved from r01. The ceiling field still reads brown alongside the warm-ivory cornice. Both have the ivory role in the art bible.",
+     "fix": "At materials, tint the ceiling plaster toward #E4D9C3 and compare it with the cornice under the bake.",
+     "carryTo": "materials"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "warudo_left / est_desk",
+     "evidence": "Unresolved from r01. The sideboard lid still catches a broad pale band in warudo_left, and the picture rail in est_desk still shows fine bright edge breaks. The stills show no conclusive overlap pattern.",
+     "fix": "At materials, tune the lid to satin walnut and check the rail from a nearby angle before changing any geometry.",
+     "carryTo": "materials"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "r02_throw_closeup",
+     "evidence": "The folded rust throw sits on the arm and has a broad smooth outer face. Knitted wool texture is still indistinct at this distance.",
+     "fix": "At materials, add a subtle knitted wool weave to the throw.",
+     "carryTo": "materials"
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "warudo_front / warudo_left / warudo_right",
+     "evidence": "Unresolved from r01. The same gold-banded dark spines and leaning tan book are visible on several shelf levels. The repetition is confined to the bookcases at the sides of the avatar framing.",
+     "fix": "Swap one prominent repeated row on each bookcase for the second planned book-row asset.",
+     "carryTo": "assembly-residual (optional touch-up in materials/optimization; no scene change in later stages unless cheap)"
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "warudo_left / warudo_wide / est_desk / est_nook",
+     "evidence": "Unresolved from r01. The desk, sill and shelf pots, candlestick pair and pendant are present. The planned brass vase and reading glasses still cannot be identified in the captures or hierarchy, and the shelf plant still reads as upright.",
+     "fix": "Place a small brass vase and folded reading glasses in existing shelf gaps and replace the upright shelf pot with the planned trailing plant.",
+     "carryTo": "assembly-residual (optional touch-up in materials/optimization; no scene change in later stages unless cheap)"
+    },
+    {
+     "severity": "minor",
+     "area": "warudo",
+     "view": "audit",
+     "evidence": "Unresolved from r01. The audit confirms the missing EnvironmentSettings component as its sole warning. It reports zero cameras and only Standard and EnvHarness/FoliageTwoSided shaders. The baked environment and Warudo runtime match are later-stage checks.",
+     "fix": "Before export, add EnvironmentSettings and copy the finalized environment settings into it.",
+     "carryTo": "export"
+    }
+   ],
+   "scores": {
+    "r0": 7.6,
+    "r1": 7.8,
+    "r2": 8.0
+   },
+   "reviewer": "independent Codex (via orchestrator)",
+   "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly-r2-codex.json",
+   "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/assembly/r02",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/assembly-r02.json",
+   "notes": "Continued from previous builder's assembly r00 (scene identical). views.json warudo_front overridden in r01 (pos [0,1.35,2.6] look [0,0.85,0] fov 42).",
+   "deferred_after_close": [
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_front / warudo_right",
+     "evidence": "R1 unresolved. The floor book stack is cut off at the lower-right edge of warudo_front and is fully visible in warudo_right, matching r01.",
+     "fix": "Nudge the stack toward the rug until it clears the front crop and the tea table feet.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "source": "materials-r2-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_wide / warudo_right",
+     "evidence": "R1 unresolved. The tied drapes still leave window 1 as a sliver in warudo_wide. A broad pane reads in warudo_right, as in r01.",
+     "fix": "Gather the camera-side drape slightly closer to its jamb to open the pane in warudo_wide.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "source": "materials-r2-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "warudo_left / warudo_right",
+     "evidence": "R1 unresolved. Both end bookcases still repeat gold-banded dark spines and a leaning tan book on multiple levels. The repeats stay outside the head background.",
+     "fix": "Swap one prominent repeat on each bookcase for the second planned book-row asset.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "source": "materials-r2-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_front / warudo_right",
+     "evidence": "Unresolved. The floor book stack beside the ottoman still clips the bottom-right corner in warudo_front and is fully visible in warudo_right. The crop matches r00.",
+     "root_cause": "geometry/placement. The stack sits on the edge of the front camera's framing.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "fix": "Nudge the stack away from the front crop while leaving the tea table feet clear.",
+     "source": "shaders-r1-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "composition",
+     "view": "warudo_wide / warudo_right / est_nook",
+     "evidence": "Unresolved. The camera-side tied drape still leaves a narrow strip of the nook window in warudo_wide. The wide crop and pane coverage in warudo_right and est_nook match r00.",
+     "root_cause": "geometry/placement. The camera-side drape occludes the pane in the wide angle.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "fix": "Gather the camera-side drape slightly closer to its jamb.",
+     "source": "shaders-r1-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "style",
+     "view": "warudo_left / warudo_right",
+     "evidence": "Unresolved. The same gold-banded spines and leaning tan books recur on the end bookcases in warudo_left and warudo_right, clear of the head background.",
+     "root_cause": "geometry/placement. The same book group is reused on multiple shelves.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "fix": "Swap one prominent repeat on each bookcase for the second book-row asset.",
+     "source": "shaders-r1-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "Window reveal pinholes",
+     "view": "warudo_wide",
+     "evidence": "The dotted line beside the inner sash is visible at the same jamb positions as in r01.",
+     "root_cause": "Geometry/placement. The dots stay fixed to the reveal across lighting rounds, consistent with a narrow gap at the jamb or curtain edge.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "fix": "Close the narrow reveal gap at the sash or adjoining curtain edge once located.",
+     "stage_found": "lighting",
+     "round_found": 2
+    },
+    {
+     "severity": "minor",
+     "area": "Dotted inner-sash reveal",
+     "view": "warudo_wide",
+     "evidence": "A narrow line of bright pinholes at the reading-nook casement is present in lighting r02, VFX r01 and optimization r00 at the same jamb.",
+     "root_cause": "Geometry/placement. The dots follow the fixed jamb edge across all three stages, consistent with a narrow gap at the sash or adjoining reveal.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "fix": "Locate and close the gap at the inner jamb.",
+     "stage_found": "optimization",
+     "round_found": 0
+    },
+    {
+     "severity": "major",
+     "area": "Warudo frontal taper height",
+     "view": "warudo_front",
+     "evidence": "In the 1280x720 warudo_front image the two taper tips sit at x≈503/532 and y≈141, left of the head outline. Projecting the tips back to the saved candle depths (z≈-1.85 m) gives y≈1.26 m, within the required 1.07–1.37 m band. The tapers, clock, and wall match the same-rig baseline, and the clock crown is near y≈1.06 m.",
+     "root_cause": "geometry/placement. Candle_Sideboard and Candle_Sideboard_2 sit on the sideboard at y≈0.903 m. Their tall profiles enter the real avatar's height band in the matched baseline as well as r00.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "fix": "Replace the two tall taper-and-holder sets with low votives whose complete silhouettes end below 1.07 m above the floor.",
+     "fromStage": "optimization",
+     "fromRound": 0
+    }
+   ]
+  },
+  "materials": {
+   "status": "passed",
+   "finalScore": 7.8,
+   "bestRound": 2,
+   "rounds": 2,
+   "snapshot": "materials-r02",
+   "assetSnapshot": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/materials-r02_assets",
+   "preAssetSnapshot": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/materials-pre_assets",
+   "scores": {
+    "r0": 7.6,
+    "r1": 7.7,
+    "r2": 7.8
+   },
+   "reviewer": "independent Codex (via orchestrator)",
+   "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/materials-r2-codex.json",
+   "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/materials/r02",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/materials-r02.json",
+   "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": true,
+    "neutralFill": true,
+    "views": "views.json (warudo_front override pos [0,1.35,2.6] look [0,0.85,0] fov 42)"
+   },
+   "unresolved": [
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "warudo_left / sheet_gray / r02_lid_closeup",
+     "evidence": "R1 unresolved as a mask check. The candle feet and stems show small brass glints, and the wax stays matte in the close-up. The same glints read in r01. The r01 material average of 0.64 metallic cannot confirm the value on the brass pixels alone.",
+     "fix": "Inspect the feet and stems in the metallic mask and set confirmed brass pixels to 1.00 where needed.",
+     "owner_stage": "materials",
+     "blocking": false,
+     "source": "materials-r2-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "warudo_right / top",
+     "evidence": "R1 partially resolved, with the same limitation as r01. The rust throw still reads matte, with little visible knit on the outer fold at either capture distance. The r01 measured smoothness of 0.10 fits the wool target.",
+     "fix": "Raise the outer fold's knit normal strength slightly and check warudo_right at native size.",
+     "owner_stage": "materials",
+     "blocking": false,
+     "source": "materials-r2-codex"
+    }
+   ],
+   "notes": "Lid brightness reclassified as lighting (keep lid out of the final window-key patch). Harness EnvCapture.cs gained opt-in neutralFill.",
+   "deferred_after_close": [
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "warudo_left / warudo_front",
+     "evidence": "Unresolved from the supplied views. The candlestick feet and stems still catch small glints and the wax reads matte in warudo_left and warudo_front. The metallic values of the brass regions require the previously deferred mask check.",
+     "root_cause": "material/texture values. The mixed brass-and-wax mask requires a per-region check.",
+     "owner_stage": "materials",
+     "blocking": false,
+     "fix": "Check the feet and stems in the metallic mask and set any underspecified brass pixels to 1.00.",
+     "source": "shaders-r1-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "materials",
+     "view": "warudo_right / top",
+     "evidence": "Unresolved. The rust throw is still matte and the knit stays faint on the outer fold in warudo_right and top.",
+     "root_cause": "material/texture values. The knit normal detail is too subtle at these distances.",
+     "owner_stage": "materials",
+     "blocking": false,
+     "fix": "Raise the outer fold's knit normal strength slightly.",
+     "source": "shaders-r1-codex"
+    }
+   ]
+  },
+  "lighting": {
+   "status": "passed",
+   "change": "real_3d_exterior_2026-12-06",
+   "beforeStageSnapshot": "lighting-rebake-pre",
+   "previousSnapshot": "lighting-r02",
+   "deferred": [
+    {
+     "severity": "major",
+     "area": "Avatar key-to-fill carryover (L002)",
+     "view": "warudo_front / warudo_left / warudo_right / warudo_wide",
+     "evidence": "Unresolved and deferred. The proxy's soft face gradient is preserved in all four Warudo views. The matched captures and 14 unchanged bake fingerprints support carryover, and there is no new fill-only pair to supersede the earlier 1.679:1 measurement.",
+     "root_cause": "Light/sky/GI. The avatar gradient tracks the accepted interior bounce with the bake held fixed. The preview directionals affect only exterior meshes.",
+     "owner_stage": "lighting",
+     "blocking": false,
+     "fix": "Tune the existing avatar bounce at the lighting re-gate and remeasure the same face patch and fill-only pair against 2:1.",
+     "fromStage": "assembly_exterior",
+     "fromRound": 2
+    },
+    {
+     "severity": "minor",
+     "area": "Exterior preview values",
+     "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+     "evidence": "Unresolved and deferred. The cream and ochre facade planes in the two casement close-ups and exterior_overview retain the compressed trim and recess contrast seen in r01. The matched manifests use the same temporary exterior sun and fill, and the audit records zero saved exterior realtime lights.",
+     "root_cause": "Light/sky/GI. The same temporary sun and sky fill produce the exterior preview values through the casements in both rounds.",
+     "owner_stage": "lighting",
+     "blocking": false,
+     "fix": "Balance baked exterior sun and sky fill for visible trim and recess separation through the glass.",
+     "fromStage": "assembly_exterior",
+     "fromRound": 2
+    },
+    {
+     "severity": "major",
+     "area": "Shaded parquet color cast (L011)",
+     "view": "top / est_nook / warudo_wide",
+     "evidence": "Unresolved and deferred. The same broad lavender-pink shade borders the warmer direct stripe on the continuous parquet in top, est_nook and warudo_wide. Board tiles 08 and 10 call for honey oak, and the matched captures preserve the r01 floor values.",
+     "root_cause": "Light/sky/GI. The cast follows the baked shade boundary on one continuous floor and persists in the unchanged interior lighting.",
+     "owner_stage": "lighting",
+     "blocking": false,
+     "fix": "Neutralize the shaded floor bounce toward honey oak while preserving the warmer direct stripe.",
+     "fromStage": "assembly_exterior",
+     "fromRound": 2
+    }
+   ],
+   "currentRound": 1,
+   "cycle": "real_3d_exterior_rebake",
+   "pending": false,
+   "snapshot": "lighting-rebake-r01-layout",
+   "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-r01-layout_assets/manifest.json",
+   "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-rebake-pre_assets/manifest.json",
+   "userLayoutEdit": {
+    "baseline": {
+     "label": "user layout edit 2026-12-07",
+     "confirmedBy": "user via Orchestrator",
+     "coordinateSpace": "Unity local transforms in metres and unitless scale",
+     "objects": [
+      {
+       "name": "Painting_High",
+       "before": {
+        "position": [
+         0.0,
+         2.86,
+         -1.99
+        ],
+        "scale": [
+         0.58,
+         0.58,
+         0.58
+        ]
+       },
+       "after": {
+        "position": [
+         0.0,
+         1.108,
+         -1.947
+        ],
+        "scale": [
+         3.21,
+         2.56567812,
+         2.56567812
+        ]
+       }
+      },
+      {
+       "name": "Curtains_1",
+       "before": {
+        "positionX": -2.915
+       },
+       "after": {
+        "positionX": -3.142
+       }
+      },
+      {
+       "name": "Curtains_2",
+       "before": {
+        "positionX": -2.915
+       },
+       "after": {
+        "positionX": -3.142
+       }
+      }
+     ],
+     "reviewTreatment": "Intentional user-approved baseline. Evaluate the resulting framing and quality, including the painting behind the avatar in warudo_front."
+    },
+    "authorizedRound1Edits": [
+     "Raise and uniformly reduce Painting_High from the enlarged r00 layout. It remains larger than the original asset placement, and centered on the wall and sideboard.",
+     "Keep both curtain roots at x -3.142 and clear the hems from the wall and radiator. The shared mod-local mesh retains the original top, folds, materials and UVs."
+    ],
+    "painting": {
+     "worldCenter": [
+      0.0,
+      2.209137,
+      -1.94710994
+     ],
+     "worldSize": [
+      0.776999354,
+      0.477985829,
+      0.0205900911
+     ],
+     "localPosition": [
+      0.0,
+      1.968,
+      -1.947
+     ],
+     "localScale": [
+      1.30005,
+      1.03909969,
+      1.03909969
+     ]
+    },
+    "curtains": [
+     {
+      "name": "Curtains_1",
+      "rootX": -3.142,
+      "minXBelowTie": -3.18622923,
+      "radiatorClearance": 0.0247383118
+     },
+     {
+      "name": "Curtains_2",
+      "rootX": -3.142,
+      "minXBelowTie": -3.18622923,
+      "radiatorClearance": 0.02739048
+     }
+    ]
+   },
+   "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r1-request.json",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/lighting-rebake-r01-layout.json",
+   "captureManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout/r01/manifest.json",
+   "verdictTarget": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r1-codex.json",
+   "finalScore": 8.13,
+   "bestRound": 1,
+   "rounds": 1,
+   "unresolved": [
+    {
+     "severity": "minor",
+     "area": "Right-view face key:fill (L002)",
+     "view": "warudo_right",
+     "evidence": "Partially resolved. The same (640,288) ellipse with radii (36,40) gives face median 0.522 and linear key:fill 1.73:1 by ROI means, compared with 0.519 and 1.71:1 in r00. The capsule gradient stays soft and readable, with a little less contrast than the roughly 2:1 target.",
+     "root_cause": "Light/sky/GI. The paired fill-only capture isolates the avatar bounce contribution on the same unchanged proxy region. The right-view contribution remains slightly weaker relative to fill.",
+     "owner_stage": "lighting",
+     "blocking": false,
+     "fix": "If refining this view, nudge the existing avatar bounce slightly toward the right-view face and recheck the four paired face samples."
+    },
+    {
+     "severity": "minor",
+     "area": "Repeated warm pilaster-foot accents",
+     "view": "exterior_overview / est_nook",
+     "evidence": "Unresolved and consistent with r00. Narrow warm tails rise from the same ochre and cream pilaster feet in the matched overview and grayscale sheet. They remain localized beside the window openings.",
+     "root_cause": "Light/sky/GI. The repeated gradient starts at ledge contacts and remains in grayscale. The audit shows all exterior renderers baked and zero exterior realtime lights, consistent with local baked bounce or chart bleed.",
+     "owner_stage": "lighting",
+     "blocking": false,
+     "fix": "Inspect one pilaster-to-ledge bake chart and increase chart separation only if the bright tail follows its border."
+    }
+   ],
+   "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-rebake-r1-codex.json",
+   "ledgerVerified": [
+    "L005",
+    "L011",
+    "L013"
+   ],
+   "deferred_after_close": [
+    {
+     "severity": "major",
+     "area": "L002 avatar key-to-fill carryover",
+     "view": "warudo_front / warudo_wide / warudo_left / warudo_right",
+     "evidence": "Matched display-luma face medians in front/wide/left/right are 0.482/0.485/0.454/0.442 in both rounds; ellipses (cx,cy,rx,ry) = (638,162,15,14), (639,317,5,5), (634,279,10,9), (640,280,10,8). All four meet the 0.40–0.60 target. The supplied stills are live-lit, so the prior fill-only ratio concern cannot be re-measured.",
+     "root_cause": "light/sky/GI. The previous imbalance was linked to the shadowless avatar bounce at face height. The current live-lit medians and face appearance are unchanged from the matched rebake, so the remaining ratio cannot be attributed to a new optimization change.",
+     "owner_stage": "lighting",
+     "blocking": false,
+     "fix": "Measure the same real-avatar face regions with the bounce disabled. If the right view still misses the intended ratio, adjust only the shadowless avatar bounce.",
+     "fromStage": "optimization",
+     "fromRound": 0
+    }
+   ]
+  },
+  "export": {
+   "status": "passed",
+   "deferred": [
+    {
+     "severity": "minor",
+     "area": "warudo",
+     "view": "warudo_wide / audit",
+     "evidence": "R1 deferred to lighting, export and Warudo validation. The wide capture confirms a clear avatar backdrop. The audit's sole warning is missing EnvironmentSettings. It lists zero lightmaps, Directional mode n/a, zero cameras and only Standard and EnvHarness/FoliageTwoSided. Runtime parity is unverified at materials.",
+     "fix": "At export, add EnvironmentSettings and copy the finalized environment settings into it.",
+     "owner_stage": "export",
+     "blocking": false,
+     "source": "materials-r2-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "warudo",
+     "view": "audit",
+     "evidence": "Unresolved. The audit still flags the missing EnvironmentSettings component as its sole warning. The audit records zero cameras and zero lightmaps at this stage.",
+     "root_cause": "export/Warudo. The scene has no EnvironmentSettings component to carry the final environment parameters.",
+     "owner_stage": "export",
+     "blocking": false,
+     "fix": "Add EnvironmentSettings and copy the finalized environment settings before export.",
+     "source": "shaders-r1-codex"
+    },
+    {
+     "severity": "minor",
+     "area": "Warudo EnvironmentSettings",
+     "view": "audit",
+     "evidence": "The r02 audit repeats the single warning for a missing EnvironmentSettings component.",
+     "root_cause": "Export/Warudo. The environment component and its copied settings are pending at packaging.",
+     "owner_stage": "export",
+     "blocking": false,
+     "fix": "Add EnvironmentSettings and copy the current environment settings before building the .warudo.",
+     "stage_found": "lighting",
+     "round_found": 2
+    },
+    {
+     "severity": "major",
+     "area": "Warudo environment settings",
+     "view": "audit / warudo_wide",
+     "evidence": "The r01 audit still reports the missing EnvironmentSettings component. The wide capture shows the editor-lit room and its window sky.",
+     "root_cause": "Export/Warudo. The scene lacks the EnvironmentSettings component required by the export checklist.",
+     "owner_stage": "export",
+     "blocking": false,
+     "fix": "Add EnvironmentSettings before export and use Copy from current environment settings.",
+     "stage_found": "vfx",
+     "round_found": 1
+    },
+    {
+     "severity": "major",
+     "area": "Warudo environment settings carryover (L008)",
+     "view": "audit / warudo_wide",
+     "evidence": "Unresolved and deferred. The r02 audit still warns that EnvironmentSettings is absent. The sky visible in warudo_wide is from the Unity capture setup.",
+     "root_cause": "Export/Warudo. The saved-scene audit identifies the absent component required to carry the environment settings into the mod.",
+     "owner_stage": "export",
+     "blocking": false,
+     "fix": "Add EnvironmentSettings and copy the scene's current environment settings before export.",
+     "fromStage": "assembly_exterior",
+     "fromRound": 2
+    }
+   ],
+   "currentRound": 0,
+   "snapshot": "export-afternoonstudy-retry-pre",
+   "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/export-afternoonstudy-retry-pre_assets/manifest.json",
+   "beforeStageSnapshot": "export-afternoonstudy-pre",
+   "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/export-afternoonstudy-pre_assets/manifest.json",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/export-afternoonstudy-r00.json",
+   "blockers": [],
+   "runtimeAudit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/warudo-runtime-counts.json",
+   "exportVerification": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/warudo-export-verification.json",
+   "reviewRequest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/export-r0-request.json",
+   "reviewOutput": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/export-r0-codex.json",
+   "package": "AfternoonStudy.warudo",
+   "packageSha256": "7043FFE8EB24410BC600DCA0B3BF3591B333A036E6B27FDB4CA68CA11A76E2F7",
+   "sha256": "7043FFE8EB24410BC600DCA0B3BF3591B333A036E6B27FDB4CA68CA11A76E2F7",
+   "bytes": 341544652,
+   "notes": "filtered UMod build (40 authoring prefabs excluded), runtime parity 173/173 objects, 133/133 renderers, 85/85 baked, 1/1 lightmap, 0 missing"
+  },
+  "optimization": {
+   "status": "passed",
+   "change": "real_3d_exterior_2026-12-06",
+   "beforeStageSnapshot": "optimization-regression-pre",
+   "previousSnapshot": "optimization-r00",
+   "pending": false,
+   "currentRound": 0,
+   "cycle": "real_3d_exterior_regression",
+   "snapshot": "optimization-regression-r00",
+   "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-regression-r00_assets/manifest.json",
+   "assetBackupBeforeStage": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-regression-pre_assets/manifest.json",
+   "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-regression-r0-request.json",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/optimization-regression-r00.json",
+   "captureManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization_regression_avatar/r00/manifest.json",
+   "verdictTarget": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-regression-r0-codex.json",
+   "matchedBaseline": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting_rebake_layout_avatar_matched/r01/manifest.json",
+   "rig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.json",
+   "legacyProxyRig": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/views.proxy-lighting.json",
+   "finalScore": 8.17,
+   "bestRound": 0,
+   "rounds": 0,
+   "unresolved": [],
+   "deferredTo": [
+    {
+     "severity": "major",
+     "area": "Warudo frontal taper height",
+     "view": "warudo_front",
+     "evidence": "In the 1280x720 warudo_front image the two taper tips sit at x≈503/532 and y≈141, left of the head outline. Projecting the tips back to the saved candle depths (z≈-1.85 m) gives y≈1.26 m, within the required 1.07–1.37 m band. The tapers, clock, and wall match the same-rig baseline, and the clock crown is near y≈1.06 m.",
+     "root_cause": "geometry/placement. Candle_Sideboard and Candle_Sideboard_2 sit on the sideboard at y≈0.903 m. Their tall profiles enter the real avatar's height band in the matched baseline as well as r00.",
+     "owner_stage": "assembly",
+     "blocking": false,
+     "fix": "Replace the two tall taper-and-holder sets with low votives whose complete silhouettes end below 1.07 m above the floor.",
+     "fromStage": "optimization",
+     "fromRound": 0
+    },
+    {
+     "severity": "major",
+     "area": "L002 avatar key-to-fill carryover",
+     "view": "warudo_front / warudo_wide / warudo_left / warudo_right",
+     "evidence": "Matched display-luma face medians in front/wide/left/right are 0.482/0.485/0.454/0.442 in both rounds; ellipses (cx,cy,rx,ry) = (638,162,15,14), (639,317,5,5), (634,279,10,9), (640,280,10,8). All four meet the 0.40–0.60 target. The supplied stills are live-lit, so the prior fill-only ratio concern cannot be re-measured.",
+     "root_cause": "light/sky/GI. The previous imbalance was linked to the shadowless avatar bounce at face height. The current live-lit medians and face appearance are unchanged from the matched rebake, so the remaining ratio cannot be attributed to a new optimization change.",
+     "owner_stage": "lighting",
+     "blocking": false,
+     "fix": "Measure the same real-avatar face regions with the bounce disabled. If the right view still misses the intended ratio, adjust only the shadowless avatar bounce.",
+     "fromStage": "optimization",
+     "fromRound": 0
+    }
+   ],
+   "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-regression-r0-codex.json",
+   "reviewProvenance": "Separate high-effort Codex session, with same-account quota exception authorized by Orchestrator."
+  },
+  "shaders": {
+   "status": "passed",
+   "finalScore": 8.0,
+   "bestRound": 1,
+   "rounds": 1,
+   "snapshot": "shaders-r01",
+   "assetSnapshot": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/shaders-r01_assets",
+   "scores": {
+    "r0": 8.0,
+    "r1": 8.0
+   },
+   "reviewer": "independent Codex (via orchestrator)",
+   "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/shaders-r1-codex.json",
+   "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/shaders/r01",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/shaders-r01.json",
+   "captureConditions": {
+    "width": 1280,
+    "height": 720,
+    "neutralLight": true,
+    "neutralFill": true,
+    "views": "views.json with warudo_front override"
+   },
+   "ledgerResolved": [
+    "L001"
+   ],
+   "unresolved": []
+  },
+  "vfx": {
+   "status": "passed",
+   "finalScore": 8.3,
+   "bestRound": 1,
+   "rounds": 1,
+   "snapshot": "vfx-r01",
+   "unresolved": [
+    {
+     "severity": "minor",
+     "area": "Teacup steam silhouette",
+     "view": "est_desk / warudo_right and est_nook at 6, 7 and 8.25 s",
+     "evidence": "Several separated curls still rise past the armchair back in est_desk. The warudo_right plume region is pixel-identical to the previous round at all three times, with the same 8, 8 and 9 live steam particles. It stays to the side of the avatar.",
+     "root_cause": "Post/VFX. The prior review traced the separated rising sprites to the cone emitter’s 2.65–4.1 s lifetime. The matched plume and live counts show the same behavior in r01.",
+     "owner_stage": "vfx",
+     "blocking": false,
+     "fix": "Shorten the steam lifetime and fade the rising sprites sooner so the plume reads as one short wisp near the cup."
+    }
+   ],
+   "scores": [
+    {
+     "name": "composition",
+     "score": 8.7,
+     "note": "The sage panel between the walnut bookcases leaves room for the proxy’s head and shoulders in warudo_front, in line with reference tile 04. The center rug and standing area remain readable in top. The Window 1 bounds project outside the front frame, and the head, shoulders and surrounding plaster are pixel-identical to the matched baseline in all three motion samples."
+    },
+    {
+     "name": "lighting",
+     "score": 8.2,
+     "note": "The raking parquet band in est_nook, the bright casements in warudo_wide and the ivory ceiling falloff in sheet_gray preserve the afternoon value structure of reference tiles 01 and 05. The captures match both baselines for all seven camera poses, 1280×720 resolution and EV 0. The lighting audit is identical to VFX r00 and lighting r02."
+    },
+    {
+     "name": "color_harmony",
+     "score": 8.5,
+     "note": "Warm dust at the casements in est_nook and warudo_wide sits within the honey-oak, ivory and sage palette of tile 10. The cool-neutral teacup steam in warudo_right remains subordinate to the cognac chair and the bright window."
+    },
+    {
+     "name": "visual_hierarchy",
+     "score": 8.6,
+     "note": "The proxy cap and its plain sage backdrop remain the focus in warudo_front at 6, 7 and 8.25 s. The remaining far-right motion against the low book stack stays well below shoulder height, and the nook steam and Window 1 motes frame opposite ends of the casement in warudo_right."
+    },
+    {
+     "name": "material_quality",
+     "score": 8.3,
+     "note": "Up from 7.5 because dust and steam now bind the mod-local Built-in RP shader. In warudo_right the steam still blends over the glass and chair without visible sorting jumps. In sheet_gray the sideboard, wall and rug retain the same material separation. The matched views show zero new pink or black rendering, z-fighting, detached props or intersections. Frame maxima are blackFrac 0.014, clippedFrac 0.011 and magentaFrac 0."
+    },
+    {
+     "name": "atmosphere",
+     "score": 7.8,
+     "note": "Up from 6.1 because the upper reading-nook shaft now carries fine, faint motes in est_nook and warudo_wide, alongside the nearer Window 2 dust. Across the three motion samples their small shifts read as drift, with feathered edges and sparse visible coverage that stays clear of the front portrait. The separated teacup curls in est_desk are unchanged. Motion assessment is limited to the three captured instants."
+    },
+    {
+     "name": "artistic_coherence",
+     "score": 8,
+     "note": "Up from 6.3 because both shafts now support the quiet reading-break story around the armchair and tea table in est_nook and warudo_right. On matched stills, changes above one RGB channel level occupy at most 952 pixels versus lighting r02 and 977 versus VFX r00 per 921,600-pixel frame, localized to particle footprints. The samples show 24, 24 and 26 live dust-plus-steam particles across the two effects, the same totals as r00. The audit records zero errors, zero post volumes, 203,469/900,000 triangles, 64/120 materials, 457.1/500 MB of texture memory and 1/3 realtime or mixed lights. The current evidence establishes sampled density and editor rendering. Warudo runtime is a separate export check."
+    }
+   ],
+   "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/vfx-r1-codex.json",
+   "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/vfx/r01",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/vfx-r01.json",
+   "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/vfx-r01_assets/manifest.json",
+   "deferred_after_close": [
+    {
+     "severity": "minor",
+     "area": "Teacup steam curls",
+     "view": "est_desk",
+     "evidence": "The separate faded curls extend above the reading chair back at the seeded sample, matching the VFX r01 plume crop exactly. They stay to the side of the avatar framing.",
+     "root_cause": "Post/VFX. The accepted VFX review traced the separated curls to the steam emitter lifetime, and the matched crop carries the same sprite pattern.",
+     "owner_stage": "vfx",
+     "blocking": false,
+     "fix": "If revisited in VFX, shorten the steam lifetime so the wisps fade closer to the cup.",
+     "stage_found": "optimization",
+     "round_found": 0
+    }
+   ]
+  },
+  "assembly_exterior": {
+   "status": "passed_with_waiver",
+   "change": "real_3d_exterior_2026-12-06",
+   "beforeStageSnapshot": "assembly_exterior-pre",
+   "blockoutSnapshot": "exterior-blockout",
+   "blockoutAssetManifest": "snapshots/exterior-blockout_assets/manifest.json",
+   "blockoutCapture": "captures/exterior_blockout/r00/manifest.json",
+   "blockoutAudit": "audit/exterior_blockout-r00.json",
+   "blockoutMetrics": {
+    "geometryTriangles": 8620,
+    "materialsIncludingSky": 8,
+    "realtimeLights": 0,
+    "sceneOutsideMod": [],
+    "shippedOutsideMod": [],
+    "photoPanoramas": [],
+    "shaderCompilerMessages": [],
+    "acceptedBakeUnchanged": true,
+    "streetElevation": -7.05,
+    "oppositeFacadeDistanceFromWindowWall": [
+     17.09,
+     17.63
+    ],
+    "treeTrunkDistanceFromWindowWall": [
+     5.25,
+     6.75
+    ]
+   },
+   "pending": false,
+   "currentRound": 2,
+   "snapshot": "assembly_exterior-r02",
+   "request": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly_exterior-r2-request.json",
+   "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/assembly_exterior-r02.json",
+   "normalizedAssetManifest": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/staging/exterior/manifest.json",
+   "finalScore": 7.76,
+   "bestRound": 2,
+   "rounds": 2,
+   "totalReviews": 3,
+   "roundLimitReached": true,
+   "unresolved": [
+    {
+     "severity": "minor",
+     "area": "Upper-storey proportion",
+     "view": "exterior_overview / exterior_window_1 / exterior_window_2",
+     "evidence": "Unresolved, minor. exterior_overview and both window close-ups retain a plausible four-storey row with the same compact upper window spacing as r01. Round 0 measured about 2.81 m per upper level against the nominal 3.4 m cadence, and r02 shows no visible change to that overall cadence.",
+     "root_cause": "Geometry/placement. The compact spacing is visible between the facade's upper rows in both close-ups and persists across the matched overview and gray sheet.",
+     "owner_stage": "assembly_exterior",
+     "blocking": false,
+     "fix": "Increase upper row spacing only where the fixed casements retain their sky clearance."
+    }
+   ],
+   "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/assembly_exterior-r2-codex.json",
+   "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/assembly_exterior-r02_assets/manifest.json",
+   "note": "Independent r02 scored 7.76. User waived the remaining L009 sightline blocker after review. L010 and L012 resolved.",
+   "waived": [
+    "L009"
+   ]
+  },
+  "warudo_validation": {
+   "status": "passed",
+   "finalScore": 8.24,
+   "verdict": "reviews/export-r0-codex.json",
+   "reviewer": "independent Codex xhigh (warudoenvstudio-39)",
+   "unresolved": [
+    "L002 partially_resolved (non-blocking)",
+    "L009 waived by user"
+   ]
+  }
+ },
+ "preflight": {
+  "at": "2026-12-06T07:21:33.207Z",
+  "unity": "2021.3.45f2",
+  "pipeline": "BuiltIn",
+  "colorSpace": "Linear",
+  "harnessVersion": "1.0.0",
+  "harnessUpdated": true,
+  "blender": "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe",
+  "blenderVersion": "5.2.0 LTS",
+  "python": "C:/Users/Hasukatsu/AppData/Local/Python/pythoncore-3.15-64/python.exe",
+  "pythonVersion": "3.15.2",
+  "toolGroupsActivated": [
+   "scripting_ext",
+   "probuilder"
+  ],
+  "freeRamGB": 1.97,
+  "totalRamGB": 15.81,
+  "parallelBlender": 1,
+  "warudo": {
+   "nativeConnected": false,
+   "bridgeConnected": false
+  }
+ },
+ "productionChanges": {
+  "real_3d_exterior_2026-12-06": {
+   "decision": "Replace the HDRI exterior in art bible section 6 with real Berlin Altbau geometry and a procedural late-afternoon sky.",
+   "status": "in_progress",
+   "reopenedStages": [
+    "assembly_exterior",
+    "lighting",
+    "optimization"
+   ],
+   "interiorResultsPreserved": true,
+   "baselineSnapshot": "optimization-r00",
+   "rollbackSnapshot": "exterior-change-pre",
+   "rollbackAssetManifest": "snapshots/exterior-change-pre_assets/manifest.json",
+   "baselineSceneSha256": "1D4D6A3433A43AB2575D349B49A38A6F2BA56B06536D871A17DC1CBC58C6FA8C",
+   "historicalStageResults": {
+    "lighting": {
+     "status": "passed",
+     "finalScore": 7.9,
+     "bestRound": 2,
+     "rounds": 2,
+     "snapshot": "lighting-r02",
+     "unresolved": [
+      {
+       "severity": "minor",
+       "area": "Window 1 exterior highlight detail",
+       "view": "warudo_right / est_nook",
+       "evidence": "The bright patches in the left panes still wash out exterior detail relative to r00. The same transom and lower panes retain visible texture. Warudo_right clippedFrac remains 0.011.",
+       "root_cause": "Light/sky/GI. The loss remains confined to exterior seen through the sash at fixed EV and without post processing. The captures support excessive effective dome brightness through the glass, with the separate contribution of glass transmission unmeasured.",
+       "owner_stage": "lighting",
+       "blocking": false,
+       "fix": "Trim the visible sky dome exposure enough to restore detail in the affected panes."
+      },
+      {
+       "severity": "minor",
+       "area": "Reading-nook practical",
+       "view": "warudo_right / warudo_wide / est_nook",
+       "evidence": "The linen shade still reads warm beside the armchair. The nearby sage wall and floor show little localized falloff from the practical, as in r01.",
+       "root_cause": "Light/sky/GI. The unchanged baked 2700 K floor-lamp point at intensity 0.46 contributes little visible local light beside the shade.",
+       "owner_stage": "lighting",
+       "blocking": false,
+       "fix": "Raise the existing floor-lamp point locally enough to reveal a small warm pool beside the chair."
+      },
+      {
+       "id": "L002",
+       "area": "Avatar face-height bounce",
+       "status": "partially_resolved",
+       "evidence": "The four matching face ellipses retain readable soft gradients. Front, wide, left and right medians move from 0.5898/0.5934/0.5906/0.5584 to 0.5792/0.5831/0.5822/0.5497, all within 0.40-0.60. Right-view linear key-to-fill moves from 1.520:1 to 1.679:1 against approximately 2:1, with the remaining imbalance non-blocking.",
+       "root_cause": "Light/sky/GI. The audited 4600 K shadowless spot is unchanged at 1.92. Right-view fill-only luma drops from 0.3624 to 0.3461 with the rebake, improving the ratio despite a small absolute decrease in face median. The right angle still samples less spot contribution than the other angles.",
+       "owner_stage": "lighting",
+       "blocking": false
+      }
+     ],
+     "scores": [
+      {
+       "name": "composition",
+       "score": 8.5,
+       "note": "Retained at 8.5. The sage panel gives the proxy's head clean negative space in all four Warudo angles. Shelves frame warudo_front at the edges, with the sideboard props below head height. The desk, rug and reading chair remain distinct depth layers in warudo_wide."
+      },
+      {
+       "name": "lighting",
+       "score": 8,
+       "note": "Up from 7.4 with L005. The ceiling in est_nook and est_desk now reads as shaded ivory. The window-2 stripe remains distinct in top and est_desk, all frame means and face medians meet the brief, and the face retains a soft gradient clear of direct sun. The audit lists the matched 3800 K baked sun at Euler(18, 96, 0), one mod-local directional lightmap set and LightingSettings, 180 baked probes, a mod-local sky dome shader and zero post volumes."
+      },
+      {
+       "name": "color_harmony",
+       "score": 7.5,
+       "note": "Up from 7.3 with L005. The ceiling over the desk in est_desk reads as warm ivory closer to the palette chip. The walnut sideboard and sage wall retain separation in warudo_left, and the shaded oak still shows the previously noted rose-violet cast in top."
+      },
+      {
+       "name": "visual_hierarchy",
+       "score": 7.6,
+       "note": "Up from 6.5 with L005. In the gray sheet, the casements and narrow parquet accents lead the two establishing views again. In warudo_wide the softened ceiling leaves more emphasis on the softly lit proxy against its quiet sage backdrop."
+      },
+      {
+       "name": "material_quality",
+       "score": 8,
+       "note": "Retained at 8.0. The sideboard grain in warudo_left, rug weave in warudo_front and parquet joints in est_desk stay legible. Matched views show no new leaks, lightmap seams, discrete blotches, texture stretching, z-fighting, floating props or intersections. The pre-existing dotted jamb reveal in warudo_wide is tracked under assembly."
+      },
+      {
+       "name": "atmosphere",
+       "score": 7.7,
+       "note": "Up from 7.4 with L005. The shaded ivory above the windows in est_nook restores the late-afternoon contrast between cool room fill and warm raking sun seen on the board. The armchair and tea table remain readable in warudo_right, where the floor lamp still casts little local falloff."
+      },
+      {
+       "name": "artistic_coherence",
+       "score": 8,
+       "note": "Up from 7.7 with L005. The writing desk, sage backdrop and reading nook in warudo_wide now share a quieter ceiling treatment closer to the townhouse board. The paired manifests match in poses, proxy, 1280x720, fixed EV 0, neutral aids off and no tone mapping. The audit reports zero errors and outside-mod dependencies, zero scene cameras and totals within budget at 203,469/900,000 tris, 62/120 materials, 456.9/500 MB textures and 1/3 realtime-or-mixed lights. It supplies the 2048 texture-size cap but no observed maximum. Frame maxima for blackFrac, clippedFrac and magentaFrac are 0.014, 0.011 and 0.000, all within the rubric and the brief's 0.02 clipping cap."
+      }
+     ],
+     "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/lighting-r2-codex.json",
+     "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/lighting/r02",
+     "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/lighting-r02.json",
+     "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/lighting-r02_assets/manifest.json",
+     "deferred_after_close": [
+      {
+       "severity": "major",
+       "area": "Avatar face-height key-to-fill (L002)",
+       "view": "warudo_right",
+       "evidence": "The soft face gradient stays readable. The latest independent paired measurement in lighting r02 was 1.679:1 against about 2:1; 1.520:1 was r01. The current sampled face interiors are pixel-identical to r02 in all four Warudo views, and the lighting audit is unchanged. The lightmap files predate the lighting r02 capture. No optimization rebake is evidenced.",
+       "root_cause": "Light/sky/GI. The unchanged shadowless 4600 K window-bounce spot contributes less at the right-facing sample than the intended key relative to the baked fill.",
+       "owner_stage": "lighting",
+       "blocking": false,
+       "fix": "If revisited in lighting, tune the existing bounce spot for warudo_right and confirm the same face ellipses with a matched fill-only capture.",
+       "stage_found": "optimization",
+       "round_found": 0
+      },
+      {
+       "severity": "minor",
+       "area": "Window 1 exterior highlight detail",
+       "view": "warudo_right / est_nook",
+       "evidence": "Some bright exterior shapes through the left panes merge into white in both baselines and optimization r00, while the transom and lower panes retain detail. The clipped fraction in warudo_right is unchanged at 0.011.",
+       "root_cause": "Light/sky/GI. The same localized highlights are already bright in the lighting baseline at the same EV. Their appearance is consistent with effective sky-dome brightness through the glass.",
+       "owner_stage": "lighting",
+       "blocking": false,
+       "fix": "If revisited in lighting, lower visible dome exposure until the affected pane detail separates.",
+       "stage_found": "optimization",
+       "round_found": 0
+      }
+     ]
+    },
+    "optimization": {
+     "status": "passed",
+     "finalScore": 8.45,
+     "bestRound": 0,
+     "rounds": 0,
+     "snapshot": "optimization-r00",
+     "unresolved": [
+      {
+       "severity": "minor",
+       "area": "Rail edge aliasing",
+       "view": "est_desk / est_nook",
+       "evidence": "The diagonal ivory picture rail still steps over the sage wall in the matched baseline and optimization capture. In the AA diagnostic, the sampled rail and curtain-rod strips are pixel-identical between the labeled 4x and 8x captures. The supersampled frames visibly soften those steps with the rail line and rod contour intact.",
+       "root_cause": "Camera/capture rig. Subpixel sampling of thin, high-contrast edges produces the steps. The captures show that supersampling improves the result and that the labeled 8x setting makes no discernible change.",
+       "owner_stage": "optimization",
+       "blocking": false,
+       "fix": "Use the supersampled capture path for review images that need a smoother rail edge."
+      }
+     ],
+     "scores": [
+      {
+       "name": "composition",
+       "score": 8.6,
+       "note": "The front view leaves a broad plaster field around the avatar head, framed by bookcases at the edges. In warudo_wide the writing desk and reading nook balance the rug and sideboard. The top view confirms clear circulation around the avatar."
+      },
+      {
+       "name": "lighting",
+       "score": 8.4,
+       "note": "The shaded ivory ceiling, warm parquet stripe and sideboard falloff retain the lighting r02 value structure in est_nook and est_desk. Previously sampled ceiling and stripe regions and internal face patches in all four Warudo views are pixel-identical to r02."
+      },
+      {
+       "name": "color_harmony",
+       "score": 8.5,
+       "note": "In warudo_wide and est_nook, muted olive-sage plaster, ivory casements, dark walnut and the faded madder rug follow the reference palette. The warmer parquet stripe remains distinct from the cooler shaded floor."
+      },
+      {
+       "name": "visual_hierarchy",
+       "score": 8.6,
+       "note": "In warudo_front and warudo_right the lit proxy head reads against the low-detail sage panel. The tall casement and pleated floor lamp sit to the right of the head, and the bright raking floor stripe stays beneath the subject in the wide view."
+      },
+      {
+       "name": "material_quality",
+       "score": 7.9,
+       "note": "The walnut grain and drawer bevels in warudo_left, the leather and upholstery edges in warudo_right and the parquet pattern in top remain readable. The desk AO and smoothness cap changes shift fine shading at drawer edges. The compressed HDR backdrop shifts a few pane-edge highlights. Neither shows discernible detail loss in the matched normal-size views."
+      },
+      {
+       "name": "atmosphere",
+       "score": 8.2,
+       "note": "The faint curls above the tea service in est_desk and the dust flecks beside the window and high plaster in warudo_wide and warudo_left remain under the same seeded seven-second preroll. The 4,500-pixel est_desk plume crop is pixel-identical to VFX r01."
+      },
+      {
+       "name": "artistic_coherence",
+       "score": 8.3,
+       "note": "The deep ivory casement reveals, tied-back drapes and parquet in est_nook carry the Altbau reference. The globe and notebook at the desk in est_desk and tea service beside the reading chair hold together as separate, readable activities."
+      },
+      {
+       "name": "optimization_budgets",
+       "score": 8.8,
+       "note": "The audit tied to the warudo_wide scene reports 203,469/900,000 triangles, 64/120 materials, 361.8/500 MB of textures and 1/3 realtime or mixed lights. Both 2700 K practicals are baked. The audit uses a 2048 max texture size and reports zero errors. A read-only check of all 285 mod-local texture importers found caps of 2048 or below. VFX r01 reported 457.1 MB."
+      },
+      {
+       "name": "visual_regression",
+       "score": 8.5,
+       "note": "All seven views were compared against VFX r01 at the same poses, 1280x720, EV 0 and 4x MSAA. The coving and jambs in est_nook, floor shadows in est_desk and top, and prop silhouettes and contacts in the Warudo views retain their lightmap transitions, detail and placement. There is no visible new seam, shadow displacement, softness, merged or missing prop, or batching artifact. All 2,218 pixels changing by at least eight RGB code values between lighting r02 and VFX r01 are within two code values of VFX r01 in optimization r00."
+      },
+      {
+       "name": "technical_integrity",
+       "score": 8.5,
+       "note": "Audit errors and outside-mod scene and shipped dependencies are zero. The matrix of seven views peaks at blackFrac 0.014 in est_desk, clippedFrac 0.011 in warudo_right and magentaFrac 0 throughout. Furniture feet, planter bases and rug edges in top and the wider views show no visible new floating, interpenetration or z-fighting. The audit records one directional lightmap set and zero scene cameras."
+      },
+      {
+       "name": "warudo_framing",
+       "score": 8.7,
+       "note": "The front, wide and both side views preserve clear sage plaster behind the proxy head and no sun stripe across the face. The sideboard dressings, lamps, foliage and book rows stay clear of the head silhouette. The overhead view shows an open rug zone around the proxy."
+      }
+     ],
+     "verdict": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/reviews/optimization-r0-codex.json",
+     "captures": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/captures/optimization/r00",
+     "audit": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/audit/optimization-r00.json",
+     "assetBackup": "C:/Users/Hasukatsu/Documents/WarudoEnvStudio/EnvJobs/AfternoonStudy/snapshots/optimization-r00_assets/manifest.json"
+    }
+   }
+  }
+ }
+}

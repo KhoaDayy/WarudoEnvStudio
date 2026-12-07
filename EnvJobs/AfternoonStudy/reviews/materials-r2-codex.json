@@ -1,0 +1,121 @@
+{
+  "pass": true,
+  "score": 7.8,
+  "verdict": "PASS",
+  "criteria": [
+    {
+      "name": "composition",
+      "score": 8.4,
+      "note": "In warudo_front, the end bookcases frame the low sideboard and the rug leads into the avatar zone. The reading-nook book stack clips the lower-right edge. In warudo_wide the desk and reading nook balance across the rug, with window 1 reduced to a sliver. In top the floor around the proxy stays clear."
+    },
+    {
+      "name": "lighting",
+      "score": 7.5,
+      "note": "In sheet_gray, the light ivory trim and mid-value parquet separate from the dark furniture and sage wall, as in the gray reference board. The neutral key leaves the proxy's front dim in warudo_front and casts a hard shadow across the rug in warudo_wide. The est_nook ceiling reads taupe beside the cornice. The lid in warudo_left is still lighter than its shaded drawers, consistent with the preview key favoring the horizontal face."
+    },
+    {
+      "name": "color_harmony",
+      "score": 7.5,
+      "note": "In compare and warudo_wide, muted sage plaster, dark walnut, oat drapes and the faded madder and blue-green rug follow the palette roles in board tile 10. The est_nook herringbone reads more orange than tile 08, consistent with the prescribed honey-oak shift. The measured lid and body albedo luma of 0.19 and 0.18 fit the walnut band."
+    },
+    {
+      "name": "visual_hierarchy",
+      "score": 8.1,
+      "note": "The proxy's head reads against plain sage in all four warudo_* views. In warudo_left and warudo_right the rail, shelves, candlesticks, clock and mullions clear the silhouette. In warudo_wide the high picture sits well above the head. The dark front of the proxy still needs the planned soft face light."
+    },
+    {
+      "name": "material_quality",
+      "score": 7.8,
+      "note": "In top the oak staves keep their proportions, the sage mottling in warudo_front has no obvious stretch or repeat, and the drape folds in warudo_right have consistent detail. Apparent texel density is consistent at capture scale. Exact UV texel density is unverified. In sheet_gray the wool rug and linen stay diffuse, the brass catches small highlights, and the ottoman's broad sheen reads as leather. Fine walnut grain is visible on the r02 lid close-up, faint in warudo_left and clearer in warudo_right. The lid's 0.15 smoothness is below the bible's 0.40–0.55 satin-walnut target, so its finish reads drier than board tile 09. The gray-sheet PBR response is plausible. All seven views report blackFrac, clippedFrac and magentaFrac of 0.0. Audit errors are zero. Counts are 202,674/900,000 triangles, 60/120 materials, 414.3/500 MB textures and 0/3 realtime or mixed lights. The audit lists the 2,048 px cap without per-texture dimensions."
+    },
+    {
+      "name": "atmosphere",
+      "score": 7.5,
+      "note": "The tea set, book and rust throw beside the armchair in warudo_right establish the reading break. The open notebook and banker's lamp in top establish the writing corner. The blue-gray horizon in the est_nook casements lacks the leafy exterior and warm daylight of board tiles 02 and 06. The final afternoon mood depends on the lighting stage."
+    },
+    {
+      "name": "artistic_coherence",
+      "score": 7.8,
+      "note": "The tall casements, tied linen and ivory radiator in est_nook match the townhouse materials in tiles 02 and 06. Carved walnut and cognac leather in warudo_right fit tiles 09 and 11. Gold-banded spines repeat on both end bookcases. In top and warudo_right the chair, ottoman, book stack and tea service appear supported, with no obvious floating, intersections or z-fighting in the stills. The r01 comparison shows no visible regression. Pixel changes of five or more 8-bit levels are confined to the lid area. The desk pedestal retains its readable vertical grain in warudo_wide and est_nook."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_front / warudo_right",
+      "evidence": "R1 unresolved. The floor book stack is cut off at the lower-right edge of warudo_front and is fully visible in warudo_right, matching r01.",
+      "fix": "Nudge the stack toward the rug until it clears the front crop and the tea table feet."
+    },
+    {
+      "severity": "minor",
+      "area": "composition",
+      "view": "warudo_wide / warudo_right",
+      "evidence": "R1 unresolved. The tied drapes still leave window 1 as a sliver in warudo_wide. A broad pane reads in warudo_right, as in r01.",
+      "fix": "Gather the camera-side drape slightly closer to its jamb to open the pane in warudo_wide."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_front / warudo_wide / sheet_gray",
+      "evidence": "R1 deferred to lighting. The proxy's front is dim and its hard shadow still cuts across the rug medallion. The neutral warudo_front, warudo_left and warudo_right means of 0.252, 0.228 and 0.280 are below the final 0.30 target.",
+      "fix": "Add soft window bounce at the avatar's face height."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "est_nook / est_desk / warudo_wide",
+      "evidence": "R1 deferred to lighting. The ceiling still reads taupe beside the ivory cornice in both establishing views. The r01 measurements put both ceiling and trim at 0.84 albedo luma, and the matched captures show the same value separation.",
+      "fix": "Lift indirect ceiling fill until the field reads as shaded ivory."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_right / est_nook",
+      "evidence": "R1 deferred to lighting. The casements still show the r01 blue-gray horizon. Board tile 02 shows a bright leafy exterior, and the audit lists Default-Skybox, which Warudo ignores.",
+      "fix": "Use the planned late-afternoon sky dome with leafy or townhouse detail through the casements."
+    },
+    {
+      "severity": "minor",
+      "area": "lighting",
+      "view": "warudo_left / warudo_right / sheet_gray / r02_lid_closeup",
+      "evidence": "R1 partially resolved overall. The washed strip is darker in the matched left oblique, the close-up shows grain across the lid and the right oblique reads as brown walnut. The lid remains an even, lighter band in the left gray panel. Lid and drawer albedo luma are 0.19 and 0.18. Turning environment reflections off moves close-up lid luma from 0.311 to 0.308, so those reflections account for only 0.003. The remaining brightness is primarily consistent with the neutral key lighting the horizontal lid above shaded drawers. The r1 materials major is resolved, with the residual value difference deferred to lighting.",
+      "fix": "Keep the sideboard lid outside the final window-key patch and recheck its value in warudo_left."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_left / sheet_gray / r02_lid_closeup",
+      "evidence": "R1 unresolved as a mask check. The candle feet and stems show small brass glints, and the wax stays matte in the close-up. The same glints read in r01. The r01 material average of 0.64 metallic cannot confirm the value on the brass pixels alone.",
+      "fix": "Inspect the feet and stems in the metallic mask and set confirmed brass pixels to 1.00 where needed."
+    },
+    {
+      "severity": "minor",
+      "area": "materials",
+      "view": "warudo_right / top",
+      "evidence": "R1 partially resolved, with the same limitation as r01. The rust throw still reads matte, with little visible knit on the outer fold at either capture distance. The r01 measured smoothness of 0.10 fits the wool target.",
+      "fix": "Raise the outer fold's knit normal strength slightly and check warudo_right at native size."
+    },
+    {
+      "severity": "minor",
+      "area": "tech",
+      "view": "est_desk / est_nook",
+      "evidence": "R1 unresolved. The thin picture-rail highlight breaks into steps along the same diagonals as r01. The pattern follows the edge and is consistent with subpixel aliasing. These stills cannot establish z-fighting.",
+      "fix": "Recapture the rail at one higher antialiasing setting to test the diagonal."
+    },
+    {
+      "severity": "minor",
+      "area": "style",
+      "view": "warudo_left / warudo_right",
+      "evidence": "R1 unresolved. Both end bookcases still repeat gold-banded dark spines and a leaning tan book on multiple levels. The repeats stay outside the head background.",
+      "fix": "Swap one prominent repeat on each bookcase for the second planned book-row asset."
+    },
+    {
+      "severity": "minor",
+      "area": "warudo",
+      "view": "warudo_wide / audit",
+      "evidence": "R1 deferred to lighting, export and Warudo validation. The wide capture confirms a clear avatar backdrop. The audit's sole warning is missing EnvironmentSettings. It lists zero lightmaps, Directional mode n/a, zero cameras and only Standard and EnvHarness/FoliageTwoSided. Runtime parity is unverified at materials.",
+      "fix": "At export, add EnvironmentSettings and copy the finalized environment settings into it."
+    }
+  ]
+}
